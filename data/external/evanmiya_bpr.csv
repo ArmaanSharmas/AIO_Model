@@ -1,0 +1,3039 @@
+rank,player,team,bpr,obpr,dbpr,plus_minus
+1,Cameron Boozer,Duke,14.44,9.59,4.85,629.0
+2,Yaxel Lendeborg,Michigan,13.83,8.31,5.52,648.0
+3,Jeremy Fears Jr.,Michigan State,11.28,7.77,3.51,352.0
+4,Braden Smith,Purdue,11.1,8.11,3.0,403.0
+5,Ja'Kobi Gillespie,Tennessee,10.56,7.28,3.28,352.0
+6,Joshua Jefferson,Iowa State,10.36,5.72,4.63,524.0
+7,Bruce Thornton,Ohio State,10.17,7.89,2.28,269.0
+8,Zuby Ejiofor,St. John's,10.08,6.12,3.96,325.0
+9,Keaton Wagler,Illinois,9.97,7.49,2.48,501.0
+10,Patrick Ngongba,Duke,9.89,5.06,4.83,372.0
+11,Kingston Flemings,Houston,9.88,6.49,3.39,398.0
+12,Tyler Tanner,Vanderbilt,9.74,6.28,3.46,360.0
+13,Oscar Cluff,Purdue,9.7,6.57,3.13,360.0
+14,Brayden Burries,Arizona,9.62,5.65,3.98,585.0
+15,AJ Dybantsa,BYU,9.52,6.91,2.62,308.0
+16,Tarris Reed Jr.,Connecticut,9.49,4.69,4.8,304.0
+17,Christian Anderson,Texas Tech,9.44,7.13,2.3,242.0
+18,Flory Bidunga,Kansas,9.43,4.11,5.32,292.0
+19,Aday Mara,Michigan,9.36,4.04,5.32,402.0
+20,Labaron Philon,Alabama,9.33,7.35,1.98,187.0
+21,Morez Johnson Jr.,Michigan,9.25,4.57,4.68,403.0
+22,Silas Demary Jr.,Connecticut,9.21,5.75,3.46,350.0
+23,Bennett Stirtz,Iowa,9.13,6.65,2.49,320.0
+24,Henri Veesaar,North Carolina,9.12,5.36,3.75,346.0
+25,Alex Condon,Florida,8.96,4.64,4.32,412.0
+26,Thomas Haugh,Florida,8.92,5.48,3.44,450.0
+27,Pryce Sandfort,Nebraska,8.81,5.97,2.84,385.0
+28,Caleb Wilson,North Carolina,8.76,5.16,3.6,208.0
+29,JT Toppin,Texas Tech,8.7,4.62,4.08,209.0
+30,Graham Ike,Gonzaga,8.66,5.69,2.97,419.0
+31,Darius Acuff Jr.,Arkansas,8.57,7.52,1.05,258.0
+32,Richie Saunders,BYU,8.55,6.67,1.89,259.0
+33,Milan Momcilovic,Iowa State,8.49,6.05,2.44,538.0
+34,Dailyn Swain,Texas,8.49,5.42,3.07,163.0
+35,Emanuel Sharp,Houston,8.41,5.19,3.22,379.0
+36,Motiejus Krivas,Arizona,8.39,3.41,4.99,521.0
+37,Trey Kaufman-Renn,Purdue,8.33,6.25,2.09,383.0
+38,Tamin Lipsey,Iowa State,8.31,4.79,3.52,398.0
+39,Aden Holloway,Alabama,8.3,7.42,0.87,237.0
+40,Robbie Avila,Saint Louis,8.25,5.89,2.36,432.0
+41,Fletcher Loyer,Purdue,8.2,6.37,1.83,467.0
+42,Joseph Tugler,Houston,8.19,3.09,5.11,340.0
+43,Isaiah Evans,Duke,8.18,5.45,2.73,494.0
+44,Duke Miles,Vanderbilt,8.15,5.02,3.13,326.0
+45,Rueben Chinyelu,Florida,8.08,2.71,5.37,399.0
+46,Jaden Bradley,Arizona,8.06,4.49,3.57,536.0
+47,Nick Boyd,Wisconsin,8.02,6.53,1.48,212.0
+48,Zvonimir Ivisic,Illinois,7.99,3.47,4.52,289.0
+49,Elliot Cadeau,Michigan,7.97,4.87,3.11,469.0
+50,Jaxon Kohler,Michigan State,7.93,4.15,3.78,365.0
+51,Koa Peat,Arizona,7.87,4.13,3.74,529.0
+52,David Mirkovic,Illinois,7.86,5.31,2.55,395.0
+53,Sam Hoiberg,Nebraska,7.82,3.6,4.23,341.0
+54,Tre Donaldson,Miami (Fla.),7.79,5.81,1.98,352.0
+55,Alex Karaban,Connecticut,7.75,5.18,2.57,399.0
+56,Braden Huff,Gonzaga,7.69,5.91,1.78,248.0
+57,Allen Graves,Santa Clara,7.65,5.58,2.07,181.0
+58,Hannes Steinbach,Washington,7.63,4.78,2.85,132.0
+59,Izaiyah Nelson,South Florida,7.63,3.99,3.64,310.0
+60,Dillon Mitchell,St. John's,7.63,3.73,3.9,279.0
+61,Nate Ament,Tennessee,7.6,4.0,3.6,223.0
+62,Chad Baker-Mazara,USC,7.59,4.57,3.03,79.0
+63,Boopie Miller,SMU,7.57,6.06,1.51,255.0
+64,Boogie Fland,Florida,7.53,4.32,3.21,467.0
+65,Quadir Copeland,NC State,7.53,4.82,2.7,230.0
+66,Darryn Peterson,Kansas,7.52,4.05,3.47,83.0
+67,Malik Reneau,Miami (Fla.),7.51,5.02,2.48,303.0
+68,Chance Mallory,Virginia,7.47,5.19,2.28,274.0
+69,Mason Falslev,Utah State,7.44,4.9,2.54,305.0
+70,Cameron Carr,Baylor,7.41,5.4,2.01,158.0
+71,Ebuka Okorie,Stanford,7.41,5.64,1.77,145.0
+72,Thijs De Ridder,Virginia,7.37,4.3,3.07,364.0
+73,Maliq Brown,Duke,7.33,2.78,4.54,258.0
+74,Nolan Winter,Wisconsin,7.29,4.65,2.63,268.0
+75,Aiden Sherrell,Alabama,7.22,4.39,2.82,271.0
+76,Baba Miller,Cincinnati,7.21,3.27,3.94,117.0
+77,Tomislav Ivisic,Illinois,7.21,4.65,2.55,266.0
+78,Xaivian Lee,Florida,7.19,3.97,3.22,379.0
+79,Nate Bittle,Oregon,7.18,3.86,3.32,10.0
+80,B.J. Edwards,SMU,7.18,4.47,2.7,210.0
+81,John Blackwell,Wisconsin,7.17,5.2,1.97,217.0
+82,Milos Uzan,Houston,7.14,4.06,3.08,381.0
+83,Robert Wright III,BYU,7.1,5.76,1.34,244.0
+84,Paulius Murauskas,Saint Mary's,7.02,4.64,2.38,332.0
+85,Mark Mitchell,Missouri,6.98,5.14,1.84,132.0
+86,Tucker DeVries,Indiana,6.94,4.0,2.94,272.0
+87,Kylan Boswell,Illinois,6.94,5.03,1.91,327.0
+88,Blue Cain,Georgia,6.93,5.17,1.75,231.0
+89,Meleek Thomas,Arkansas,6.92,5.13,1.79,322.0
+90,Keyshawn Hall,Auburn,6.91,5.8,1.1,130.0
+91,Mario Saint-Supery,Gonzaga,6.87,3.84,3.03,403.0
+92,Nijel Pack,Oklahoma,6.86,6.54,0.32,216.0
+93,Jalen Warley,Gonzaga,6.85,2.7,4.16,314.0
+94,Rashaun Agee,Texas A&M,6.81,3.96,2.85,207.0
+95,Tobe Awaka,Arizona,6.79,4.18,2.61,276.0
+96,Ryan Conwell,Louisville,6.78,4.81,1.97,249.0
+97,Aly Khalifa,Louisville,6.76,3.83,2.94,175.0
+98,Alvaro Folgueiras,Iowa,6.76,4.87,1.89,163.0
+99,Trevon Brazile,Arkansas,6.75,3.62,3.13,280.0
+100,C.J. Cox,Purdue,6.73,5.1,1.62,377.0
+101,Otega Oweh,Kentucky,6.73,3.42,3.3,145.0
+102,Amari Allen,Alabama,6.67,4.35,2.32,204.0
+103,Donovan Dent,UCLA,6.59,4.18,2.41,127.0
+104,RJ Godfrey,Clemson,6.59,3.44,3.15,230.0
+105,Mouhamed Dioubate,Kentucky,6.58,3.29,3.29,90.0
+106,Bryce Hopkins,St. John's,6.56,3.84,2.73,338.0
+107,Trey McKenney,Michigan,6.55,4.02,2.54,401.0
+108,Dylan Darling,St. John's,6.54,2.61,3.93,284.0
+109,Drake Allen,Utah State,6.51,4.05,2.46,241.0
+110,Somto Cyril,Georgia,6.49,3.29,3.2,218.0
+111,Ivan Kharchenkov,Arizona,6.46,3.24,3.22,465.0
+112,Tayton Conerway,Indiana,6.43,3.78,2.65,157.0
+113,Dallin Hall,Virginia,6.43,4.27,2.16,329.0
+114,Chris Cenac Jr,Houston,6.43,2.37,4.06,341.0
+115,Tahaad Pettiford,Auburn,6.42,4.39,2.03,164.0
+116,Robert McCray V,Florida State,6.42,4.31,2.11,81.0
+117,J'Vonne Hadley,Louisville,6.39,4.39,2.0,242.0
+118,Mikel Brown Jr.,Louisville,6.38,4.29,2.09,201.0
+119,"Paul McNeil, Jr.",NC State,6.37,5.49,0.88,267.0
+120,Amani Hansberry,Virginia Tech,6.32,3.95,2.36,110.0
+121,Malachi Moreno,Kentucky,6.25,2.99,3.25,183.0
+122,Lamar Wilkerson,Indiana,6.23,5.06,1.17,173.0
+123,Tyler Bilodeau,UCLA,6.22,4.73,1.48,215.0
+124,Jackson Holcombe,Utah Valley,6.19,3.16,3.02,240.0
+125,Nick Townsend,Yale,6.16,5.52,0.64,244.0
+126,Mohamed Wague,Oklahoma,6.14,3.16,2.98,152.0
+127,Jake Ensminger,Santa Clara,6.13,4.27,1.86,318.0
+128,Chase Walker,Illinois State,6.13,3.37,2.76,281.0
+129,David Punch,TCU,6.09,1.76,4.33,155.0
+130,Melvin Council Jr.,Kansas,6.09,2.84,3.25,212.0
+131,Maurice Odum,Arizona State,6.08,4.47,1.61,6.0
+132,Dedan Thomas Jr.,LSU,6.07,5.23,0.84,169.0
+133,Cayden Boozer,Duke,6.06,4.0,2.06,391.0
+134,Duke Brennan,Villanova,6.03,3.15,2.88,237.0
+135,Skyy Clark,UCLA,6.03,4.23,1.8,169.0
+136,Billy Richmond III,Arkansas,6.02,3.51,2.51,233.0
+137,Kashie Natt,Sam Houston State,6.02,4.01,2.01,123.0
+138,Donovan Atwell,Texas Tech,6.02,4.87,1.15,235.0
+139,Garwey Dual,McNeese State,6.01,2.63,3.38,189.0
+140,Nick Martinelli,Northwestern,6.01,5.29,0.72,22.0
+141,Tyler Nickel,Vanderbilt,6.0,4.98,1.02,384.0
+142,Zoom Diallo,Washington,6.0,4.6,1.4,110.0
+143,Johann Grünloh,Virginia,5.99,2.18,3.82,301.0
+144,Marcus Millender,Georgia,5.99,5.59,0.4,203.0
+145,Rafael Castro,George Washington,5.99,3.39,2.6,113.0
+146,Carson Cooper,Michigan State,5.97,2.37,3.59,195.0
+147,Andrej Stojakovic,Illinois,5.96,4.22,1.74,312.0
+148,Isaac Celiscar,Yale,5.95,5.47,0.48,228.0
+149,Cam Manyawu,Iowa,5.93,2.09,3.84,164.0
+150,Jasper Floyd,West Virginia,5.91,1.42,4.49,240.0
+151,Chance Westry,UAB,5.86,4.61,1.25,139.0
+152,Adrian Wooley,Louisville,5.85,3.9,1.95,266.0
+153,Devin McGlockton,Vanderbilt,5.81,3.55,2.27,254.0
+154,Miles Byrd,San Diego State,5.81,1.46,4.35,83.0
+155,J.P. Estrella,Tennessee,5.78,4.36,1.42,208.0
+156,Malique Ewin,Arkansas,5.77,4.38,1.39,232.0
+157,Joshua Dent,Saint Mary's,5.77,4.11,1.66,383.0
+158,AK Okereke,Vanderbilt,5.76,4.02,1.74,237.0
+159,KJ Lewis,Georgetown,5.76,2.51,3.25,66.0
+160,John Mobley Jr.,Ohio State,5.72,4.88,0.85,217.0
+161,Juke Harris,Wake Forest,5.72,4.37,1.35,76.0
+162,Davis Fogle,Gonzaga,5.69,3.71,1.98,263.0
+163,Ben Humrichous,Illinois,5.68,3.91,1.77,315.0
+164,Sananda Fru,Louisville,5.68,2.96,2.72,228.0
+165,Brandon Jennings,VCU,5.66,2.37,3.29,188.0
+166,Kwame Evans Jr.,Oregon,5.66,2.76,2.9,-67.0
+167,Rienk Mast,Nebraska,5.66,3.51,2.14,277.0
+168,Day Day Thomas,Cincinnati,5.65,2.76,2.89,136.0
+169,Blake Buchanan,Iowa State,5.63,2.85,2.78,329.0
+170,Coen Carr,Michigan State,5.61,2.95,2.66,255.0
+171,Elijah Mahi,Santa Clara,5.6,4.15,1.45,275.0
+172,Tyler Perkins,Villanova,5.6,3.74,1.85,130.0
+173,Urban Klavzar,Florida,5.59,5.12,0.48,331.0
+174,Mikey Lewis,Saint Mary's,5.58,4.34,1.25,279.0
+175,MJ Collins,Utah State,5.56,4.79,0.78,372.0
+176,Nate Johnson,Kansas State,5.54,3.47,2.07,-61.0
+177,Joseph Pinion,South Florida,5.53,3.79,1.74,339.0
+178,Xavier Edmonds,TCU,5.52,3.19,2.34,197.0
+179,Josh Hubbard,Mississippi State,5.52,4.79,0.73,-127.0
+180,Adam Clark,Seton Hall,5.49,2.64,2.85,188.0
+181,Latrell Wrightsell Jr.,Alabama,5.45,4.14,1.31,175.0
+182,Nana Owusu-Anane,Grand Canyon,5.4,1.98,3.42,269.0
+183,Nimari Burnett,Michigan,5.4,3.64,1.76,310.0
+184,Darrion Williams,NC State,5.38,3.51,1.88,150.0
+185,Evan Mahaffey,Akron,5.38,3.05,2.33,336.0
+186,Caleb Foster,Duke,5.36,3.84,1.51,372.0
+187,Christoph Tilly,Ohio State,5.35,3.14,2.21,188.0
+188,Jacob Cofie,USC,5.35,1.83,3.52,54.0
+189,BJ Davis,San Diego State,5.33,2.86,2.47,157.0
+190,Terrence Hill Jr.,VCU,5.32,5.06,0.27,294.0
+191,Trent Perry,UCLA,5.32,4.02,1.3,154.0
+192,Isaac McKneely,Louisville,5.32,3.69,1.62,331.0
+193,Tre White,Kansas,5.3,3.28,2.02,140.0
+194,Tavion Banks,Iowa,5.3,2.64,2.66,188.0
+195,Braeden Smith,Gonzaga,5.3,3.42,1.88,235.0
+196,Barrington Hargress,Colorado,5.29,5.39,-0.1,-57.0
+197,Anthony Robinson II,Missouri,5.28,2.66,2.62,74.0
+198,Pharaoh Compton,San Diego State,5.27,2.89,2.38,150.0
+199,Matas Vokietaitis,Texas,5.26,3.4,1.87,198.0
+200,Tramon Mark,Texas,5.24,3.54,1.7,87.0
+201,Terry Anderson,High Point,5.23,4.35,0.88,384.0
+202,Braylon Mullins,Connecticut,5.22,2.78,2.44,242.0
+203,Killyan Toure,Iowa State,5.21,2.2,3.01,393.0
+204,Jamichael Stillwell,UCF,5.21,3.11,2.1,107.0
+205,DeSean Goode,Robert Morris,5.2,4.4,0.8,184.0
+206,Ernest Udeh Jr.,Miami (Fla.),5.19,1.95,3.24,180.0
+207,Najai Hines,Seton Hall,5.19,1.76,3.43,118.0
+208,Uriah Tenette,New Mexico,5.18,3.19,1.99,277.0
+209,Denzel Aberdeen,Kentucky,5.17,3.92,1.25,193.0
+210,Elijah Crawford,Illinois-Chicago,5.15,3.14,2.01,153.0
+211,Jaquan Johnson,Bradley,5.15,3.36,1.79,128.0
+212,Jordan Scott,Michigan State,5.15,2.43,2.72,199.0
+213,Roddy Gayle Jr.,Michigan,5.15,2.61,2.54,273.0
+214,Naithan George,Syracuse,5.14,3.37,1.77,110.0
+215,Keba Keita,BYU,5.12,1.35,3.77,93.0
+216,Acaden Lewis,Villanova,5.11,3.07,2.04,130.0
+217,Trevan Leonhardt,Utah Valley,5.1,3.17,1.93,175.0
+218,Sam Orme,Belmont,5.09,3.3,1.79,238.0
+219,John Camden,California,5.08,3.71,1.37,210.0
+220,Isaiah Brown,Florida,5.05,3.64,1.41,202.0
+221,Jalen Washington,Vanderbilt,5.05,2.83,2.22,194.0
+222,Kam Williams,Kentucky,5.04,2.66,2.38,172.0
+223,Damarion Dennis,Wyoming,5.02,4.75,0.27,82.0
+224,Nate Kingz,Syracuse,5.02,3.79,1.23,75.0
+225,Tre'Von Spillers,Wake Forest,5.02,2.57,2.45,60.0
+226,Rylan Griffen,Texas A&M,5.02,2.94,2.08,119.0
+227,Jadon Jones,Oklahoma,5.01,2.48,2.53,73.0
+228,Xzayvier Brown,Oklahoma,5.0,4.16,0.84,93.0
+229,Eric Dailey Jr.,UCLA,5.0,3.22,1.78,124.0
+230,Tariq Francis,Rutgers,4.99,4.5,0.49,-27.0
+231,Isaac Johnson,Hawaii,4.99,3.02,1.97,273.0
+232,Nigel James Jr.,Marquette,4.99,2.92,2.07,34.0
+233,Isaiah Johnson,Colorado,4.97,4.81,0.17,-19.0
+234,Nolan Minessale,St. Thomas (MN),4.97,2.96,2.0,272.0
+235,Jaden Henley,Grand Canyon,4.97,2.16,2.81,262.0
+236,Javohn Garcia,McNeese State,4.96,2.75,2.21,214.0
+237,Ishan Sharma,Saint Louis,4.96,4.66,0.3,329.0
+238,Jemel Jones,New Mexico State,4.95,3.62,1.33,40.0
+239,KeShawn Murphy,Auburn,4.95,3.45,1.51,7.0
+240,Jaron Pierre Jr.,SMU,4.95,3.57,1.39,214.0
+241,Tounde Yessoufou,Baylor,4.95,3.24,1.71,41.0
+242,Ugonna Onyenso,Virginia,4.94,1.52,3.43,124.0
+243,Zach Cleveland,Liberty,4.94,2.93,2.01,156.0
+244,Jayden Ross,Connecticut,4.93,2.31,2.63,220.0
+245,Ben Hammond,Virginia Tech,4.91,3.2,1.71,50.0
+246,Dior Johnson,Tarleton State,4.9,5.75,-0.84,51.0
+247,Kyle Evans,UC Irvine,4.9,1.71,3.19,182.0
+248,Cade Tyson,Minnesota,4.89,4.36,0.53,57.0
+249,Nikolas Khamenia,Duke,4.89,2.33,2.55,329.0
+250,Jackson Shelstad,Oregon,4.87,4.23,0.64,48.0
+251,Elijah Price,Nevada,4.87,1.4,3.48,183.0
+252,Corey Camper Jr.,Nevada,4.87,3.84,1.03,146.0
+253,Keanu Dawes,Utah,4.87,3.67,1.19,-77.0
+254,Dame Sarr,Duke,4.86,0.98,3.88,390.0
+255,Austin Rapp,Wisconsin,4.86,3.22,1.64,154.0
+256,Brock Harding,TCU,4.85,2.18,2.67,210.0
+257,Nate Heise,Iowa State,4.84,2.66,2.18,344.0
+258,Collin Chandler,Kentucky,4.84,3.36,1.48,80.0
+259,Michael Ajayi,Butler,4.84,2.55,2.28,44.0
+260,Kanon Catchings,Georgia,4.83,3.58,1.25,202.0
+261,David Green,Tulsa,4.82,3.73,1.09,293.0
+262,Themus Fulks,UCF,4.81,3.8,1.01,91.0
+263,Tavari Johnson,Akron,4.81,4.67,0.14,337.0
+264,Will Berg,Wichita State,4.8,2.21,2.6,248.0
+265,Jeremiah Wilkinson,Georgia,4.8,4.37,0.43,144.0
+266,Anthony Roy,Oklahoma State,4.79,4.59,0.2,55.0
+267,Terri Miller Jr.,Portland State,4.76,2.31,2.45,190.0
+268,Pablo Tamba,LSU,4.76,2.89,1.87,111.0
+269,Donovan Oday,Northern Kentucky,4.76,3.45,1.3,157.0
+270,Quinn Denker,Northern Colorado,4.75,4.26,0.49,114.0
+271,Braden Frager,Nebraska,4.73,3.7,1.04,266.0
+272,Ven-Allen Lubin,NC State,4.73,3.56,1.17,134.0
+273,Malachi Smith,Connecticut,4.73,2.7,2.04,156.0
+274,Elyjah Freeman,Auburn,4.72,2.88,1.84,136.0
+275,Trevian Carson,North Dakota State,4.72,3.1,1.62,294.0
+276,Filip Borovicanin,Xavier,4.71,3.29,1.42,-10.0
+277,Tristan Smith,Northern Iowa,4.71,2.25,2.45,169.0
+278,Martin Somerville,Florida State,4.71,3.04,1.66,162.0
+279,De'Shayne Montgomery,Dayton,4.69,1.69,3.0,205.0
+280,Jake Fiegen,Cornell,4.69,5.04,-0.36,101.0
+281,Jake Hall,New Mexico,4.68,4.19,0.5,291.0
+282,Trey Campbell,Northern Iowa,4.68,2.12,2.57,214.0
+283,Jayden Pierre,TCU,4.68,2.53,2.15,166.0
+284,Jordan Pope,Texas,4.66,4.1,0.56,182.0
+285,Corey Washington,SMU,4.66,3.45,1.2,212.0
+286,Larry Johnson,McNeese State,4.64,3.74,0.9,228.0
+287,PJ Haggerty,Kansas State,4.62,3.47,1.16,-83.0
+288,Micah Handlogten,Florida,4.62,2.35,2.26,143.0
+289,Jordan Watford,Queens,4.61,5.67,-1.06,122.0
+290,Shelton Henderson,Miami (Fla.),4.61,2.88,1.73,255.0
+291,Jacari White,Virginia,4.6,5.05,-0.45,154.0
+292,Javontae Campbell,Bowling Green,4.6,2.34,2.25,126.0
+293,Bishop Boswell,Tennessee,4.58,2.34,2.24,135.0
+294,Kevin Overton,Auburn,4.58,3.8,0.78,90.0
+295,Emmanuel Innocenti,Gonzaga,4.57,1.88,2.69,327.0
+296,James Scott,Ole Miss,4.56,1.11,3.44,23.0
+297,Preston Edmead,Hofstra,4.55,4.36,0.18,220.0
+298,Lajae Jones,Florida State,4.55,2.41,2.13,78.0
+299,Nate Calmese,Wake Forest,4.54,3.53,1.01,72.0
+300,Malik Thomas,Virginia,4.54,2.94,1.6,196.0
+301,Kobe Rodgers,Louisville,4.54,2.34,2.2,106.0
+302,Meechie Johnson,South Carolina,4.54,2.97,1.56,-37.0
+303,Isaia Howard,Iowa,4.53,2.11,2.42,177.0
+304,Brenen Lorient,West Virginia,4.52,1.61,2.92,153.0
+305,Michael Nwoko,LSU,4.51,3.64,0.87,63.0
+306,Solo Ball,Connecticut,4.51,3.22,1.29,331.0
+307,Jaylen Petty,Texas Tech,4.51,2.92,1.59,191.0
+308,Nyk Lewis,VCU,4.49,3.05,1.45,229.0
+309,Rubén Prey,St. John's,4.49,2.04,2.45,119.0
+310,Nik Graves,Creighton,4.48,3.75,0.73,48.0
+311,Teagan Moore,Western Kentucky,4.48,4.14,0.34,98.0
+312,Benny Gealer,Stanford,4.48,3.73,0.75,76.0
+313,Tarence Guinyard,Duquesne,4.47,4.05,0.42,97.0
+314,Damarco Minor,Pittsburgh,4.47,2.7,1.76,3.0
+315,Devin Royal,Ohio State,4.46,2.85,1.61,177.0
+316,Josh Dix,Creighton,4.46,3.15,1.31,39.0
+317,Felix Okpara,Tennessee,4.46,1.65,2.81,120.0
+318,Will Tschetter,Michigan,4.46,3.55,0.9,274.0
+319,Tru Washington,Miami (Fla.),4.45,2.84,1.61,209.0
+320,Keon Thompson,Stephen F. Austin,4.45,3.66,0.79,247.0
+321,Dwayne Aristode,Arizona,4.44,2.55,1.89,230.0
+322,Leroy Blyden Jr.,Toledo,4.44,3.7,0.74,115.0
+323,Riley Kugel,UCF,4.44,2.91,1.53,93.0
+324,Tyon Grant-Foster,Gonzaga,4.44,1.6,2.83,300.0
+325,Miro Little,UC Santa Barbara,4.43,2.94,1.49,94.0
+326,L.J. Cason,Michigan,4.43,2.8,1.63,244.0
+327,Jayden Stone,Missouri,4.43,4.24,0.19,62.0
+328,Amani Lyles,Akron,4.43,3.03,1.4,274.0
+329,Isaac Asuma,Minnesota,4.43,2.41,2.02,70.0
+330,Peter Suder,Miami (OH),4.42,3.72,0.7,243.0
+331,Chase Ross,Marquette,4.42,1.65,2.77,-35.0
+332,Jasen Green,Creighton,4.42,2.7,1.72,29.0
+333,Sam Lewis,Virginia,4.41,2.86,1.55,274.0
+334,Josiah Lake II,Oregon State,4.41,2.89,1.52,-6.0
+335,Jed Miller,Montana State,4.41,3.54,0.86,49.0
+336,Mike Sharavjamts,South Carolina,4.4,2.62,1.79,-33.0
+337,Dylan Faulkner,Samford,4.4,3.23,1.17,115.0
+338,Oswin Erhunmwunse,Providence,4.39,1.59,2.8,70.0
+339,Houston Mallette,Alabama,4.38,3.53,0.85,221.0
+340,Dillon Hunter,Clemson,4.38,1.97,2.41,144.0
+341,Garry Clark,Utah State,4.37,2.85,1.52,191.0
+342,Oziyah Sellers,St. John's,4.36,2.91,1.46,317.0
+343,Jacari Lane,Texas A&M,4.35,3.36,0.99,152.0
+344,Quentin Jones,Saint Louis,4.34,1.77,2.57,367.0
+345,Camren Hunter,Central Arkansas,4.34,3.91,0.43,142.0
+346,Miles Barnstable,Tulsa,4.33,4.08,0.25,240.0
+347,Carter Welling,Clemson,4.32,1.36,2.97,83.0
+348,Berke Buyuktuncel,Nebraska,4.32,0.59,3.73,200.0
+349,Samet Yigitoglu,SMU,4.31,2.01,2.3,222.0
+350,Guillermo Diaz Graham,San Francisco,4.28,2.13,2.15,56.0
+351,Kur Teng,Michigan State,4.27,2.43,1.84,233.0
+352,Treysen Eaglestaff,West Virginia,4.27,1.26,3.01,222.0
+353,Karson Templin,Utah State,4.27,2.6,1.66,204.0
+354,Jaylen Carey,Tennessee,4.26,2.22,2.05,164.0
+355,Honor Huff,West Virginia,4.26,3.27,0.99,163.0
+356,Devin Askew,Villanova,4.25,2.54,1.7,118.0
+357,Brayden Maldonado,Seattle,4.25,2.85,1.4,62.0
+358,Jevin Muniz,Colorado State,4.23,3.65,0.58,117.0
+359,Jerald Colonel,Stephen F. Austin,4.23,0.15,4.08,229.0
+360,Cruz Davis,Hofstra,4.22,3.57,0.65,179.0
+361,Donnie Freeman,Syracuse,4.22,2.03,2.19,73.0
+362,Tre Carroll,Xavier,4.21,2.73,1.48,-9.0
+363,Eric Mahaffey,Akron,4.21,3.23,0.98,255.0
+364,Kellen Thames,Saint Louis,4.21,2.65,1.56,202.0
+365,Baye Ndongo,Georgia Tech,4.21,2.0,2.21,-82.0
+366,Makaih Williams,Grand Canyon,4.19,2.73,1.46,161.0
+367,Jestin Porter,Clemson,4.19,2.28,1.91,221.0
+368,Tomislav Buljan,New Mexico,4.18,2.15,2.03,208.0
+369,Tae Davis,Oklahoma,4.18,3.1,1.08,131.0
+370,Lazar Djokovic,VCU,4.18,2.14,2.04,269.0
+371,Reed Bailey,Indiana,4.18,3.11,1.07,93.0
+372,Colby Garland,San Jose State,4.17,4.4,-0.23,-160.0
+373,Tyler Cochran,Rhode Island,4.17,1.24,2.93,74.0
+374,Drew Fielder,Boise State,4.17,3.04,1.12,109.0
+375,Ian Jackson,St. John's,4.16,2.67,1.49,119.0
+376,Austin Herro,St. Thomas (MN),4.15,1.64,2.51,184.0
+377,Javan Buchanan,Boise State,4.15,3.01,1.13,101.0
+378,Logan Duncomb,Winthrop,4.15,4.24,-0.09,132.0
+379,Jean Aranguren,George Washington,4.15,3.33,0.82,114.0
+380,Trey Green,Saint Louis,4.14,4.14,0.0,265.0
+381,Karter Knox,Arkansas,4.14,2.65,1.48,126.0
+382,Isaac Williams,Baylor,4.13,4.33,-0.2,46.0
+383,LeJuan Watts,Texas Tech,4.13,2.88,1.25,112.0
+384,Vincent Iwuchukwu,Georgetown,4.12,1.79,2.33,85.0
+385,Tyshawn Archie,McNeese State,4.12,2.86,1.26,246.0
+386,Dezayne Mingo,Charlotte,4.12,3.93,0.18,34.0
+387,Quimari Peterson,Washington,4.11,2.75,1.36,54.0
+388,Justin Pippen,California,4.1,1.66,2.44,67.0
+389,Derek Simpson,Saint Joseph's,4.1,2.68,1.42,38.0
+390,Deyton Albury,New Mexico,4.1,2.72,1.38,178.0
+391,CJ Brown,South Florida,4.1,2.42,1.68,239.0
+392,Kenyon Giles,Wichita State,4.09,3.08,1.01,226.0
+393,Allen Mukeba,Arizona State,4.09,1.06,3.03,14.0
+394,Jarin Stevenson,North Carolina,4.09,2.22,1.87,153.0
+395,A.J. Staton-McCray,Seton Hall,4.09,1.54,2.54,102.0
+396,Jaylen Lawal,Tulsa,4.08,3.38,0.7,141.0
+397,Anthony Dell'Orso,Arizona,4.08,2.94,1.13,279.0
+398,DeJour Reaves,Fordham,4.07,2.66,1.42,71.0
+399,London Jemison,Alabama,4.07,1.84,2.24,141.0
+400,Jimmie Williams,Duquesne,4.06,2.93,1.14,98.0
+401,Parsa Fallah,Oklahoma State,4.06,2.55,1.52,78.0
+402,Javon Bennett,Dayton,4.05,2.69,1.35,181.0
+403,Jalen Celestine,Cincinnati,4.05,2.82,1.22,60.0
+404,Seth Trimble,North Carolina,4.04,3.05,0.98,69.0
+405,D.J. Wagner,Arkansas,4.03,3.2,0.83,153.0
+406,Jlynn Counter,College of Charleston,4.03,2.85,1.18,30.0
+407,Nick Davidson,Clemson,4.03,2.28,1.75,67.0
+408,Malik Mack,Georgetown,4.02,3.18,0.85,67.0
+409,Dillan Shaw,Saint Mary's,4.01,1.95,2.06,250.0
+410,Ryan Prather Jr.,Robert Morris,4.01,4.74,-0.73,146.0
+411,Ruben Dominguez,Texas A&M,4.01,3.4,0.61,208.0
+412,Conor Enright,Indiana,4.0,2.99,1.01,124.0
+413,Brigham Rogers,Belmont,3.99,1.86,2.12,114.0
+414,Fredrick King,Murray State,3.97,2.62,1.35,141.0
+415,Robert Miller III,LSU,3.97,1.08,2.89,-5.0
+416,Jake Davis,Illinois,3.97,3.76,0.21,281.0
+417,Roman Domon,Murray State,3.97,3.13,0.84,81.0
+418,Tyrone Riley IV,San Francisco,3.96,2.72,1.24,64.0
+419,Drayton Jones,Butler,3.95,1.76,2.19,93.0
+420,Micah Robinson,TCU,3.95,1.97,1.98,63.0
+421,Chase Lowe,William & Mary,3.94,2.9,1.04,32.0
+422,Patrick Wessler,UNC Wilmington,3.94,2.0,1.93,232.0
+423,Tyler Lundblade,Belmont,3.93,5.25,-1.32,368.0
+424,Kody Clouet,Winthrop,3.93,3.83,0.1,206.0
+425,Keonte Jones,Dayton,3.93,0.61,3.32,126.0
+426,Kimani Hamilton,UNLV,3.93,2.57,1.36,18.0
+427,Kory Mincy,George Mason,3.92,3.35,0.57,157.0
+428,Cameron Corhen,Pittsburgh,3.92,2.6,1.32,-12.0
+429,Neoklis Avdalas,Virginia Tech,3.92,1.82,2.1,93.0
+430,Kyle Jorgensen,Colorado State,3.91,2.91,1.0,154.0
+431,Jaylin Sellers,Providence,3.9,4.19,-0.29,18.0
+432,Massamba Diop,Arizona State,3.9,1.46,2.44,-23.0
+433,Cooper Koch,Iowa,3.9,2.84,1.06,198.0
+434,Jamarques Lawrence,Nebraska,3.89,2.16,1.73,272.0
+435,Luke Haupt,New Mexico,3.89,1.85,2.04,225.0
+436,Koree Cotton,Texas-Rio Grande Valley,3.88,1.3,2.58,151.0
+437,Moustapha Thiam,Cincinnati,3.88,0.61,3.27,115.0
+438,Dra Gibbs-Lawhorn,UNLV,3.87,3.63,0.25,-31.0
+439,Michael Imariagbe,Wright State,3.87,2.66,1.21,146.0
+440,Owen Aquino,High Point,3.87,1.96,1.91,328.0
+441,Tyler Behrend,Tulsa,3.87,2.99,0.88,300.0
+442,Tajuan Simpkins,Seton Hall,3.86,1.76,2.1,136.0
+443,RJ Keene,Boise State,3.86,1.46,2.4,72.0
+444,Thomas Dowd,Troy,3.86,2.59,1.27,114.0
+445,Jason Rivera-Torres,Monmouth,3.86,1.69,2.17,58.0
+446,Jalen Cox,Colgate,3.86,2.64,1.22,34.0
+447,Mateo Esmeraldo,Lipscomb,3.85,3.43,0.42,63.0
+448,Christian Hammond,Santa Clara,3.84,3.08,0.77,230.0
+449,Isaiah Jones,South Florida,3.83,1.96,1.87,177.0
+450,Jordan Burks,UCF,3.83,2.81,1.02,-3.0
+451,Khani Rooths,Louisville,3.83,1.32,2.51,164.0
+452,Matt Able,NC State,3.83,2.55,1.28,125.0
+453,Amare Bynum,Ohio State,3.82,1.9,1.92,146.0
+454,Daniel Freitag,Buffalo,3.82,4.06,-0.24,56.0
+455,Layne Taylor,Murray State,3.81,4.11,-0.3,119.0
+456,JT Rock,New Mexico,3.81,1.32,2.49,124.0
+457,Andrew McKeever,Saint Mary's,3.81,1.58,2.23,250.0
+458,Brandon Maclin,DePaul,3.8,1.91,1.89,40.0
+459,Arrinten Page,Northwestern,3.8,1.77,2.04,17.0
+460,Terrion Murdix,Western Kentucky,3.8,2.1,1.7,70.0
+461,Brandon Garrison,Kentucky,3.8,1.73,2.07,1.0
+462,Chandler Jackson,Arkansas State,3.8,2.88,0.91,162.0
+463,Sam Alexis,Indiana,3.79,2.45,1.34,105.0
+464,Obi Agbim,Baylor,3.78,3.17,0.61,74.0
+465,Chendall Weaver,Texas,3.77,3.55,0.22,84.0
+466,Andrew Rohde,Wisconsin,3.77,2.21,1.56,144.0
+467,Jaylen Curry,Oklahoma State,3.76,3.06,0.7,49.0
+468,Ezra Ausar,USC,3.76,2.33,1.43,-31.0
+469,Khaden Bennett,Wyoming,3.76,2.17,1.58,62.0
+470,Matt Van Komen,Marshall,3.76,0.17,3.59,93.0
+471,Brody Robinson,Oakland,3.75,4.71,-0.96,-21.0
+472,Jahmere Tripp,Rhode Island,3.75,1.74,2.01,117.0
+473,Luka Bogavac,North Carolina,3.75,2.45,1.3,197.0
+474,Jahari Long,George Mason,3.75,3.1,0.65,176.0
+475,Aidan Kehoe,Navy,3.75,2.01,1.73,264.0
+476,Tylen Riley,Tulsa,3.74,2.98,0.76,245.0
+477,Ty Robinson,Central Arkansas,3.74,2.01,1.73,147.0
+478,Alton Hamilton IV,Eastern Washington,3.74,3.41,0.33,39.0
+479,Caden Powell,Baylor,3.73,2.33,1.41,107.0
+480,Amael L'Etang,Dayton,3.72,1.53,2.19,140.0
+481,Bangot Dak,Colorado,3.72,1.4,2.32,17.0
+482,Braeden Carrington,Wisconsin,3.72,4.16,-0.44,78.0
+483,Ali Dibba,Texas A&M,3.71,1.37,2.34,58.0
+484,Devin Tillis,Virginia,3.7,2.84,0.87,108.0
+485,Trevor Mullin,Yale,3.69,3.36,0.33,275.0
+486,Finley Bizjack,Butler,3.67,3.77,-0.1,52.0
+487,Wes Enis,South Florida,3.66,2.99,0.67,262.0
+488,Matt Hodge,Villanova,3.66,2.46,1.2,198.0
+489,Brady Dunlap,Saint Louis,3.65,3.26,0.4,285.0
+490,Eduardo Klafke,Ole Miss,3.65,2.48,1.16,-25.0
+491,Jaylin Stewart,Connecticut,3.65,1.98,1.66,136.0
+492,Sencire Harris,Cincinnati,3.64,-0.18,3.83,38.0
+493,Je'Shawn Stevenson,North Texas,3.63,1.77,1.86,132.0
+494,Filip Jovic,Auburn,3.6,2.77,0.83,97.0
+495,Amarri Monroe,Quinnipiac,3.59,0.9,2.69,124.0
+496,Bryce Lindsay,Villanova,3.59,3.4,0.19,158.0
+497,Dion Brown,Saint Louis,3.59,2.3,1.29,264.0
+498,TJ Burch,Wright State,3.58,1.39,2.19,92.0
+499,Marcus Hill,Texas A&M,3.58,2.15,1.43,142.0
+500,Max Mackinnon,LSU,3.57,3.3,0.27,104.0
+501,Trent Pierce,Missouri,3.57,2.58,0.99,-6.0
+502,Dug McDaniel,Memphis,3.57,2.37,1.2,-53.0
+503,Kanye Clary,Oklahoma State,3.56,3.18,0.38,27.0
+504,Christian Coleman,Oklahoma State,3.56,2.41,1.15,77.0
+505,Steven Jamerson II,UCLA,3.56,0.85,2.71,75.0
+506,Jizzle James,Cincinnati,3.55,2.59,0.96,26.0
+507,Stefan Vaaks,Providence,3.54,3.96,-0.42,5.0
+508,Steele Venters,Gonzaga,3.53,2.47,1.05,254.0
+509,Liutauras Lelevicius,TCU,3.53,2.49,1.04,196.0
+510,Bobby Durkin,Minnesota,3.53,2.74,0.78,24.0
+511,Ilias Kamardine,Ole Miss,3.52,1.77,1.75,-69.0
+512,Jack Smiley,Belmont,3.52,3.95,-0.43,289.0
+513,Collin Parker,Austin Peay,3.52,3.25,0.27,174.0
+514,Elias Ralph,Pacific,3.51,2.34,1.17,53.0
+515,Jamal Fuller,Long Island,3.51,2.66,0.85,123.0
+516,Azavier Robinson,Butler,3.51,1.62,1.89,85.0
+517,Dan Skillings Jr.,Baylor,3.5,2.59,0.91,126.0
+518,Sharron Young,Akron,3.5,2.44,1.06,175.0
+519,Rob Martin,High Point,3.49,3.46,0.04,314.0
+520,David Terrell Jr.,North Texas,3.49,1.55,1.94,61.0
+521,Layden Blocker,DePaul,3.48,1.17,2.31,27.0
+522,Jamier Jones,Providence,3.47,2.44,1.03,88.0
+523,Michael Belle,VCU,3.47,1.98,1.48,169.0
+524,Ben Schwieger,Northern Iowa,3.46,1.26,2.2,178.0
+525,Devin Vanterpool,Florida Atlantic,3.46,1.5,1.96,66.0
+526,Amari Evans,Tennessee,3.46,1.08,2.37,67.0
+527,Jaden Clayton,Pacific,3.45,2.12,1.33,115.0
+528,Luke Skaljac,Miami (OH),3.44,3.14,0.3,228.0
+529,Rowan Brumbaugh,Tulane,3.44,3.12,0.33,-106.0
+530,Mekhi Lowery,Illinois-Chicago,3.44,1.01,2.43,65.0
+531,Cameron Ward,Michigan State,3.43,1.33,2.11,128.0
+532,Simeon Wilcher,Texas,3.43,1.96,1.47,111.0
+533,Dominique Daniels Jr.,California Baptist,3.43,3.58,-0.15,162.0
+534,Drew Scharnowski,Belmont,3.43,2.6,0.82,78.0
+535,Jayden Hastings,Boston College,3.42,0.32,3.1,10.0
+536,Tyler Harris,Vanderbilt,3.42,1.0,2.41,205.0
+537,Khamari McGriff,Kansas State,3.41,2.83,0.59,-4.0
+538,Charles Johnston,Furman,3.41,1.41,2.0,137.0
+539,Vaughn Weems,Nevada,3.4,2.41,0.99,125.0
+540,Patton Pinkins,Ole Miss,3.4,2.87,0.52,0.0
+541,Tre Holloman,NC State,3.4,2.45,0.95,86.0
+542,Michael Osei-Bonsu,Missouri State,3.4,1.47,1.92,110.0
+543,N.J. Benson,DePaul,3.39,1.9,1.49,23.0
+544,Damien Mayo Jr.,Southern Illinois,3.38,1.9,1.48,97.0
+545,Delrecco Gillespie,Kent State,3.38,1.97,1.41,60.0
+546,Ade Popoola,Tulsa,3.36,2.53,0.83,262.0
+547,Frank Mitchell,Saint Bonaventure,3.35,2.62,0.74,21.0
+548,Gavin Doty,Siena,3.35,2.92,0.43,151.0
+549,Jadin Booth,Samford,3.35,3.96,-0.61,100.0
+550,Braeden Shrewsberry,Notre Dame,3.34,3.01,0.33,12.0
+551,Franck Kepnang,Washington,3.34,0.16,3.18,108.0
+552,David Dixon,Duquesne,3.32,0.63,2.69,12.0
+553,Eoin Dillon,Belmont,3.31,4.11,-0.8,157.0
+554,Alex Steen,Florida State,3.31,2.52,0.79,54.0
+555,Zane Nelson,Denver,3.3,3.13,0.17,22.0
+556,Rashaud Marshall,Austin Peay,3.29,2.76,0.53,167.0
+557,Wesley Yates III,Washington,3.29,1.8,1.49,87.0
+558,Jake Wahlin,Clemson,3.29,1.38,1.91,145.0
+559,Cooper Campbell,Troy,3.29,3.58,-0.29,128.0
+560,Bryson Tiller,Kansas,3.28,0.17,3.11,148.0
+561,Khadim Mboup,BYU,3.27,0.32,2.95,148.0
+562,Malik Dia,Ole Miss,3.27,0.8,2.47,2.0
+563,Amir Taylor,Kennesaw State,3.27,1.82,1.44,120.0
+564,Eric Reibe,Connecticut,3.27,1.98,1.29,102.0
+565,Marquel Sutton,LSU,3.26,2.64,0.62,79.0
+566,Antwone Woolfolk,Miami (OH),3.26,0.8,2.46,216.0
+567,Quincy Ballard,Mississippi State,3.26,0.87,2.38,-13.0
+568,Angelo Ciaravino,Northwestern,3.26,1.84,1.41,28.0
+569,Emanuel Prospere II,UC San Diego,3.26,1.01,2.24,134.0
+570,Ian Scott,Indiana State,3.26,2.34,0.91,-46.0
+571,Sebastian Rancik,Colorado,3.26,1.7,1.55,1.0
+572,Kirill Elatontsev,Oklahoma,3.25,2.59,0.66,49.0
+573,Sash Gavalyugov,Santa Clara,3.25,4.02,-0.77,152.0
+574,Eian Elmer,Miami (OH),3.25,1.77,1.48,254.0
+575,Justin Bailey,Georgia,3.25,2.13,1.11,144.0
+576,Leonardo Bettiol,Massachusetts,3.24,2.16,1.08,132.0
+577,Myles Corey,Rhode Island,3.24,1.63,1.6,80.0
+578,Jaden Schutt,Virginia Tech,3.23,2.96,0.27,153.0
+579,Aidan Cammann,Stanford,3.23,1.9,1.33,61.0
+580,Jake West,Northwestern,3.23,1.89,1.33,54.0
+581,Trae Broadnax,Rice,3.22,2.66,0.56,-50.0
+582,Chaze Harris,South Alabama,3.22,2.19,1.03,123.0
+583,Dominykas Pleta,Iowa State,3.22,1.93,1.29,164.0
+584,Jaiden Feroah,Southern Utah,3.22,2.58,0.64,-86.0
+585,DeWayne Brown II,Tennessee,3.21,1.7,1.51,113.0
+586,Anthony Johnson,Arizona State,3.21,1.95,1.26,-24.0
+587,Luke Bamgboye,Texas Tech,3.21,-0.83,4.03,83.0
+588,Jacob Crews,Missouri,3.19,3.82,-0.63,135.0
+589,Tyrone Marshall,George Washington,3.19,1.2,1.99,62.0
+590,Ty'Reek Coleman,Illinois State,3.18,0.86,2.33,183.0
+591,Jack Benter,Purdue,3.18,2.45,0.73,130.0
+592,Chase McCarty,Houston,3.17,1.35,1.82,127.0
+593,Corey Stephenson,Florida International,3.17,2.39,0.78,61.0
+594,Cam Morris III,East Tennessee State,3.16,1.66,1.5,164.0
+595,Sean Craig,Toledo,3.16,2.61,0.55,140.0
+596,Brenton Knapper,Santa Clara,3.15,2.31,0.84,151.0
+597,TJ Power,Penn,3.15,1.8,1.34,2.0
+598,Sean Smith,Middle Tennessee,3.14,2.29,0.86,29.0
+599,Emmanuel Kanga,George Mason,3.14,1.71,1.43,35.0
+600,Aaron Nkrumah,Tennessee State,3.14,1.62,1.52,93.0
+601,Tyler Rolison,Nevada,3.13,1.97,1.17,64.0
+602,Preston Ruedinger,Green Bay,3.13,3.1,0.03,16.0
+603,Brock Wisne,Northern Colorado,3.12,2.58,0.54,129.0
+604,Ace Glass lll,Washington State,3.12,2.74,0.38,49.0
+605,Semetri (TT) Carr,California,3.12,2.46,0.66,109.0
+606,Eli King,North Dakota,3.12,1.7,1.41,-31.0
+607,Jayden Reid,Northwestern,3.11,2.92,0.19,-55.0
+608,Kacper Klaczek,Elon,3.11,2.29,0.82,38.0
+609,Amari McCottry,Saint Louis,3.11,0.37,2.73,237.0
+610,Corey Chest,Ole Miss,3.11,0.3,2.81,30.0
+611,Zach Clemence,Texas A&M,3.08,1.77,1.31,94.0
+612,Josh Smith,Liberty,3.08,2.92,0.16,124.0
+613,Cale Jacobsen,Nebraska,3.07,0.39,2.69,143.0
+614,Corey Hadnot II,Fort Wayne,3.07,2.34,0.73,-60.0
+615,Adrien Stevens,Marquette,3.07,1.76,1.31,4.0
+616,Lucas Scroggins,Saint Peter's,3.07,2.01,1.06,80.0
+617,Aiden Argabright,Richmond,3.06,2.39,0.67,91.0
+618,Trey Autry,George Washington,3.06,2.77,0.29,106.0
+619,Andre Mills,Maryland,3.06,2.22,0.85,-99.0
+620,Leon Bond III,Northern Iowa,3.04,1.39,1.65,198.0
+621,Isiah Harwell,Houston,3.04,0.52,2.52,134.0
+622,Stephon Payne III,Seton Hall,3.04,0.29,2.75,58.0
+623,Kenny Noland,Columbia,3.04,3.02,0.02,42.0
+624,Tunde Vahlberg Fasasi,William & Mary,3.04,2.25,0.79,76.0
+625,Bryce Harris,Howard,3.04,1.82,1.21,252.0
+626,Nasir Meyer,Wyoming,3.03,3.05,-0.02,46.0
+627,Elijah Fisher,Seton Hall,3.03,0.34,2.68,105.0
+628,Jamarion Batemon,Iowa State,3.03,2.0,1.03,234.0
+629,Derrion Reid,Oklahoma,3.01,2.93,0.08,39.0
+630,Desmond Claude,Washington,3.01,2.14,0.87,47.0
+631,Jason Edwards,Providence,3.01,3.17,-0.16,32.0
+632,Paul Otieno,Saint Louis,3.01,1.45,1.56,115.0
+633,LJ Wells,Northern Kentucky,3.01,2.13,0.88,133.0
+634,Isaiah Moses,Eastern Washington,3.01,3.69,-0.69,14.0
+635,Taylor Bol Bowen,Alabama,3.01,0.86,2.14,47.0
+636,Rikus Schulte,Fordham,3.0,0.88,2.12,94.0
+637,Ethan Burg,Tennessee,3.0,1.11,1.89,106.0
+638,Miles Rubin,Loyola Chicago,3.0,1.06,1.94,-193.0
+639,Reese Dixon-Waters,San Diego State,3.0,1.56,1.44,86.0
+640,Nick Anderson,Rice,3.0,3.57,-0.57,-51.0
+641,Wyatt Fricks,Marshall,3.0,2.23,0.76,76.0
+642,Harry Wessels,Saint Mary's,2.99,0.7,2.3,129.0
+643,Isaac Davis,Utah Valley,2.99,2.03,0.96,166.0
+644,Carter Bjerke,St. Thomas (MN),2.98,2.68,0.3,297.0
+645,Howie Fleming Jr.,UNLV,2.98,2.15,0.83,35.0
+646,Noah Meeusen,Arizona State,2.98,1.56,1.41,-64.0
+647,Money Williams,Montana,2.98,2.19,0.78,7.0
+648,Kolby King,Utah State,2.97,3.02,-0.05,112.0
+649,Musa Sagnia,NC State,2.96,0.75,2.21,120.0
+650,Justice Ajogbor,Saint Joseph's,2.96,0.45,2.5,72.0
+651,Kobe Knox,South Carolina,2.95,1.99,0.97,-55.0
+652,Tyler Johnson,Virginia Tech,2.95,2.06,0.89,69.0
+653,Jordan Riley,East Carolina,2.95,1.7,1.25,-146.0
+654,Pop Isaacs,Texas A&M,2.95,3.25,-0.31,101.0
+655,Vyctorius Miller,Oklahoma State,2.95,2.35,0.6,40.0
+656,Takai Simpkins,Oregon,2.94,2.17,0.77,-26.0
+657,Nic McClain,Belmont,2.94,1.57,1.38,142.0
+658,Kaleb Lowery,Nevada,2.94,2.13,0.82,119.0
+659,Ben Defty,Boston University,2.94,1.81,1.13,152.0
+660,Royce Parham,Marquette,2.94,2.19,0.75,-4.0
+661,Riley Allenspach,George Mason,2.94,3.14,-0.2,78.0
+662,Jaden Daughtry,Richmond,2.93,1.37,1.57,167.0
+663,Jorge Diaz Graham,Oregon State,2.93,1.74,1.18,-5.0
+664,Garfield Turner,Drexel,2.92,1.57,1.35,68.0
+665,Fred Payne,Boston College,2.92,1.7,1.22,-108.0
+666,Alonzo Dodd,Appalachian State,2.91,1.57,1.34,108.0
+667,Conrad Martinez,High Point,2.91,2.8,0.11,223.0
+668,Ace Buckner,Clemson,2.91,2.55,0.36,36.0
+669,Ty Pence,Illinois State,2.91,1.49,1.42,119.0
+670,Dre Kindell,Wichita State,2.9,2.35,0.55,86.0
+671,Josh Scovens,Davidson,2.9,2.23,0.67,4.0
+672,Prophet Johnson,Sacramento State,2.9,2.08,0.82,-179.0
+673,Grayson Grove,Minnesota,2.9,0.63,2.27,32.0
+674,Adam Miller,Gonzaga,2.89,1.47,1.42,294.0
+675,Rob Dockery,La Salle,2.88,1.5,1.38,-134.0
+676,Kayden Mingo,Penn State,2.87,2.42,0.46,-160.0
+677,John Bol,UCF,2.87,0.72,2.15,81.0
+678,Sebastian Williams-Adams,Auburn,2.87,1.35,1.52,17.0
+679,Cayden Charles,Saint Bonaventure,2.86,2.19,0.67,55.0
+680,Ryan Mela,Providence,2.86,2.22,0.64,-16.0
+681,Kennard Davis Jr.,BYU,2.86,1.9,0.96,154.0
+682,Filip Brankovic,Texas-Rio Grande Valley,2.86,2.55,0.31,151.0
+683,Derek Dixon,North Carolina,2.86,2.8,0.06,98.0
+684,Elmarko Jackson,Kansas,2.85,1.52,1.33,64.0
+685,Travis Perry,Ole Miss,2.84,1.48,1.36,27.0
+686,Austin Maurer,Seattle,2.84,-0.07,2.91,126.0
+687,Aaron Bradshaw,Memphis,2.84,1.44,1.4,5.0
+688,Jordan Clayton,Northwestern,2.84,1.3,1.54,83.0
+689,Barry Dunning Jr.,Pittsburgh,2.84,2.22,0.62,-63.0
+690,Mercy Miller,Houston,2.83,2.29,0.54,82.0
+691,Christian Reeves,College of Charleston,2.83,1.02,1.81,28.0
+692,Camden Heide,Texas,2.82,2.71,0.11,66.0
+693,Casey Simmons,Yale,2.81,1.74,1.08,178.0
+694,Chauncey Wiggins,Florida State,2.81,2.6,0.22,12.0
+695,Jonathan Beagle,Richmond,2.81,1.21,1.6,101.0
+696,Mike Walz,Richmond,2.81,2.27,0.54,2.0
+697,Addison Patterson,Eastern Michigan,2.81,1.27,1.54,-49.0
+698,Dillon Battie,Wichita State,2.8,0.35,2.45,67.0
+699,AJ Smith,Bradley,2.8,1.31,1.49,113.0
+700,Christian Jones,George Washington,2.8,1.57,1.23,106.0
+701,Jake Wilkins,Georgia,2.79,1.12,1.68,87.0
+702,Devan Cambridge,UCF,2.79,1.99,0.8,35.0
+703,Jelani Hamilton,Georgia State,2.78,2.26,0.52,-35.0
+704,Milos Ilic,California,2.78,1.19,1.59,73.0
+705,Karon Boyd,Wichita State,2.78,1.24,1.54,235.0
+706,Simeon Cottle,Kennesaw State,2.77,3.1,-0.33,36.0
+707,Julius Halaifonua,Georgetown,2.77,2.39,0.39,-3.0
+708,Kyan Evans,North Carolina,2.76,1.0,1.76,197.0
+709,Sonny Wilson,Toledo,2.76,3.47,-0.71,55.0
+710,Chris Bell,California,2.76,2.39,0.37,132.0
+711,Andrew Meadow,Boise State,2.75,2.9,-0.15,61.0
+712,Jordan Derkack,Dayton,2.75,0.81,1.94,125.0
+713,Myles Rigsby,Tulsa,2.74,1.53,1.21,86.0
+714,Hank Alvey,Lehigh,2.74,1.84,0.9,95.0
+715,Jamar Brown,UCLA,2.74,1.67,1.07,114.0
+716,Nick Pringle,Arkansas,2.74,0.77,1.97,148.0
+717,Jase Butler,Colorado State,2.73,2.54,0.2,75.0
+718,Alex Huibregtse,Bradley,2.73,2.94,-0.21,129.0
+719,Lateef Patrick Jr,Stephen F. Austin,2.72,2.07,0.66,247.0
+720,Maleek Arington,Seattle,2.72,0.23,2.49,33.0
+721,Tyler Hendricks,Utah Valley,2.72,1.78,0.93,178.0
+722,Lamar Washington,Georgia Tech,2.72,1.01,1.7,-123.0
+723,Jayden Ndjigue,Massachusetts,2.71,0.64,2.08,127.0
+724,Ryan Beasley,San Francisco,2.71,2.46,0.25,-7.0
+725,"Jamie Kaiser, Jr.",Butler,2.71,1.85,0.86,20.0
+726,Isaac Jack,Pacific,2.71,1.9,0.81,78.0
+727,Mekhi Mason,Wake Forest,2.7,1.91,0.8,41.0
+728,Jaidon Lipscomb,Cleveland State,2.7,2.79,-0.09,-113.0
+729,Jordan Ross,Georgia,2.7,1.57,1.13,119.0
+730,Ethan Potter,Utah Tech,2.7,3.04,-0.35,-27.0
+731,Justin Neely,UNC Greensboro,2.7,2.75,-0.05,-126.0
+732,Carson Towt,Notre Dame,2.69,1.28,1.41,-71.0
+733,Mahmoud Fofana,Cal State Northridge,2.69,1.79,0.9,63.0
+734,Langston Reynolds,Minnesota,2.69,1.73,0.96,-5.0
+735,Dashon Gittens,Sacred Heart,2.69,2.51,0.18,7.0
+736,Chance Moore,West Virginia,2.69,1.49,1.2,-7.0
+737,JJ Harper,Liberty,2.68,1.54,1.14,53.0
+738,Sincere Parker,Memphis,2.68,1.99,0.69,-15.0
+739,Bukky Oboye,Santa Clara,2.67,0.82,1.84,74.0
+740,Johnny Kinziger,Illinois State,2.67,1.6,1.06,156.0
+741,Christian Harmon,Arkansas State,2.66,2.98,-0.32,156.0
+742,Thomas Batties II,Harvard,2.66,1.66,1.0,87.0
+743,Anton Bonke,Charlotte,2.66,1.51,1.15,48.0
+744,Jack Campion,SIU Edwardsville,2.66,1.22,1.44,129.0
+745,Tuongthach Gatkek,Arkansas-Little Rock,2.65,0.89,1.76,0.0
+746,Andy Stefonowicz,North Dakota State,2.65,2.17,0.48,227.0
+747,Justin Abson,Georgia,2.64,0.21,2.43,51.0
+748,Veljko Ilic,Sam Houston State,2.64,1.83,0.81,144.0
+749,DJ Hall,Texas State,2.64,2.22,0.42,30.0
+750,Chrishawn Christmas,Stephen F. Austin,2.64,0.81,1.83,266.0
+751,Andrew Osasuyi,Saint Bonaventure,2.64,0.32,2.31,41.0
+752,Baraka Okojie,Mercer,2.63,2.87,-0.23,27.0
+753,Terrance Arceneaux,NC State,2.63,1.28,1.35,14.0
+754,Rich Smith,Abilene Christian,2.63,0.98,1.65,-56.0
+755,Samson Aletan,Yale,2.63,1.27,1.36,136.0
+756,Niko Rocak,UC Davis,2.63,0.65,1.98,64.0
+757,Donovan Draper,Navy,2.63,0.64,1.99,123.0
+758,Chris Johnson,UCF,2.63,2.76,-0.14,3.0
+759,Lee Dort,California,2.62,0.15,2.47,65.0
+760,Trey Parker,Seton Hall,2.62,-0.29,2.92,50.0
+761,RJ Johnson,Kennesaw State,2.62,2.71,-0.09,58.0
+762,Greedy Williams,UNC Wilmington,2.62,1.93,0.69,226.0
+763,Marcell McCreary,UT Arlington,2.62,1.51,1.11,42.0
+764,Tae Dozier,Northern Kentucky,2.62,1.55,1.07,37.0
+765,Jack Doumbia Jr.,Towson,2.61,-0.24,2.85,53.0
+766,Dai Dai Ames,California,2.61,2.06,0.55,110.0
+767,Landen Joseph,Marshall,2.61,2.74,-0.13,23.0
+768,Armani Mighty,Mercer,2.61,1.71,0.9,128.0
+769,Jordan Marsh,USC,2.61,1.98,0.63,20.0
+770,Tyler Tejada,Towson,2.61,2.16,0.45,-13.0
+771,Dezdrick Lindsay,Oregon,2.61,1.25,1.36,27.0
+772,Dominic Parolin,Boise State,2.61,1.64,0.97,29.0
+773,Toyaz Solomon,UNC Asheville,2.61,1.36,1.24,-7.0
+774,Jalen Speer,Marshall,2.6,2.92,-0.31,83.0
+775,Frankquon Sherman,Kennesaw State,2.6,1.52,1.08,22.0
+776,Barry Evans,VCU,2.6,1.26,1.35,121.0
+777,Tre Singleton,Northwestern,2.6,0.69,1.91,-22.0
+778,Andrija Bukumirović,Tennessee-Martin,2.6,1.68,0.92,125.0
+779,Brandon Rechsteiner,Colorado State,2.59,3.06,-0.46,115.0
+780,Josh Omojafo,South Florida,2.58,1.95,0.63,175.0
+781,Don McHenry,Utah,2.58,3.86,-1.29,-127.0
+782,T.O. Barrett,Missouri,2.58,1.91,0.66,1.0
+783,Tyrin Jones,UNLV,2.57,1.25,1.32,-28.0
+784,Travis Harper II,Tennessee State,2.57,3.26,-0.69,141.0
+785,Jeremiah Johnson,Campbell,2.56,3.07,-0.51,58.0
+786,Damon Nicholas Jr.,Sam Houston State,2.56,1.28,1.27,86.0
+787,Jaylen Washington,Texas-Rio Grande Valley,2.55,2.58,-0.03,118.0
+788,Justin Menard,Marist,2.54,1.94,0.61,163.0
+789,Petar Majstorovic,Long Beach State,2.54,1.63,0.91,-9.0
+790,Kobe MaGee,Florida State,2.54,2.36,0.18,83.0
+791,Drew Steffe,Southern Illinois,2.54,1.03,1.51,83.0
+792,Terrence Brown,Utah,2.54,2.02,0.52,-124.0
+793,Jaiden Glover-Toscano,Saint Joseph's,2.54,1.76,0.78,106.0
+794,KC Ugwuakazi,Merrimack,2.52,-0.01,2.54,67.0
+795,Freddie Dilione V,Penn State,2.52,2.3,0.22,-127.0
+796,Tuburu Naivalurua,Oakland,2.52,2.51,0.01,-67.0
+797,Treyson Anderson,North Dakota State,2.51,1.58,0.93,138.0
+798,TJ Williams,Wichita State,2.51,2.29,0.22,160.0
+799,David Coit,Maryland,2.51,3.49,-0.98,-141.0
+800,Aaron McBride,Loyola Marymount,2.5,0.58,1.92,81.0
+801,Sean Stewart,Oregon,2.5,0.8,1.7,-121.0
+802,Solomon Washington,Maryland,2.5,0.49,2.01,-168.0
+803,Kareem Rozier,Winthrop,2.5,2.84,-0.35,161.0
+804,Jamichael Davis,Rutgers,2.5,1.37,1.13,-99.0
+805,Cayden Vasko,Wofford,2.49,2.31,0.18,59.0
+806,Dre Bullock,Hawaii,2.49,0.69,1.81,174.0
+807,Isaac Hawkins,Utah Valley,2.49,1.19,1.3,58.0
+808,Jeremy Dent-Smith,Stanford,2.49,1.91,0.57,51.0
+809,Myron Amey Jr.,Loyola Marymount,2.48,1.55,0.93,-5.0
+810,Will Heimbrodt,Seattle,2.48,-1.35,3.83,79.0
+811,Victor Panov,Drexel,2.47,1.15,1.32,87.0
+812,Rakim Chaney,Valparaiso,2.47,1.35,1.13,9.0
+813,Hudson Mayes,UC San Diego,2.47,1.55,0.92,71.0
+814,C.J. Anthony,Iona,2.47,1.94,0.53,81.0
+815,Zawdie Jackson,Florida International,2.47,2.31,0.16,6.0
+816,Cedric Taylor III,Howard,2.47,0.91,1.55,222.0
+817,Arlandus Keyes,Mount St. Mary's,2.46,1.06,1.39,-7.0
+818,Carey Booth,Colorado State,2.46,2.14,0.31,87.0
+819,Tre Dinkins,George Washington,2.46,3.48,-1.03,134.0
+820,Isaac Traudt,Creighton,2.45,2.27,0.18,35.0
+821,Kahmare Holmes,Wofford,2.45,2.05,0.4,66.0
+822,Cam Cole,Navy,2.45,0.78,1.67,242.0
+823,Zaon Collins,Fresno State,2.45,1.47,0.99,28.0
+824,Malik Messina-Moore,Xavier,2.45,2.19,0.26,-20.0
+825,Jasper Johnson,Kentucky,2.45,2.31,0.14,61.0
+826,German Plotnikov,Hofstra,2.45,1.64,0.81,182.0
+827,Efrem Johnson,Clemson,2.45,1.81,0.63,84.0
+828,Landon Wolf,Illinois State,2.45,1.97,0.48,107.0
+829,Ben Gold,Marquette,2.45,1.38,1.07,-11.0
+830,Isaiah Watts,Maryland,2.44,0.79,1.64,4.0
+831,Adlan Elamin,Utah State,2.44,1.34,1.09,155.0
+832,Narit Chotikavanic,Stephen F. Austin,2.43,2.06,0.37,170.0
+833,CJ Gunn,DePaul,2.43,0.79,1.64,8.0
+834,Tijan Saine Jr.,Weber State,2.42,3.7,-1.28,-8.0
+835,Abdi Bashir Jr.,Kansas State,2.42,3.12,-0.7,69.0
+836,Jeremiah Williams,Georgetown,2.42,1.26,1.16,-13.0
+837,DJ Armstrong,UMBC,2.42,2.2,0.21,221.0
+838,Cole Certa,Notre Dame,2.41,3.18,-0.76,-17.0
+839,Scotty Washington,High Point,2.41,2.22,0.19,246.0
+840,Kanaan Carlyle,Florida Atlantic,2.4,1.43,0.97,63.0
+841,RJ Smith,DePaul,2.4,1.02,1.38,37.0
+842,MJ Williams,Eastern Kentucky,2.39,2.08,0.31,-48.0
+843,Julius Thedford,Memphis,2.38,1.4,0.99,3.0
+844,Colin Porter,Liberty,2.38,2.3,0.09,117.0
+845,Vladimer Salaridze,Youngstown State,2.38,2.03,0.35,0.0
+846,Cooper Noard,Cornell,2.38,4.2,-1.83,4.0
+847,Augusto Cassia,Ole Miss,2.38,0.98,1.39,38.0
+848,Malachi Palmer,Villanova,2.36,1.71,0.65,88.0
+849,D.J. Smith,Campbell,2.36,2.33,0.03,-5.0
+850,Kareem Stagg,Georgia,2.36,1.3,1.06,95.0
+851,Myles Colvin,Wake Forest,2.36,1.56,0.8,-21.0
+852,William Kyle III,Syracuse,2.36,0.56,1.79,-36.0
+853,Joel Foxwell,Portland,2.35,2.07,0.28,-148.0
+854,Kavion McClain,Monmouth,2.35,2.22,0.13,48.0
+855,Dasear Haskins,Saint Joseph's,2.35,1.19,1.15,88.0
+856,Jakub Necas,Duquesne,2.34,0.55,1.79,83.0
+857,Josh Baldwin,Cornell,2.34,2.01,0.33,89.0
+858,Evan Ipsaro,Miami (OH),2.34,2.57,-0.23,95.0
+859,Pearson Carmichael,Boise State,2.33,1.74,0.59,126.0
+860,Taj DeGourville,San Diego State,2.33,0.47,1.86,111.0
+861,Connor Igoe,Columbia,2.33,1.58,0.75,55.0
+862,Jovan Milicevic,Xavier,2.32,2.45,-0.13,0.0
+863,Shawn Jones Jr.,Mississippi State,2.32,0.14,2.18,-72.0
+864,Miles Heide,San Diego State,2.31,0.4,1.92,63.0
+865,Dante Allen,Miami (Fla.),2.31,1.14,1.17,101.0
+866,Divine Ugochukwu,Michigan State,2.31,1.57,0.74,106.0
+867,Kaden Cooper,Louisiana Tech,2.3,-0.33,2.63,24.0
+868,Ja'Borri McGhee,Mississippi State,2.3,2.06,0.24,-26.0
+869,Reece Robinson,North Texas,2.3,0.43,1.87,99.0
+870,Silas Sunday,Hofstra,2.3,0.22,2.08,148.0
+871,Blake Harper,Creighton,2.29,1.65,0.65,38.0
+872,Michael Rataj,Baylor,2.29,2.28,0.01,59.0
+873,Jaylen Crocker-Johnson,Minnesota,2.29,0.7,1.59,39.0
+874,Cliff Davis,James Madison,2.29,3.13,-0.84,85.0
+875,Cris Carroll,Youngstown State,2.29,0.89,1.4,32.0
+876,Jaden Toombs,SMU,2.29,2.04,0.25,-28.0
+877,Jakobi Heady,Bethune-Cookman,2.28,2.53,-0.25,2.0
+878,JJ Mandaquit,Washington,2.28,1.11,1.17,44.0
+879,Jaden Brownell,USC,2.28,1.57,0.71,13.0
+880,Chase Forte,Boston College,2.28,0.56,1.71,-26.0
+881,"Corey Floyd, Jr.",Providence,2.27,2.5,-0.23,28.0
+882,KyeRon Lindsay-Martin,UAB,2.27,2.05,0.22,92.0
+883,Kezza Giffa,Ole Miss,2.27,2.29,-0.02,46.0
+884,Leland Walker,Wyoming,2.25,2.35,-0.09,9.0
+885,Jamari McDowell,Kansas,2.25,1.32,0.94,112.0
+886,Chandler Cuthrell,Elon,2.25,1.89,0.36,5.0
+887,Nolan Hodge,UNC Wilmington,2.25,2.67,-0.43,148.0
+888,Jack Karasinski,Bellarmine,2.24,4.7,-2.45,-6.0
+889,Elijah Perryman,Utah State,2.24,0.69,1.55,89.0
+890,Brant Byers,Miami (OH),2.24,2.45,-0.22,234.0
+891,Jalen Hampton,Arkansas State,2.24,1.58,0.66,94.0
+892,Yoav Berman,Queens,2.23,2.16,0.07,85.0
+893,Josh Holloway,Texas A&M,2.23,1.13,1.11,80.0
+894,Dylan Williamson,Towson,2.23,2.37,-0.14,47.0
+895,Owen Dease,Valparaiso,2.22,2.09,0.14,52.0
+896,Jonathan Powell,North Carolina,2.22,1.18,1.05,89.0
+897,Kowacie Reeves Jr.,Georgia Tech,2.22,1.55,0.67,-48.0
+898,Jurian Dixon,UC Irvine,2.22,1.49,0.72,169.0
+899,Jahari Williamson,Kent State,2.22,2.86,-0.64,86.0
+900,Quinn Woidke,Kent State,2.21,2.59,-0.37,35.0
+901,Austin Benigni,Navy,2.21,2.35,-0.14,221.0
+902,Shammah Scott,Akron,2.21,3.19,-0.98,222.0
+903,Maki Johnson,East Tennessee State,2.21,1.8,0.4,177.0
+904,Darryl Simmons II,Saint Bonaventure,2.2,3.23,-1.02,63.0
+905,Victor Valdes,Troy,2.2,0.91,1.29,89.0
+906,Javan Simmons,Ohio,2.2,2.76,-0.57,-30.0
+907,Sheldon Williams,Texas A&M-Corpus Christi,2.2,0.98,1.22,63.0
+908,Tobi Lawal,Virginia Tech,2.2,1.34,0.86,-22.0
+909,Liam Campbell,Saint Mary's,2.19,1.47,0.72,130.0
+910,Tavarus Webb,Georgia Southern,2.19,2.54,-0.35,3.0
+911,Aiden Tobiason,Temple,2.19,2.61,-0.43,47.0
+912,Riley Mulvey,Siena,2.18,1.46,0.72,88.0
+913,Gavin Walsh,UNC Wilmington,2.18,1.1,1.07,156.0
+914,Tayshawn Comer,Nevada,2.18,1.71,0.47,124.0
+915,Marvin McGhee IV,UC Santa Barbara,2.18,1.7,0.48,66.0
+916,Nils Machowski,Wofford,2.18,2.67,-0.49,34.0
+917,Brent Bland,Saint Peter's,2.17,1.33,0.84,15.0
+918,Roman Siulepa,Pittsburgh,2.17,1.35,0.82,-41.0
+919,Kael Combs,Iowa,2.16,1.14,1.01,136.0
+920,Corey Thomas,Bradley,2.15,0.85,1.3,73.0
+921,Chandler Pigge,Harvard,2.14,0.96,1.18,75.0
+922,Brody Whitaker,Valparaiso,2.13,1.83,0.3,51.0
+923,Isaac Garrett,Oakland,2.12,1.89,0.23,-51.0
+924,Ahmad Robinson,UAB,2.12,1.08,1.04,62.0
+925,Omaha Biliew,Wake Forest,2.11,1.15,0.97,53.0
+926,Ahmad Nowell,VCU,2.11,2.31,-0.19,46.0
+927,Elias Rapieque,Kansas State,2.11,1.21,0.91,27.0
+928,Kellen Pickett,Wright State,2.11,0.63,1.48,129.0
+929,Aleksas Bieliauskas,Wisconsin,2.11,1.23,0.87,84.0
+930,A'lahn Sumler,Charleston Southern,2.11,2.47,-0.36,25.0
+931,Brandin Cummings,Pittsburgh,2.1,3.12,-1.03,-6.0
+932,Dylan Andrews,Boise State,2.09,2.12,-0.02,46.0
+933,Cooper Bowser,Furman,2.09,1.62,0.47,-30.0
+934,Josh Reed,Penn State,2.09,2.03,0.07,-146.0
+935,Hamad Mousa,Cal Poly,2.09,2.69,-0.6,-36.0
+936,Noah Ross,UNC Wilmington,2.08,1.22,0.86,165.0
+937,Gavin Griffiths,Temple,2.07,0.04,2.03,67.0
+938,Ben Vander Wal,Furman,2.06,2.02,0.05,25.0
+939,Keyshuan Tillery,Cincinnati,2.06,0.68,1.38,39.0
+940,Wilson Dubinsky,Marshall,2.06,2.22,-0.16,97.0
+941,Cam'Ron Fletcher,High Point,2.05,1.93,0.12,116.0
+942,Jaden Jackson,South Dakota State,2.05,1.34,0.71,22.0
+943,Andrew Holifield,Lamar,2.05,0.95,1.1,-50.0
+944,Caleb Williams,Georgetown,2.04,1.83,0.21,-6.0
+945,Jackson Hicke,Princeton,2.04,2.04,0.0,-83.0
+946,Matthew Mors,South Dakota State,2.03,1.74,0.29,54.0
+947,Chandler Jackson,Milwaukee,2.03,2.41,-0.38,27.0
+948,Will Hornseth,Northern Iowa,2.03,1.0,1.03,101.0
+949,Francis Folefac,Siena,2.03,0.48,1.55,106.0
+950,Austin Swartz,Creighton,2.03,1.98,0.05,-40.0
+951,Chase Johnston,High Point,2.03,2.72,-0.7,130.0
+952,Isaiah Brickner,Idaho,2.02,1.11,0.92,79.0
+953,Tyren Moore,Georgia Southern,2.02,3.18,-1.15,10.0
+954,Jalen Haralson,Notre Dame,2.02,1.15,0.87,-93.0
+955,Sincere Malone,Nicholls State,2.02,0.8,1.22,-53.0
+956,All Wright,Xavier,2.02,2.75,-0.73,-11.0
+957,Kalen Garry,South Dakota State,2.01,1.98,0.03,6.0
+958,Sean Newman Jr.,San Diego State,2.01,2.32,-0.3,79.0
+959,Ace Valentine,UMBC,2.01,2.6,-0.59,223.0
+960,Eli Shetlar,Drake,2.0,1.88,0.12,-16.0
+961,Justin Wright,UNC Asheville,2.0,1.93,0.07,24.0
+962,AJ Bates,Louisiana Tech,2.0,1.97,0.03,49.0
+963,Morgan Safford,Kent State,2.0,1.74,0.25,63.0
+964,Paul Djobet,Omaha,2.0,1.62,0.38,17.0
+965,Jake Heidbreder,Fresno State,1.99,1.37,0.62,-25.0
+966,Davion Sykes,Southern Illinois,1.99,0.21,1.79,68.0
+967,Kevair Kennedy,Merrimack,1.99,1.49,0.5,110.0
+968,Kolton Mitchell,Idaho,1.99,2.09,-0.1,31.0
+969,Michael Eley,Hampton,1.99,3.14,-1.16,-15.0
+970,Xander Pintelon,Florida Atlantic,1.98,0.71,1.27,67.0
+971,Gicarri Harris,Purdue,1.97,1.19,0.78,-14.0
+972,Efe Demirel,Grand Canyon,1.97,0.2,1.78,117.0
+973,Anias Futrell,Lindenwood,1.97,0.84,1.12,45.0
+974,Jo'el Emanuel,William & Mary,1.97,1.92,0.05,84.0
+975,Cian Medley,Kent State,1.96,1.79,0.17,104.0
+976,Jadrian Tracey,VCU,1.96,1.62,0.35,131.0
+977,Joshua Ingram,Lehigh,1.96,0.93,1.03,4.0
+978,Roberts Blums,Davidson,1.95,2.11,-0.17,67.0
+979,Daniel Jacobsen,Purdue,1.94,0.78,1.16,6.0
+980,Jaylen Smith,East Tennessee State,1.94,1.59,0.35,130.0
+981,Gus Yalden,Vermont,1.93,2.34,-0.41,190.0
+982,Tahlan Pettway,Western Carolina,1.93,2.19,-0.26,34.0
+983,Elijah Saunders,Maryland,1.92,1.64,0.28,-158.0
+984,Raysean Seamster,UT Arlington,1.92,0.48,1.44,29.0
+985,Adrian McIntyre,San Diego,1.92,2.33,-0.41,-88.0
+986,Zyree Collins,Austin Peay,1.91,1.11,0.8,148.0
+987,Jalen Shelley,Loyola Marymount,1.91,0.47,1.44,24.0
+988,Grant Asman,Lipscomb,1.9,0.77,1.13,28.0
+989,Kayvaun Mulready,Georgetown,1.9,0.97,0.92,-26.0
+990,David Fuchs,San Francisco,1.9,1.0,0.9,10.0
+991,ND Okafor,Washington State,1.89,0.53,1.36,19.0
+992,Orlando Lovejoy,Detroit,1.89,1.41,0.48,-58.0
+993,TJ Hurley,Vermont,1.88,2.57,-0.69,131.0
+994,Marcus Banks,Massachusetts,1.88,2.17,-0.29,65.0
+995,Christian Gurdak,Virginia Tech,1.88,0.29,1.59,59.0
+996,Samuel Dada,Western Carolina,1.88,1.76,0.12,33.0
+997,DJ Richards,McNeese State,1.88,2.23,-0.36,189.0
+998,Nick Ellington,George Mason,1.87,-0.37,2.24,69.0
+999,Brandon Noel,Ohio State,1.87,1.55,0.32,60.0
+1000,Melih Tunca,Penn State,1.86,2.09,-0.23,-80.0
+1001,Adam Hinton,Cornell,1.86,2.83,-0.97,75.0
+1002,Tey Barbour,Harvard,1.86,2.07,-0.21,88.0
+1003,Ryan Kalambay,Detroit,1.85,-0.06,1.9,37.0
+1004,Elijah Elliott,New Mexico State,1.85,1.77,0.07,79.0
+1005,Jared Turner,Old Dominion,1.84,1.53,0.32,14.0
+1006,Javon Jackson,Murray State,1.84,1.78,0.06,51.0
+1007,Keaton Norris,Samford,1.83,1.66,0.17,103.0
+1008,Nojus Indrusaitis,Pittsburgh,1.83,1.61,0.22,-32.0
+1009,Tamario Adley,Central Michigan,1.83,2.07,-0.24,-62.0
+1010,Hunter Adam,Davidson,1.83,1.67,0.16,40.0
+1011,Michael Gray Jr.,Wichita State,1.83,0.77,1.06,178.0
+1012,Mike Williams III,Seton Hall,1.82,0.2,1.61,44.0
+1013,Enel St. Bernard,Indiana State,1.82,0.14,1.68,0.0
+1014,Todd Brogna,Merrimack,1.82,0.22,1.6,78.0
+1015,Ethan Roberts,Penn,1.82,2.15,-0.33,14.0
+1016,Yaphet Moundi,San Jose State,1.81,0.61,1.21,-17.0
+1017,Jaylin Henderson,Portland State,1.81,0.78,1.03,86.0
+1018,Davion Hill,Ball State,1.81,1.87,-0.06,-45.0
+1019,Jackson Paveletzke,Ohio,1.8,2.97,-1.16,-92.0
+1020,Jakevion Buckley,New Orleans,1.8,0.59,1.21,-65.0
+1021,Torey Alston,Middle Tennessee,1.8,0.6,1.2,-9.0
+1022,Peter Bandelj,Cal Poly,1.8,2.11,-0.31,-11.0
+1023,Brayden Fagbemi,UC Davis,1.79,0.88,0.91,-4.0
+1024,Tyler Spratt,Detroit,1.79,2.12,-0.33,4.0
+1025,Aidan Hadaway,Ohio,1.79,1.34,0.45,-2.0
+1026,Jacob Bannarbie,UNLV,1.79,1.11,0.67,66.0
+1027,Quion Williams,Arkansas-Pine Bluff,1.78,1.39,0.4,-186.0
+1028,Zaire Williams,Mercer,1.78,1.84,-0.05,76.0
+1029,Arnas Sakenis,SIU Edwardsville,1.77,-0.06,1.83,84.0
+1030,Erik Pratt,Stony Brook,1.77,1.89,-0.11,-13.0
+1031,Styles Phipps,Pepperdine,1.77,1.63,0.14,-203.0
+1032,Elijah Malone,Colorado,1.77,0.46,1.31,21.0
+1033,Tom Beattie,UC San Diego,1.77,0.5,1.27,91.0
+1034,Tate Sage,Iowa,1.77,2.08,-0.31,95.0
+1035,Kaden Metheny,Liberty,1.76,3.01,-1.24,121.0
+1036,Achor Achor,Mississippi State,1.76,0.41,1.35,-80.0
+1037,Dasonte Bowen,Saint Bonaventure,1.75,1.69,0.07,40.0
+1038,Jaiun Simon,Dayton,1.74,0.59,1.15,41.0
+1039,Christian Bliss,Delaware,1.74,1.77,-0.03,-189.0
+1040,Nicholas Shogbonyo,Texas A&M-Corpus Christi,1.74,1.12,0.62,51.0
+1041,Cam Gillus,Howard,1.73,1.25,0.48,223.0
+1042,Christian Henry,Fordham,1.73,0.55,1.19,66.0
+1043,Nils Cooper,UC Davis,1.73,1.55,0.17,12.0
+1044,Jordan Mason,Temple,1.72,1.25,0.47,105.0
+1045,Sam Silverstein,Illinois-Chicago,1.72,0.65,1.07,5.0
+1046,Jerrell Bellamy,Troy,1.72,0.97,0.75,105.0
+1047,Cooper Schwieger,Wake Forest,1.72,1.41,0.3,-22.0
+1048,Amari Reed,UT Arlington,1.72,-0.31,2.02,92.0
+1049,Jordan Battle,Old Dominion,1.71,1.96,-0.25,-86.0
+1050,Jordan Frison,Chattanooga,1.71,2.59,-0.88,-77.0
+1051,Brian Moore Jr.,Grand Canyon,1.71,2.1,-0.39,118.0
+1052,Tylik Weeks,Southern Mississippi,1.71,1.32,0.39,52.0
+1053,Carl Cherenfant,McNeese State,1.7,0.48,1.22,119.0
+1054,Tae Simmons,San Diego State,1.7,0.99,0.72,64.0
+1055,Jabez Jenkins,Belmont,1.7,-0.2,1.9,147.0
+1056,Harlan Obioha,West Virginia,1.69,-0.82,2.51,84.0
+1057,Davian Brown,Montana State,1.69,1.85,-0.16,55.0
+1058,Matas Deniusas,Tennessee-Martin,1.69,0.91,0.78,112.0
+1059,Michael Cooper,Wright State,1.69,2.83,-1.14,83.0
+1060,Kaleb Banks,DePaul,1.69,0.84,0.84,31.0
+1061,Robert Hinton,Harvard,1.69,0.91,0.77,43.0
+1062,Timotej Malovec,Miami (Fla.),1.68,1.22,0.46,176.0
+1063,Imanuel Zorgvol,Youngstown State,1.68,-0.48,2.16,-12.0
+1064,Abdul Momoh,Illinois-Chicago,1.68,0.33,1.34,79.0
+1065,DeShawn Gory,Fresno State,1.68,1.03,0.65,-63.0
+1066,Braden Sparks,Fairfield,1.68,2.11,-0.44,88.0
+1067,Shane Blakeney,Drexel,1.67,0.57,1.1,23.0
+1068,Brett White,Oakland,1.67,2.2,-0.53,66.0
+1069,Noah Feddersen,North Dakota State,1.67,1.23,0.44,92.0
+1070,Oskar Giltay,Stanford,1.67,-0.89,2.56,-9.0
+1071,Tyeree Bryan,Texas Tech,1.66,1.14,0.52,85.0
+1072,Zach Davis,Memphis,1.66,0.21,1.46,12.0
+1073,Grant Newell,Western Kentucky,1.66,1.13,0.53,51.0
+1074,Jayden Epps,Mississippi State,1.66,1.64,0.03,-138.0
+1075,Shawn Phillips Jr.,Missouri,1.66,-0.44,2.1,16.0
+1076,Avantae Parker,Queens,1.66,1.29,0.37,-45.0
+1077,Brandon Mitchell-Day,Dartmouth,1.66,0.04,1.62,-69.0
+1078,Omer Mayer,Purdue,1.66,1.92,-0.26,74.0
+1079,Djahi Binet,Southern Mississippi,1.66,0.85,0.8,27.0
+1080,Sergej Macura,Mississippi State,1.65,0.78,0.88,-13.0
+1081,Braedan Lue,Kennesaw State,1.65,0.33,1.32,38.0
+1082,Tyrell Ward,VCU,1.65,0.35,1.3,86.0
+1083,Joshua O'Garro,Cal State Northridge,1.65,1.05,0.6,17.0
+1084,Jan Vide,Loyola Marymount,1.65,0.79,0.85,48.0
+1085,Jack Collins,Monmouth,1.64,0.8,0.84,13.0
+1086,LJ Hackman,Western Kentucky,1.64,0.59,1.05,52.0
+1087,MJ Thomas,New Orleans,1.64,1.45,0.19,-76.0
+1088,Jadis Jones,Lindenwood,1.64,1.57,0.06,25.0
+1089,Dayton Forsythe,Oklahoma,1.64,1.67,-0.03,37.0
+1090,Daniel Rivera,UAB,1.64,0.49,1.15,30.0
+1091,Braden Hausen,High Point,1.63,1.12,0.51,265.0
+1092,Shilo Jackson,Le Moyne,1.62,1.04,0.58,14.0
+1093,Garrett Johnson,George Washington,1.62,2.64,-1.01,137.0
+1094,Ethan Copeland,Stetson,1.62,1.97,-0.35,-106.0
+1095,Colin Smith,UC Santa Barbara,1.61,1.81,-0.2,136.0
+1096,Garrett Sundra,Notre Dame,1.61,-0.08,1.69,33.0
+1097,Thierry Darlan,Santa Clara,1.61,0.5,1.11,117.0
+1098,Eli Ellis,South Carolina,1.61,1.97,-0.37,-9.0
+1099,Jose Roberto Tanchyn,UMBC,1.61,0.55,1.06,167.0
+1100,Mookie Cook,San Francisco,1.6,1.27,0.33,-8.0
+1101,Jovan Jester Jr.,UC Irvine,1.6,-1.06,2.66,35.0
+1102,Alex Wilkins,Furman,1.59,1.51,0.08,114.0
+1103,Lassina Traore,Texas,1.59,0.61,0.98,46.0
+1104,Danilo Jovanovich,Milwaukee,1.59,1.79,-0.2,-62.0
+1105,Tahj Staveskie,Incarnate Word,1.59,2.18,-0.59,-85.0
+1106,Max Green,Northwestern,1.59,1.28,0.31,60.0
+1107,Jaden Daughtry,Marist,1.58,-1.43,3.01,71.0
+1108,Jalen Haynes,Southern Illinois,1.58,0.31,1.27,45.0
+1109,"Dennis Parker, Jr.",Radford,1.58,1.15,0.43,14.0
+1110,Jack Stanton,Princeton,1.57,1.47,0.11,-64.0
+1111,Quel'Ron House,Southern Illinois,1.57,0.05,1.52,21.0
+1112,Augustinas Kiudulas,Colorado State,1.57,0.72,0.85,31.0
+1113,Jefferson De La Cruz Monegro,Cal State Fullerton,1.56,1.32,0.24,17.0
+1114,Aaron Hunkin-Claytor,Hawaii,1.56,0.07,1.49,118.0
+1115,Sean Logan,Davidson,1.56,-1.77,3.33,6.0
+1116,Devin Williams,Florida Atlantic,1.56,-0.02,1.58,5.0
+1117,Andrija Jelavic,Kentucky,1.55,0.21,1.34,38.0
+1118,Amir Lindsey,Albany,1.55,2.73,-1.18,-117.0
+1119,Jalen Reece,LSU,1.55,1.7,-0.15,-63.0
+1120,Marcus Wilson,UC Davis,1.54,1.41,0.13,26.0
+1121,Larry Hughes II,Cal State Northridge,1.54,1.73,-0.19,22.0
+1122,Jeremiah Davis,Montana State,1.54,0.94,0.59,35.0
+1123,Carmelo Pacheco,UCF,1.54,3.14,-1.6,41.0
+1124,Gianni Hunt,East Texas A&M,1.53,0.93,0.6,-122.0
+1125,Austin Parks,Toledo,1.53,0.94,0.59,97.0
+1126,Hunter Erickson,Hawaii,1.53,0.53,1.0,195.0
+1127,Greg Gordon,Long Island,1.53,1.18,0.35,40.0
+1128,Daimion Collins,South Florida,1.53,0.42,1.11,46.0
+1129,Brian Taylor,East Tennessee State,1.53,1.57,-0.05,164.0
+1130,Josh Ward,Cal State Fullerton,1.53,0.9,0.63,-50.0
+1131,Alden Applewhite,Georgia Southern,1.52,2.15,-0.63,23.0
+1132,AC Bryant,Jacksonville State,1.52,1.44,0.08,6.0
+1133,Ben Oosterbaan,St. Thomas (MN),1.52,0.67,0.84,155.0
+1134,Roderick Coffee III,Grambling,1.51,0.81,0.7,26.0
+1135,Tyler Thompson,Montana,1.51,0.7,0.81,47.0
+1136,Tidjiane Dioumassi,Western Carolina,1.51,2.02,-0.52,23.0
+1137,Mason Klabo,Illinois State,1.51,1.44,0.07,65.0
+1138,Blair Thompson,Columbia,1.5,1.46,0.04,-18.0
+1139,Ty-Laur Johnson,San Diego,1.49,0.52,0.97,-119.0
+1140,JT Pettigrew,Valparaiso,1.49,0.1,1.39,-2.0
+1141,Kohl Rosario,Kansas,1.48,0.59,0.89,44.0
+1142,Josh Rivera,Seton Hall,1.48,0.54,0.94,58.0
+1143,Darren Harris,Duke,1.48,1.2,0.28,132.0
+1144,Brendan Terry,Southeast Missouri State,1.48,0.74,0.74,35.0
+1145,Shelton Williams-Dryden,West Georgia,1.48,1.78,-0.3,-91.0
+1146,Parker Friedrichsen,Davidson,1.47,1.45,0.02,-32.0
+1147,Uriyah Rojas,Wyoming,1.47,1.43,0.04,65.0
+1148,Tanner Toolson,TCU,1.47,1.55,-0.09,6.0
+1149,Lino Mark,Rutgers,1.47,0.7,0.77,-56.0
+1150,Zach Bloch,Northern Colorado,1.46,1.76,-0.29,90.0
+1151,Kam Burton,Stephen F. Austin,1.46,2.19,-0.73,157.0
+1152,Carson Schwieger,Queens,1.46,2.44,-0.98,93.0
+1153,Isaac Taveras,Southern Mississippi,1.45,-0.32,1.77,32.0
+1154,J.R. Konieczny,Florida Gulf Coast,1.45,0.65,0.81,-11.0
+1155,Tre-Vaughn Minott,Portland State,1.45,0.43,1.02,35.0
+1156,Julius Mims,New Mexico State,1.44,1.24,0.2,-31.0
+1157,Keeyan Itejere,Rhode Island,1.44,-0.02,1.45,50.0
+1158,Braden East,Lamar,1.44,0.15,1.28,17.0
+1159,Taison Chatman,Ohio State,1.43,1.2,0.23,30.0
+1160,Michael McNair,Boston University,1.43,2.98,-1.55,7.0
+1161,Austin Williford,Saint Joseph's,1.43,0.14,1.28,34.0
+1162,Ryan Sabol,Buffalo,1.42,3.11,-1.69,20.0
+1163,AJ Storr,Ole Miss,1.42,1.7,-0.28,-123.0
+1164,Brandon Benjamin,Fairfield,1.42,1.32,0.1,37.0
+1165,Marvin McGhee III,Texas-Rio Grande Valley,1.41,1.24,0.17,88.0
+1166,Lewis Walker,North Carolina A&T,1.41,2.78,-1.37,-84.0
+1167,Hamed Olayinka,Florida International,1.41,-0.79,2.19,6.0
+1168,Justin Rochelin,Pacific,1.4,0.18,1.22,7.0
+1169,Luke Hunger,George Washington,1.4,1.57,-0.17,106.0
+1170,JJ Starling,Syracuse,1.4,0.5,0.9,-39.0
+1171,TJ Nadeau,Detroit,1.4,2.22,-0.83,-33.0
+1172,Elzie Harrington,San Diego State,1.39,0.39,1.0,58.0
+1173,Ahmet Jonovic,Bradley,1.38,0.18,1.2,76.0
+1174,AJ Levine,Penn,1.38,-0.4,1.78,-26.0
+1175,Andrej Shoshkikj,Stony Brook,1.38,0.69,0.69,-30.0
+1176,Grant Stubblefield,Omaha,1.37,0.38,0.99,-3.0
+1177,Carson Johnson,Denver,1.37,4.03,-2.67,-90.0
+1178,Javion Guy-King,Central Arkansas,1.37,0.65,0.72,54.0
+1179,Xavier Booker,UCLA,1.36,0.59,0.77,10.0
+1180,Tyler Betsey,Syracuse,1.36,2.42,-1.06,1.0
+1181,Rich Rolf,Youngstown State,1.36,1.24,0.12,42.0
+1182,Kenyon Goodin,Bellarmine,1.36,2.99,-1.63,9.0
+1183,Evan Chatman,UAB,1.36,0.11,1.25,60.0
+1184,Rashad King,LSU,1.35,0.23,1.12,-62.0
+1185,Johnathan Lawson,Arkansas-Little Rock,1.35,1.58,-0.22,-189.0
+1186,Finley Woodward,IU Indy,1.35,2.38,-1.03,-132.0
+1187,Christian Williams,Cal State Fullerton,1.35,0.45,0.9,1.0
+1188,Bubu Benjamin,George Washington,1.35,0.68,0.66,103.0
+1189,Harry Rouhliadeff,Hawaii,1.34,1.26,0.07,144.0
+1190,AJ Rohosy,Stanford,1.34,0.34,0.99,63.0
+1191,Lamin Sabally,Iona,1.33,1.48,-0.15,-33.0
+1192,Wilson Jacques,Fresno State,1.33,-0.29,1.62,1.0
+1193,Chase Thompson,Clemson,1.32,0.15,1.17,73.0
+1194,Peitok Machar,McNeese State,1.32,0.98,0.35,112.0
+1195,Matt Hayman,Arkansas State,1.32,1.21,0.11,50.0
+1196,Luke Moore,Central Arkansas,1.32,0.31,1.01,154.0
+1197,Jae'Coby Osborne,New Mexico State,1.32,1.22,0.11,38.0
+1198,Magoon Gwath,San Diego State,1.32,-1.11,2.43,14.0
+1199,Isaiah Walker,Xavier,1.32,1.71,-0.39,-97.0
+1200,Victory Onuetu,Hofstra,1.32,-0.77,2.09,75.0
+1201,Blake Barkley,East Tennessee State,1.32,1.51,-0.19,125.0
+1202,Chisom Okpara,Stanford,1.31,0.7,0.61,69.0
+1203,Scooter Williams Jr.,Louisiana Tech,1.31,0.63,0.69,5.0
+1204,Marcus Hall,Green Bay,1.31,2.38,-1.07,-29.0
+1205,Jayland Randall,New Mexico State,1.31,1.3,0.0,47.0
+1206,Keith Palek III,Missouri State,1.31,1.14,0.17,-27.0
+1207,Jamai Felt,Temple,1.3,-0.81,2.11,27.0
+1208,Alijah Arenas,USC,1.3,0.36,0.94,-32.0
+1209,Chol Machot,College of Charleston,1.3,-0.56,1.86,3.0
+1210,Justice Shoats,Siena,1.3,0.56,0.74,228.0
+1211,Ziare Wells,Oakland,1.29,1.14,0.16,4.0
+1212,Isaiah Gaines,Southeastern Louisiana,1.29,0.22,1.07,-72.0
+1213,Kameron Taylor,UNC Asheville,1.29,1.5,-0.2,-47.0
+1214,Dylan Grant,Rutgers,1.29,0.6,0.69,-70.0
+1215,Jaeden Mustaf,Georgia Tech,1.28,0.91,0.37,-126.0
+1216,Boden Skunberg,Illinois State,1.26,0.99,0.27,71.0
+1217,Gytis Nemeiksa,Hawaii,1.26,0.43,0.83,76.0
+1218,William Kermoury,Northeastern,1.26,2.48,-1.22,-76.0
+1219,Seydou Traore,Utah,1.26,0.01,1.25,-138.0
+1220,Andrija Grbovic,Arizona State,1.26,0.67,0.59,-31.0
+1221,Jaylon Johnson,Radford,1.25,1.49,-0.24,7.0
+1222,Luke Wilson,Appalachian State,1.25,-0.07,1.32,80.0
+1223,Tajavis Miller,New Mexico,1.25,0.39,0.86,91.0
+1224,Rihards Vavers,Washington State,1.25,2.52,-1.27,-27.0
+1225,Kalifa Sakho,Houston,1.25,0.17,1.08,80.0
+1226,Madden Collins,American,1.25,1.13,0.11,-45.0
+1227,Derrian Ford,Temple,1.25,2.72,-1.47,57.0
+1228,Andrija Vukovic,Oklahoma State,1.25,1.01,0.23,45.0
+1229,Declan Wucherpfennig,Fairfield,1.24,1.22,0.02,85.0
+1230,Avery Thomas II,Louisiana Tech,1.24,-0.1,1.34,-2.0
+1231,Angelo Brizzi,Buffalo,1.24,1.24,-0.01,18.0
+1232,Madison Durr,UNC Wilmington,1.23,1.17,0.07,74.0
+1233,Damoni Harrison,Charlotte,1.23,3.0,-1.77,15.0
+1234,Kam Woods,USC,1.23,0.64,0.59,-104.0
+1235,Daeshun Ruffin,Jackson State,1.23,2.06,-0.84,-224.0
+1236,Keith McKnight,Quinnipiac,1.22,0.71,0.52,22.0
+1237,Max Weisbrod,Northern Iowa,1.22,0.56,0.66,162.0
+1238,Braxton Stacker,Southeast Missouri State,1.22,-0.01,1.23,62.0
+1239,AJ Lopez,Richmond,1.22,2.35,-1.13,-29.0
+1240,Po'Boigh King,Sam Houston State,1.22,2.73,-1.51,30.0
+1241,Antonio Chandler,Siena,1.22,0.87,0.34,92.0
+1242,Brandon Williams,UCLA,1.21,0.67,0.54,54.0
+1243,Elijah Lewis,Marist,1.21,0.38,0.83,114.0
+1244,Justin Mullins,Northwestern,1.21,0.39,0.82,11.0
+1245,Dovydas Butka,Campbell,1.21,1.0,0.21,-34.0
+1246,Micah Octave,Florida A&M,1.21,0.22,0.99,26.0
+1247,Nick Coval,Davidson,1.21,1.82,-0.61,57.0
+1248,Luke Williams,Charleston Southern,1.21,1.95,-0.75,16.0
+1249,Dylan James,Georgia,1.21,-0.49,1.7,13.0
+1250,Brady Koehler,Notre Dame,1.2,-0.05,1.25,-57.0
+1251,Nikolaos Chitikoudis,Robert Morris,1.2,0.25,0.95,40.0
+1252,Jayden Brewer,Western Michigan,1.2,-0.05,1.25,-86.0
+1253,Joson Sanon,St. John's,1.2,0.3,0.9,173.0
+1254,Damon Wilkinson,South Dakota State,1.2,1.68,-0.48,-1.0
+1255,Cole McCormick,Central Arkansas,1.19,1.37,-0.18,84.0
+1256,Kasen Jennings,Appalachian State,1.19,0.85,0.34,72.0
+1257,Luke Almodovar,Southeast Missouri State,1.19,1.44,-0.25,93.0
+1258,Randy Brady,South Alabama,1.19,0.15,1.04,52.0
+1259,Jamal West Jr.,UTEP,1.19,0.37,0.82,-138.0
+1260,Mynor Strong,Toledo,1.18,0.5,0.69,112.0
+1261,Christian May,UNC Wilmington,1.18,0.98,0.2,128.0
+1262,Raúl Villar,Charlotte,1.18,1.48,-0.3,-23.0
+1263,Caleb Van De Griend,Idaho State,1.17,1.17,0.0,40.0
+1264,Maxim Logue,Florida Atlantic,1.17,0.61,0.56,36.0
+1265,JaVar Daniel,West Georgia,1.17,-0.16,1.33,-44.0
+1266,Martel Williams,California Baptist,1.17,0.42,0.75,166.0
+1267,Michael Duax,Florida Gulf Coast,1.16,0.46,0.71,-55.0
+1268,Xzavier Long,Hampton,1.16,0.26,0.9,-86.0
+1269,Theo Seng,Troy,1.16,1.28,-0.12,17.0
+1270,"Ryan Jackson, Jr.",William & Mary,1.16,0.73,0.43,74.0
+1271,Darren Buchanan Jr.,Rutgers,1.16,1.04,0.11,-117.0
+1272,Ashton Walker,La Salle,1.15,0.3,0.85,-135.0
+1273,Stevie Elam,Milwaukee,1.15,1.49,-0.34,-43.0
+1274,Ryan Soulis,Columbia,1.14,-0.03,1.17,64.0
+1275,AJ Swinton,Florida State,1.14,0.5,0.63,30.0
+1276,Josh Pascarelli,Colorado State,1.13,1.97,-0.84,16.0
+1277,Damari Wheeler-Thomas,North Dakota State,1.13,1.73,-0.6,124.0
+1278,Kael Robinson,Northern Kentucky,1.13,0.83,0.3,84.0
+1279,Ross Candelino,Lipscomb,1.13,1.72,-0.6,23.0
+1280,Kyle Pulliam,William & Mary,1.12,0.87,0.25,29.0
+1281,Elijah Jones,UTEP,1.12,0.81,0.31,-44.0
+1282,Andy Johnson,Illinois-Chicago,1.12,0.34,0.78,50.0
+1283,Tate McCubbin,Austin Peay,1.11,-0.01,1.12,95.0
+1284,Adam Olsen,South Alabama,1.11,1.43,-0.32,99.0
+1285,DeAndre Craig,Fort Wayne,1.11,1.67,-0.56,-60.0
+1286,Cord Stansberry,Western Carolina,1.11,1.46,-0.35,22.0
+1287,Viljami Vartiainen,Weber State,1.11,2.29,-1.18,61.0
+1288,Josh Odunowo,UMBC,1.1,1.23,-0.12,195.0
+1289,Kerr Kriisa,Cincinnati,1.1,0.5,0.6,49.0
+1290,"Darin Smith, Jr.",Central Connecticut,1.1,2.16,-1.06,49.0
+1291,Tai Turnage,Quinnipiac,1.1,1.23,-0.13,50.0
+1292,Triston Wilson,Presbyterian,1.1,0.83,0.27,0.0
+1293,Qadir Martin,Mercyhurst,1.1,0.55,0.55,10.0
+1294,Dominic Pangonis,Wright State,1.09,1.42,-0.32,152.0
+1295,Tre Beard,Cleveland State,1.09,3.69,-2.6,-208.0
+1296,Damien King,Tennessee-Martin,1.09,-0.1,1.19,75.0
+1297,Mayar Wol,Bowling Green,1.09,1.3,-0.22,55.0
+1298,Vincent Brady II,High Point,1.08,0.68,0.4,117.0
+1299,Sam Brown,Davidson,1.08,0.68,0.4,70.0
+1300,Jaden Winston,Manhattan,1.07,1.62,-0.55,-152.0
+1301,Dalton Scantlebury,Penn,1.07,-0.17,1.24,38.0
+1302,Bradyn Hubbard,Abilene Christian,1.07,-0.35,1.43,-21.0
+1303,Isaiah Elohim,Florida Atlantic,1.07,0.75,0.32,11.0
+1304,Jaylen Searles,Nicholls State,1.07,0.55,0.52,-68.0
+1305,Isaiah Sy,Oregon State,1.07,0.98,0.08,-42.0
+1306,Riley Fox,Yale,1.07,2.33,-1.27,102.0
+1307,"Rob Lee, Jr.",Lamar,1.07,1.85,-0.79,-13.0
+1308,Jahvin Carter,Middle Tennessee,1.06,1.62,-0.55,-18.0
+1309,Brett Decker Jr.,Liberty,1.06,2.95,-1.89,132.0
+1310,Dani Pounds,Tennessee Tech,1.05,0.5,0.56,0.0
+1311,Breylin Garcia,South Carolina Upstate,1.05,0.14,0.9,-1.0
+1312,Ryan Agarwal,Stanford,1.05,0.29,0.75,23.0
+1313,Rodney Brown Jr.,Loyola Marymount,1.04,1.32,-0.28,20.0
+1314,Isaiah Malone,Florida Gulf Coast,1.04,-0.5,1.55,-2.0
+1315,Babatunde Durodola,Temple,1.04,1.21,-0.17,50.0
+1316,Mason Gibson,Texas A&M-Corpus Christi,1.04,0.53,0.51,55.0
+1317,Andrew Alekseyenko,Colgate,1.04,1.51,-0.47,53.0
+1318,Collin Kuhl,Stetson,1.03,0.43,0.61,-63.0
+1319,Rashaan Mbemba,Colorado State,1.03,0.8,0.23,-12.0
+1320,Albert Vargas,Robert Morris,1.03,1.46,-0.43,81.0
+1321,Justin Thomas,Bowling Green,1.03,-0.59,1.61,79.0
+1322,Davion Bailey,Incarnate Word,1.03,1.95,-0.92,-106.0
+1323,Ariel Bland,Bethune-Cookman,1.02,0.12,0.9,-52.0
+1324,Kwo Agwa,Texas-Rio Grande Valley,1.01,0.42,0.6,-29.0
+1325,Jacob Beccles,Cornell,1.01,1.84,-0.83,12.0
+1326,Justin McBride,James Madison,1.01,1.71,-0.7,10.0
+1327,Julen Iturbe,American,1.01,0.86,0.15,60.0
+1328,Juanse Gorosito,San Diego,1.0,1.51,-0.5,-80.0
+1329,Jason Schofield,Marist,1.0,-0.16,1.16,46.0
+1330,Jordan Brathwaite,Yale,1.0,1.71,-0.71,106.0
+1331,Bilal Abdur-Rahman,Alabama A&M,1.0,1.44,-0.44,35.0
+1332,Montavious Myrick,Eastern Kentucky,1.0,1.24,-0.25,-102.0
+1333,Brady Shoulders,Mercer,0.99,0.32,0.67,3.0
+1334,Alyn Breed,NC State,0.99,0.35,0.64,41.0
+1335,Gabe Dynes,USC,0.99,-1.96,2.95,-24.0
+1336,Eli Rice,Penn State,0.99,0.49,0.5,-45.0
+1337,Jalen Quinn,Drake,0.98,1.38,-0.4,-99.0
+1338,Jaden Harris,Kennesaw State,0.98,1.47,-0.5,113.0
+1339,Legend Geeter,Detroit,0.98,1.2,-0.23,-19.0
+1340,Tanner Hayhurst,Southern Utah,0.98,2.07,-1.09,-52.0
+1341,Griffen Goodbary,Drake,0.97,0.91,0.06,10.0
+1342,Anthony Nimani,Cornell,0.97,2.11,-1.14,43.0
+1343,Dontrez Williams,Lindenwood,0.97,-0.98,1.96,74.0
+1344,Leo Beath,UC San Diego,0.97,-0.08,1.05,122.0
+1345,Aidan Burke,UC San Diego,0.97,1.3,-0.34,64.0
+1346,Jordan McCullum,East Tennessee State,0.97,-0.41,1.37,116.0
+1347,Tennessee Rainwater,Le Moyne,0.96,0.79,0.18,71.0
+1348,Jerone Morton,Washington State,0.96,2.29,-1.32,-90.0
+1349,Bryce Dortch,Rutgers,0.96,-0.69,1.65,15.0
+1350,Bryson Dawkins,Youngstown State,0.96,0.58,0.37,47.0
+1351,Ose Okojie,Howard,0.96,0.41,0.55,172.0
+1352,Sadiq White Jr.,Syracuse,0.95,-0.43,1.38,-45.0
+1353,Coleton Benson,New Orleans,0.95,2.46,-1.51,-94.0
+1354,Yame Butler,Butler,0.95,1.1,-0.15,-1.0
+1355,Montana Wheeler,Bradley,0.95,1.79,-0.85,54.0
+1356,Brian Waddell,Bellarmine,0.95,2.85,-1.9,-94.0
+1357,Asa Thomas,Furman,0.95,1.55,-0.6,32.0
+1358,Asim Jones,Quinnipiac,0.95,1.11,-0.17,20.0
+1359,Will Johnston,Richmond,0.94,2.25,-1.31,-12.0
+1360,Evan Otten,Idaho State,0.94,-0.6,1.54,-135.0
+1361,Jacoi Hutchinson,Longwood,0.94,0.87,0.07,31.0
+1362,Eddie Ricks III,James Madison,0.94,0.75,0.19,-33.0
+1363,Dante Harris,Tennessee State,0.94,1.24,-0.3,114.0
+1364,Roddie Anderson III,Xavier,0.94,0.53,0.41,-92.0
+1365,CJ Shaw,UC Santa Barbara,0.94,2.14,-1.2,53.0
+1366,Carlos Hart,Eastern Michigan,0.94,0.03,0.9,19.0
+1367,Jeremiah Jenkins,Brown,0.94,-0.22,1.16,-80.0
+1368,Bradey Henige,California Baptist,0.94,-0.23,1.17,101.0
+1369,Aidan Mahaney,UC Santa Barbara,0.94,1.93,-1.0,57.0
+1370,Niccolo Moretti,Florida Atlantic,0.93,0.81,0.12,17.0
+1371,Mason Miller,Murray State,0.93,1.32,-0.39,92.0
+1372,Quante Berry,Memphis,0.93,-0.5,1.43,-40.0
+1373,Isaiah Johnson-Arigu,St. Thomas (MN),0.93,0.94,-0.01,86.0
+1374,Andrea Holden,Wright State,0.93,-1.02,1.95,26.0
+1375,Rahmir Barno,Florida Gulf Coast,0.93,0.51,0.42,6.0
+1376,Buddy Hammer Jr.,North Texas,0.93,-0.0,0.93,-3.0
+1377,Adam Harakow,Wyoming,0.92,1.56,-0.64,49.0
+1378,Gavin Sykes,Long Beach State,0.92,2.01,-1.09,-68.0
+1379,Wilhelm Breidenbach,Grand Canyon,0.92,-0.19,1.11,79.0
+1380,Faizon Fields,Milwaukee,0.92,-0.09,1.01,-64.0
+1381,KJ Debrick,North Carolina A&T,0.91,-0.33,1.24,-23.0
+1382,Turner Buttry,Eastern Kentucky,0.91,3.01,-2.11,-47.0
+1383,Justin Ray,Monmouth,0.91,1.27,-0.37,46.0
+1384,Eric Dibami,Florida International,0.91,-0.88,1.79,30.0
+1385,Rashund Washington Jr,Illinois-Chicago,0.9,0.84,0.06,36.0
+1386,Jordan Ellerbee,Florida Gulf Coast,0.9,1.63,-0.73,25.0
+1387,Jordan Pyke,Incarnate Word,0.9,1.82,-0.92,-82.0
+1388,Jace Posey,TCU,0.9,0.89,0.01,1.0
+1389,Jeremy Elyzee,Southeastern Louisiana,0.9,-0.07,0.97,-92.0
+1390,Youri Fritz,Northeastern,0.9,0.4,0.5,-73.0
+1391,"Will James, Jr.",Toledo,0.89,0.74,0.15,42.0
+1392,Eemeli Yalaho,Washington State,0.89,1.87,-0.98,-70.0
+1393,Elijah Strong,South Carolina,0.88,1.12,-0.24,-26.0
+1394,Kobi Williams,Missouri State,0.88,1.74,-0.87,-1.0
+1395,Nick Janowski,St. Thomas (MN),0.88,1.32,-0.44,197.0
+1396,Jermaine Ballisager Webb,Portland,0.88,1.11,-0.24,-120.0
+1397,Braeden Speed,Loyola Maryland,0.87,2.09,-1.21,-110.0
+1398,Josiah LeGree,Morehead State,0.86,0.61,0.25,4.0
+1399,Nakavieon White,Georgia Southern,0.86,1.11,-0.25,-7.0
+1400,Johnny Radford,Eastern Washington,0.86,0.96,-0.1,63.0
+1401,Xavier Lipscomb,Mount St. Mary's,0.86,1.23,-0.37,-72.0
+1402,Alex Williams,Duquesne,0.85,2.02,-1.17,-22.0
+1403,Sam Towns,Bowling Green,0.85,-0.41,1.26,76.0
+1404,TJ Wainwright,Pacific,0.85,1.19,-0.34,47.0
+1405,Richard Goods,Stony Brook,0.85,0.39,0.46,-35.0
+1406,Nick Jones,Wagner,0.84,0.14,0.71,-13.0
+1407,Boden Kapke,Boston College,0.84,-0.1,0.94,-120.0
+1408,Nasir Mann,Queens,0.84,2.31,-1.47,-47.0
+1409,David Thomas,Richmond,0.84,0.43,0.41,44.0
+1410,Jonah Butler,Stony Brook,0.84,0.31,0.53,16.0
+1411,Joseph Grahovac,Saint Bonaventure,0.84,0.32,0.52,39.0
+1412,Jackson Munro,Dartmouth,0.84,1.3,-0.46,-83.0
+1413,C.J. O'Hara,Green Bay,0.84,0.97,-0.13,-30.0
+1414,Taj Manning,Kansas State,0.83,-0.85,1.68,-80.0
+1415,George Marshall,Morehead State,0.83,1.67,-0.84,-65.0
+1416,Bahsil Laster,UT Arlington,0.83,-0.5,1.33,88.0
+1417,Willie Williams,Northwestern State,0.83,-0.28,1.12,-65.0
+1418,Trent Johnson,Houston Christian,0.83,1.06,-0.23,-129.0
+1419,Jaquan Womack,Towson,0.83,-0.85,1.68,60.0
+1420,Isaiah Coleman,Oklahoma State,0.83,-0.09,0.92,-35.0
+1421,Jack Janicki,Wisconsin,0.83,-0.4,1.23,61.0
+1422,Isaiah Abraham,Georgetown,0.83,0.22,0.61,-3.0
+1423,Apostolos Roumoglou,Richmond,0.83,-0.66,1.49,47.0
+1424,Nathan Claerbaut,Central Michigan,0.83,0.53,0.29,-77.0
+1425,Nick Dorn,Indiana,0.82,1.5,-0.68,28.0
+1426,Ahmad Henderson II,Illinois-Chicago,0.82,0.7,0.11,13.0
+1427,Dayan Nessah,Cleveland State,0.82,1.59,-0.78,-103.0
+1428,Gus Etchison,Idaho State,0.82,1.71,-0.89,-22.0
+1429,Julien Gomez,Texas-Rio Grande Valley,0.81,1.27,-0.46,71.0
+1430,DJ Thomas,West Virginia,0.81,0.93,-0.12,64.0
+1431,Jamison Guerra,Idaho State,0.81,2.12,-1.3,-87.0
+1432,KJ Tenner,Murray State,0.81,1.08,-0.26,-23.0
+1433,Caleb Shaw,Grand Canyon,0.81,0.29,0.52,74.0
+1434,Ryan Curry,Army,0.8,1.64,-0.83,-161.0
+1435,Fatt Hill,George Mason,0.8,0.21,0.59,29.0
+1436,Devon Malcolm,California Baptist,0.8,-1.06,1.86,27.0
+1437,Mike Loughnane,Northeastern,0.79,2.15,-1.36,-161.0
+1438,Kamari Lands,Middle Tennessee,0.79,0.66,0.13,-93.0
+1439,Jacolb Fredson-Cole,McNeese State,0.79,-0.42,1.21,46.0
+1440,Derin Saran,UC Irvine,0.79,-1.13,1.92,129.0
+1441,Chance Trujillo,Utah Tech,0.78,1.7,-0.91,-43.0
+1442,Bol Dengdit,UC San Diego,0.78,0.25,0.53,67.0
+1443,Zion Sensley,UC Santa Barbara,0.78,1.12,-0.34,53.0
+1444,DaMariee Jones,Southern,0.78,1.01,-0.23,-29.0
+1445,Malek Gomma,Weber State,0.77,0.72,0.06,65.0
+1446,Ja'Corey Robinson,Austin Peay,0.77,0.24,0.53,63.0
+1447,Te'Jon Sawyer,Montana,0.77,0.4,0.36,-34.0
+1448,Hosana Kitenge,UC Santa Barbara,0.76,-0.07,0.83,57.0
+1449,Tomas Thrastarson,Washington State,0.76,0.35,0.4,12.0
+1450,Yann Farell,Sacred Heart,0.75,1.98,-1.23,-64.0
+1451,Markhi Strickland,North Dakota State,0.75,0.77,-0.02,167.0
+1452,Kamrin Oriol,North Florida,0.74,2.95,-2.2,-325.0
+1453,Troy Cicero Jr.,Loyola Maryland,0.74,0.81,-0.07,66.0
+1454,Javon Ruffin,Bowling Green,0.74,0.67,0.07,83.0
+1455,Alex Chaikin,UC San Diego,0.74,1.13,-0.39,103.0
+1456,N'famara Dabo,Brown,0.73,-0.61,1.34,-97.0
+1457,Logan Imes,Notre Dame,0.73,0.17,0.56,-44.0
+1458,Ernest Shelton,Merrimack,0.73,1.19,-0.47,52.0
+1459,Cameron Fens,South Dakota,0.73,0.01,0.72,-36.0
+1460,Salim London,UAB,0.72,-0.11,0.83,69.0
+1461,Hayden Wood,Jacksonville,0.72,1.79,-1.07,-61.0
+1462,Bernie Blunt,Mercyhurst,0.72,1.77,-1.06,15.0
+1463,Jacob Walker,Sam Houston State,0.71,1.66,-0.94,31.0
+1464,Mohammad Habhab,Eastern Michigan,0.71,-0.57,1.28,-92.0
+1465,Seth Amunrud,Montana State,0.71,1.64,-0.92,48.0
+1466,D'Aundre Samuels,Houston Christian,0.71,0.1,0.62,-71.0
+1467,Jermaine O'Neal Jr.,SMU,0.71,0.37,0.34,29.0
+1468,Xavier Hall,Indiana State,0.71,0.36,0.35,-24.0
+1469,Joey Chammaa,Arkansas State,0.7,1.21,-0.51,17.0
+1470,Elijah Chol,UC Irvine,0.7,-0.71,1.41,74.0
+1471,Johan Nziemi,Longwood,0.69,0.51,0.18,-18.0
+1472,Gabe Cupps,Ohio State,0.69,0.31,0.38,37.0
+1473,Bryce Eaton,Saint Peter's,0.69,1.06,-0.37,25.0
+1474,Tommy Kamarad,Winthrop,0.68,0.08,0.6,28.0
+1475,Shon Abaev,Cincinnati,0.68,-0.74,1.42,68.0
+1476,Josiah Hammons,Illinois-Chicago,0.68,2.06,-1.38,21.0
+1477,Antonio Chol,New Mexico,0.68,0.96,-0.28,199.0
+1478,Legend Smiley,San Francisco,0.68,1.53,-0.85,5.0
+1479,Jason Nelson,Youngstown State,0.68,0.1,0.58,63.0
+1480,Gavin Gores,Wyoming,0.68,0.48,0.2,30.0
+1481,RJ Johnson,Rhode Island,0.68,0.71,-0.04,4.0
+1482,Jonah Hinton,Rhode Island,0.68,0.05,0.63,73.0
+1483,Danny Carbuccia,Massachusetts,0.68,1.39,-0.71,24.0
+1484,Ryan Myers,Western Kentucky,0.68,1.44,-0.76,35.0
+1485,Andrew Ball,Monmouth,0.68,0.3,0.37,92.0
+1486,Simon Hildebrandt,Washington State,0.68,0.97,-0.3,23.0
+1487,Landon Seaman,Cal State Fullerton,0.67,1.82,-1.15,29.0
+1488,Logan McIntire,Central Michigan,0.67,1.79,-1.12,-53.0
+1489,Adria Rodriguez,Washington State,0.67,-0.76,1.43,-30.0
+1490,Ivan Juric,Penn State,0.66,1.32,-0.66,-97.0
+1491,James Okonkwo,Utah,0.66,-0.29,0.96,-122.0
+1492,Percy Daniels,Tulane,0.66,0.07,0.59,-102.0
+1493,Jon Carroll,Morehead State,0.66,1.32,-0.66,-63.0
+1494,Dan Gherezgher,Northern Kentucky,0.66,1.89,-1.23,47.0
+1495,Jackson Rasmussen,Idaho,0.65,0.11,0.54,78.0
+1496,Deshaun Jackson Jr.,Mercyhurst,0.65,0.14,0.51,49.0
+1497,Dusty Stromer,Grand Canyon,0.65,0.05,0.59,114.0
+1498,Cam McDowell,Tarleton State,0.64,0.5,0.14,6.0
+1499,Sam Donald,Bellarmine,0.63,1.15,-0.52,-8.0
+1500,John Broom,South Alabama,0.63,0.84,-0.21,-10.0
+1501,Jack Payne,Idaho,0.63,0.44,0.19,-17.0
+1502,Casmir Chavis,UT Arlington,0.62,-0.5,1.13,-9.0
+1503,Giovanni Emejuru,East Carolina,0.62,0.38,0.24,-166.0
+1504,Jalen Pitre,Tennessee State,0.62,-0.01,0.63,97.0
+1505,Preston Fowler,James Madison,0.62,0.5,0.12,46.0
+1506,Kade Sebastian,American,0.62,0.26,0.36,9.0
+1507,Almar Atlason,Miami (OH),0.61,1.34,-0.73,103.0
+1508,Xavier Amos,Loyola Chicago,0.61,-0.1,0.71,-65.0
+1509,Collin Mulholland,Chattanooga,0.61,1.19,-0.58,21.0
+1510,Tamaury Releford,Morehead State,0.6,-0.83,1.43,-13.0
+1511,Harrison Carrington,UC Irvine,0.59,0.34,0.25,45.0
+1512,Marcus Kell,Western Carolina,0.59,1.25,-0.66,10.0
+1513,David Castillo,Kansas State,0.59,0.74,-0.15,-97.0
+1514,Mostapha El Moutaouakkil,Jacksonville State,0.58,-0.75,1.33,-2.0
+1515,Rob Diaz,Long Beach State,0.58,0.09,0.49,-97.0
+1516,Troy Glover II,Bowling Green,0.57,-0.17,0.74,66.0
+1517,Jayce Nathaniel,Illinois-Chicago,0.57,0.37,0.2,7.0
+1518,Deywilk Tavarez,Loyola Chicago,0.57,0.59,-0.03,-87.0
+1519,Daniel Johnson,Hampton,0.56,-0.37,0.94,-61.0
+1520,Yohan Traore,Butler,0.56,2.25,-1.69,-46.0
+1521,Brody Rowbury,Idaho,0.56,0.52,0.04,25.0
+1522,Mike Woods,Navy,0.56,-0.14,0.7,113.0
+1523,Jonathan Griman,California Baptist,0.56,-0.77,1.33,109.0
+1524,Omari Witherspoon,Pittsburgh,0.56,-0.48,1.03,-48.0
+1525,Felix Kossaras,Colorado,0.56,0.81,-0.25,29.0
+1526,Tye Dorset,Merrimack,0.55,0.43,0.13,67.0
+1527,DA Houston,Texas A&M-Corpus Christi,0.55,0.13,0.43,18.0
+1528,Landon Lewis,Brown,0.55,-0.2,0.75,-82.0
+1529,Dok Muordar,Monmouth,0.55,-0.73,1.28,33.0
+1530,Kenyon Aguino,Montana,0.55,-0.06,0.61,9.0
+1531,Ryan Dufault,St. Thomas (MN),0.55,1.97,-1.42,19.0
+1532,Andrej Kostic,Kansas State,0.55,2.26,-1.71,-20.0
+1533,Mathis Courbon,Murray State,0.55,1.19,-0.65,24.0
+1534,Amar Amkou,Florida Atlantic,0.54,1.23,-0.69,24.0
+1535,Jac Mani,Fresno State,0.54,-0.53,1.07,46.0
+1536,Josiah Davis,Cal State Northridge,0.53,0.99,-0.46,-33.0
+1537,Joel Armotrading,Nevada,0.53,-1.07,1.6,22.0
+1538,Kyler D'Augustino,IU Indy,0.53,2.17,-1.64,-166.0
+1539,Jaylen Peterson,Presbyterian,0.53,-0.32,0.85,-77.0
+1540,Charlie Williams,Lipscomb,0.52,0.2,0.32,-41.0
+1541,Sam Alamutu,Wright State,0.52,0.09,0.43,-1.0
+1542,AJ Casey,Evansville,0.52,0.74,-0.21,-289.0
+1543,Andre Henry,UC Irvine,0.52,0.52,0.0,56.0
+1544,Allen Strothers,East Tennessee State,0.52,-0.54,1.07,77.0
+1545,Kiwane Garris Jr,Cal State Fullerton,0.52,1.19,-0.67,-3.0
+1546,Biko Johnson,Idaho,0.51,0.09,0.42,32.0
+1547,Maban Jabriel,Queens,0.51,1.67,-1.17,-82.0
+1548,Redd Thompson Jr.,Longwood,0.51,1.39,-0.88,98.0
+1549,Aly Tounkara,Arkansas State,0.5,-1.5,2.01,74.0
+1550,Cameron Faas,Fresno State,0.5,-0.05,0.55,36.0
+1551,Evan Haywood,Butler,0.5,1.08,-0.58,-33.0
+1552,Logan Kinsey,Denver,0.5,2.12,-1.62,-47.0
+1553,Antoine Lorick III,Tennessee State,0.5,0.89,-0.39,40.0
+1554,Dylan Brumfield,Southern Mississippi,0.5,0.14,0.36,18.0
+1555,Ring Malith,SIU Edwardsville,0.5,0.2,0.3,21.0
+1556,Emondrek Erkins-Ford,Jacksonville State,0.5,0.92,-0.42,-27.0
+1557,Anthony Finkley,Saint Joseph's,0.5,-0.05,0.55,40.0
+1558,Dante Censori-Hercules,Portland,0.5,0.6,-0.11,-73.0
+1559,Etienne Strothers,Hampton,0.5,-0.07,0.56,-25.0
+1560,Franck Emmou,Texas State,0.5,2.21,-1.72,68.0
+1561,Iaroslav Niagu,Jacksonville State,0.49,-1.13,1.62,-3.0
+1562,Godslove Nwabude,Eastern Michigan,0.49,-0.88,1.37,-60.0
+1563,Ben Bradford,Charlotte,0.49,0.71,-0.22,-41.0
+1564,Greg Jones,American,0.48,0.73,-0.25,6.0
+1565,Scotty Middleton,Tulane,0.48,0.19,0.29,-47.0
+1566,Franck Yetna,Texas A&M-Corpus Christi,0.48,0.65,-0.17,-39.0
+1567,Jayden Jackson,California Baptist,0.48,0.0,0.48,114.0
+1568,Freddy Hicks,Tarleton State,0.48,0.23,0.25,-37.0
+1569,Ryan Abelman,Northern Arizona,0.48,0.84,-0.36,-119.0
+1570,Damarius Owens,Marquette,0.47,0.09,0.39,-47.0
+1571,Curtis Givens III,Memphis,0.47,1.36,-0.89,-65.0
+1572,Sebastian Akins,Wake Forest,0.47,0.01,0.46,3.0
+1573,Anton Brookshire,Austin Peay,0.47,0.74,-0.27,116.0
+1574,Arman Madi,Sacramento State,0.46,0.6,-0.13,-78.0
+1575,Jalen Tot,Appalachian State,0.46,1.07,-0.6,89.0
+1576,Cenker Evran,Texas A&M-Corpus Christi,0.46,-0.51,0.96,52.0
+1577,Uzziah Buntyn,South Dakota,0.45,1.21,-0.76,4.0
+1578,Emmett Marquardt,Eastern Washington,0.45,1.18,-0.73,-64.0
+1579,Jacob Dar,Seton Hall,0.45,0.83,-0.38,32.0
+1580,Jalen Griffith,Western Michigan,0.45,2.3,-1.85,-85.0
+1581,Adrian Myers,San Jose State,0.44,0.97,-0.52,-206.0
+1582,Armelo Boone,Western Kentucky,0.44,-0.49,0.93,21.0
+1583,Aidan Shaw,Boston College,0.44,-0.99,1.43,-116.0
+1584,Ethan Duncan,Lipscomb,0.44,1.54,-1.1,48.0
+1585,Lukas Walls,Radford,0.43,1.36,-0.93,-1.0
+1586,Tyler Kropp,Northwestern,0.42,0.15,0.26,-19.0
+1587,RaSheed Jones,Coastal Carolina,0.41,0.33,0.09,-80.0
+1588,Malek Abdelgowad,Southern,0.41,0.7,-0.29,-55.0
+1589,Josiah Shackelford,Bowling Green,0.41,0.8,-0.39,89.0
+1590,Tyler Houser,Delaware,0.41,1.11,-0.7,-68.0
+1591,Kaden Powers,Rutgers,0.41,-0.08,0.49,-66.0
+1592,Angel Montas Jr.,UMass Lowell,0.41,1.67,-1.26,16.0
+1593,Jacob Conner,Dayton,0.4,-0.48,0.88,53.0
+1594,Isaiah Carr,Drake,0.4,-1.0,1.41,-16.0
+1595,Luke Jungers,Iona,0.4,1.02,-0.62,44.0
+1596,Trent Mosquera,Le Moyne,0.39,0.34,0.05,-18.0
+1597,Kendyl Sanders,Utah,0.39,0.14,0.25,-86.0
+1598,Hasan Abdul Hakim,Memphis,0.39,-1.02,1.41,-8.0
+1599,Kam Craft,Georgia Tech,0.39,1.58,-1.19,-9.0
+1600,Camp Wagner,Indiana State,0.39,0.51,-0.12,-66.0
+1601,Brendan Coyle,Siena,0.39,0.73,-0.34,188.0
+1602,Justin Kirby,Miami (OH),0.39,1.02,-0.63,37.0
+1603,Chris Fields Jr.,Campbell,0.38,-0.73,1.12,-18.0
+1604,Simon Majok,Memphis,0.38,-0.15,0.54,21.0
+1605,Ivan Njegovan,Ohio State,0.38,-0.64,1.02,12.0
+1606,Masai Troutman,George Mason,0.38,0.02,0.36,66.0
+1607,Thomas Ndong,California Baptist,0.38,-1.3,1.68,57.0
+1608,Parby Kabamba,Marist,0.37,-0.44,0.82,119.0
+1609,Emmanuel Okorafor,Wichita State,0.37,-1.02,1.39,-14.0
+1610,Josiah Parker,Florida Atlantic,0.37,0.17,0.2,-36.0
+1611,Tate Darner,Chattanooga,0.37,1.46,-1.09,18.0
+1612,Ajay Sheldon,Ohio,0.37,0.53,-0.16,-47.0
+1613,Truman Byrne,Central Arkansas,0.37,1.59,-1.22,89.0
+1614,Learic Davis,South Carolina Upstate,0.37,-0.11,0.48,-36.0
+1615,Chris Lockett,Jacksonville,0.37,1.01,-0.64,-73.0
+1616,Josh Ogundele,Hampton,0.36,0.04,0.32,7.0
+1617,K'Jei Parker,Massachusetts,0.36,1.54,-1.18,-9.0
+1618,Justice Williams,Western Michigan,0.36,1.52,-1.16,-62.0
+1619,Max Frazier,Central Connecticut,0.35,0.23,0.12,-10.0
+1620,"Jerome Brewer, Jr.",La Salle,0.35,0.32,0.04,-64.0
+1621,Cade Norris,Samford,0.35,0.92,-0.57,31.0
+1622,Derrick Talton Jr,Buffalo,0.35,0.69,-0.34,13.0
+1623,Trent Middleton Jr.,North Carolina A&T,0.35,1.08,-0.73,-67.0
+1624,LJ Thomas,Old Dominion,0.34,0.72,-0.37,-59.0
+1625,Trevon Blassingame,Idaho,0.34,-0.31,0.65,7.0
+1626,Daniel Hankins-Sanford,Massachusetts,0.34,0.03,0.32,23.0
+1627,Geoff Sprouse,American,0.34,1.87,-1.53,36.0
+1628,Sola Adebisi,The Citadel,0.34,0.46,-0.13,-160.0
+1629,Mikale Stevenson,Fort Wayne,0.34,0.43,-0.09,-125.0
+1630,Ramone Seals,Kennesaw State,0.34,-0.25,0.59,67.0
+1631,Nate Brafford,Charleston Southern,0.33,0.03,0.31,23.0
+1632,Robert Fields,Texas State,0.33,0.57,-0.24,32.0
+1633,Cody Pennebaker,Lamar,0.33,0.53,-0.2,-22.0
+1634,Noah Batchelor,Buffalo,0.33,1.54,-1.21,48.0
+1635,Patrick McMahon,Montana State,0.33,0.54,-0.21,3.0
+1636,Marqueas Bell,Southeast Missouri State,0.33,0.98,-0.65,52.0
+1637,Anquan Hill,Sacred Heart,0.33,1.02,-0.69,-24.0
+1638,Chris Mubiru,Northwestern State,0.33,0.13,0.2,-72.0
+1639,Maguire Mitchell,IU Indy,0.32,1.11,-0.79,-88.0
+1640,Sean Blake,Vermont,0.32,0.22,0.1,151.0
+1641,DJ Patrick,UNC Asheville,0.32,0.47,-0.15,2.0
+1642,Tyler Boston,Holy Cross,0.32,0.96,-0.64,-120.0
+1643,Noah Pagotto,East Texas A&M,0.32,0.56,-0.24,-162.0
+1644,Justin Begg,Sam Houston State,0.31,0.02,0.29,82.0
+1645,Ryan Crotty,Oklahoma State,0.31,0.52,-0.21,19.0
+1646,Noah Barnett,Vermont,0.31,0.41,-0.1,45.0
+1647,Guzman Vasilic,Cal Poly,0.31,0.9,-0.59,57.0
+1648,Bryce Cofield,Cal State Fullerton,0.3,-0.87,1.18,15.0
+1649,Edwin Suarez Jr.,Weber State,0.3,-0.25,0.55,-7.0
+1650,Gus Larson,Queens,0.3,0.03,0.28,17.0
+1651,Walter Brown,UNLV,0.3,0.51,-0.21,-9.0
+1652,Ian Platteeuw,Davidson,0.3,0.12,0.18,1.0
+1653,Emmanuel Ogbole,Rutgers,0.29,-0.92,1.21,-118.0
+1654,Logan Applegate,The Citadel,0.29,1.72,-1.42,-14.0
+1655,Aaron Clark,Pepperdine,0.29,0.9,-0.61,-187.0
+1656,Isaiah Skinner,South Carolina Upstate,0.29,-0.58,0.86,-30.0
+1657,Michael Houge,Oakland,0.28,0.58,-0.3,2.0
+1658,Ashton Hardaway,Memphis,0.28,-0.51,0.79,-60.0
+1659,Makhi Myles,Southeastern Louisiana,0.28,-1.1,1.38,-89.0
+1660,Jaden Steppe,Montana State,0.28,0.02,0.26,41.0
+1661,Terrance Dixon Jr.,Southern,0.28,0.18,0.09,-33.0
+1662,Zacch Wiggins,Old Dominion,0.27,1.15,-0.88,-10.0
+1663,Caleb Blackwell,UTEP,0.27,-0.06,0.32,-91.0
+1664,Elijah Mitchell,Prairie View,0.26,0.07,0.19,38.0
+1665,Santiago Trouet,Arizona State,0.26,-0.45,0.72,-141.0
+1666,Jamarion Davis-Fleming,Mississippi State,0.26,-0.35,0.61,-127.0
+1667,Joe Nugent,Holy Cross,0.26,1.46,-1.2,-85.0
+1668,Dominick Stewart,Penn State,0.26,0.83,-0.57,-148.0
+1669,Trey Williams Jr,Missouri State,0.26,1.46,-1.2,-5.0
+1670,Jadin Collins-Roberts,Marist,0.26,-0.75,1.01,92.0
+1671,Ja'Juan Carr,Elon,0.26,1.92,-1.66,-42.0
+1672,Caden Diggs,UMBC,0.26,0.07,0.19,165.0
+1673,Luke Flynn,Wofford,0.25,0.57,-0.32,59.0
+1674,Ronald Jessamy,Cal State Bakersfield,0.24,-0.39,0.63,-137.0
+1675,Chris Davis Jr,College of Charleston,0.24,0.76,-0.52,59.0
+1676,Devon Barnes,Ball State,0.24,0.74,-0.5,-82.0
+1677,"Jason Thirdkill, Jr.",Jacksonville,0.24,-0.14,0.38,-72.0
+1678,Joe Sayler,South Dakota State,0.24,0.81,-0.57,8.0
+1679,Momo Nkugwa,Vermont,0.24,0.08,0.15,21.0
+1680,Stephen Williams,South Alabama,0.24,0.76,-0.53,5.0
+1681,Jojo Murphy,Seattle,0.23,-0.7,0.94,17.0
+1682,Ring Nyeri,Northern Colorado,0.23,-0.36,0.6,32.0
+1683,Jayden Fort,Georgetown,0.23,0.03,0.2,-4.0
+1684,Bruno Alocen,Indiana State,0.23,0.24,-0.01,-24.0
+1685,Joshua DeCady,Hofstra,0.23,-0.23,0.46,120.0
+1686,Daniel Egbuniwe,Saint Bonaventure,0.23,0.3,-0.07,-45.0
+1687,Dylan Arnett,North Texas,0.23,-1.15,1.38,5.0
+1688,Dorian Finister,Louisiana-Lafayette,0.22,0.76,-0.54,-154.0
+1689,Carter Hopoi,Valparaiso,0.22,-0.46,0.69,70.0
+1690,Kaleb Brown,Robert Morris,0.22,-0.39,0.61,45.0
+1691,Darius Adams,Maryland,0.22,-0.24,0.46,-164.0
+1692,Chuck Bailey III,Nevada,0.2,0.28,-0.07,64.0
+1693,Aginaldo Neto,Boise State,0.2,-0.9,1.1,75.0
+1694,Luke Paragon,Brown,0.2,1.61,-1.41,45.0
+1695,Troy Hupstead,Texas Southern,0.2,0.32,-0.12,-62.0
+1696,Janko Bulajic,Lamar,0.2,-0.19,0.39,-27.0
+1697,Xavier Spencer,UMass Lowell,0.2,0.62,-0.42,-130.0
+1698,Andres Marrero,Merrimack,0.2,0.84,-0.64,86.0
+1699,Tama Isaac,UC Irvine,0.2,-0.94,1.14,118.0
+1700,Masiah Gilyard,Temple,0.2,1.32,-1.13,-15.0
+1701,Lucas-Allan Lueth,Penn,0.19,-1.1,1.29,47.0
+1702,Jerrell Colbert,McNeese State,0.19,-1.32,1.51,109.0
+1703,Roor Akhuar,Fordham,0.19,-0.64,0.83,47.0
+1704,AJ Barnes,Southern,0.19,0.5,-0.31,-24.0
+1705,Jafeth Martinez,South Carolina Upstate,0.19,-1.35,1.53,-29.0
+1706,Nasir Whitlock,Lehigh,0.18,1.41,-1.23,-35.0
+1707,Mekhi Conner,Sacred Heart,0.18,0.97,-0.78,-63.0
+1708,Spencer Elliott,Charlotte,0.18,0.18,0.01,21.0
+1709,Josh Smith,West Georgia,0.18,0.88,-0.7,-58.0
+1710,Andrew Henderson,UC Riverside,0.18,0.12,0.05,-224.0
+1711,Logan Woods,Wright State,0.18,0.85,-0.67,49.0
+1712,Meechie White,Eastern Illinois,0.18,-0.79,0.97,-148.0
+1713,Grant Randall,Quinnipiac,0.17,0.52,-0.34,19.0
+1714,Corneilous Williams,North Alabama,0.17,0.61,-0.43,-202.0
+1715,Rhyjon Blackwell,Marist,0.17,0.37,-0.2,124.0
+1716,Bailey Nunn,Cal State Fullerton,0.17,0.86,-0.69,26.0
+1717,Valentino Pinedo,UNC Greensboro,0.17,0.38,-0.21,-4.0
+1718,Akira Jacobs,Fordham,0.17,-0.14,0.31,20.0
+1719,JaJuan Nicholls,Tennessee Tech,0.17,1.38,-1.22,-62.0
+1720,Churchill Abass,New Orleans,0.16,-1.04,1.2,-86.0
+1721,Randall Pettus II,Elon,0.16,-0.09,0.25,4.0
+1722,Connor Serven,Mercer,0.16,0.13,0.02,25.0
+1723,Mouhamed Sylla,Georgia Tech,0.15,-1.27,1.42,21.0
+1724,Myles Stute,South Carolina,0.15,-0.15,0.3,-42.0
+1725,Isaiah Kerr,Hawaii,0.15,-0.27,0.42,92.0
+1726,Melian Martinez,Louisiana Tech,0.15,-1.12,1.27,8.0
+1727,Carl Parrish,Presbyterian,0.15,1.07,-0.93,-35.0
+1728,Keyon Kensie Jr.,Portland State,0.14,-1.1,1.23,17.0
+1729,Reece Hagy,IU Indy,0.13,-0.45,0.59,16.0
+1730,Terry McMorris,Eastern Illinois,0.13,-0.71,0.84,-100.0
+1731,Errol White,Lamar,0.13,-1.41,1.54,-1.0
+1732,JJ Kelly,Ohio,0.13,-0.05,0.18,-30.0
+1733,Amir Jenkins,West Virginia,0.12,0.42,-0.3,-18.0
+1734,Bryson Tucker,Washington,0.12,0.34,-0.22,10.0
+1735,Myles Parker,Marist,0.12,-1.05,1.17,75.0
+1736,Ofri Naveh,Oral Roberts,0.12,-1.11,1.23,-120.0
+1737,Zion Obanla,Maryland-Eastern Shore,0.12,-0.03,0.15,-79.0
+1738,JaQualon Roberts,Davidson,0.12,-0.37,0.49,15.0
+1739,Scottie Hubbard,Old Dominion,0.12,-0.27,0.39,29.0
+1740,Josiah Sanders,Colorado,0.12,1.01,-0.9,-41.0
+1741,KJ Greene,Tulane,0.12,0.57,-0.45,10.0
+1742,Daylen Berry,Winthrop,0.11,0.13,-0.02,25.0
+1743,Milos Nenadic,Lindenwood,0.11,-0.13,0.24,83.0
+1744,Demarion Watson,North Texas,0.11,-1.98,2.08,14.0
+1745,Tegra Izay,Southern Mississippi,0.1,0.22,-0.12,-28.0
+1746,Trey Fort,Michigan State,0.1,0.91,-0.81,-2.0
+1747,Kellan Boylan,Lipscomb,0.1,-0.6,0.7,-12.0
+1748,Aaron Franklin,Milwaukee,0.1,0.12,-0.02,-114.0
+1749,Miles Franklin,Columbia,0.1,-1.25,1.35,25.0
+1750,Chance Gladden,Boston University,0.09,1.49,-1.4,-26.0
+1751,Jailen Bedford,Virginia Tech,0.09,1.34,-1.25,-91.0
+1752,Alphonzo Billups III,Longwood,0.09,-0.11,0.2,5.0
+1753,Cole Bowser,Furman,0.08,-0.11,0.19,57.0
+1754,Alec Oglesby,Middle Tennessee,0.08,0.53,-0.45,-25.0
+1755,Lase Olalere,Charleston Southern,0.08,-1.38,1.46,62.0
+1756,Connor Hollenbeck,Idaho State,0.08,1.49,-1.41,-114.0
+1757,DJ Dudley,Louisiana Tech,0.08,0.5,-0.42,7.0
+1758,Eli Beard,Drexel,0.07,0.97,-0.89,-5.0
+1759,Reis Jones,Charleston Southern,0.07,-0.97,1.04,-33.0
+1760,Tony Osburn,Omaha,0.07,1.36,-1.29,-111.0
+1761,Fedor Zugic,Creighton,0.06,0.42,-0.36,-81.0
+1762,Kilian Brockhoff,William & Mary,0.06,-0.84,0.9,62.0
+1763,Maximus Edwards,Duquesne,0.06,-0.21,0.27,0.0
+1764,Chadlyn Traylor,College of Charleston,0.06,0.37,-0.31,-5.0
+1765,Mari Jordan,Radford,0.06,0.2,-0.15,-49.0
+1766,Trent Sisley,Indiana,0.05,-0.72,0.77,48.0
+1767,Jay Rodgers,Central Connecticut,0.05,2.36,-2.31,15.0
+1768,Leroy Kelly IV,Tarleton State,0.05,-0.71,0.76,-16.0
+1769,Blaise Keita,Western Kentucky,0.05,-0.8,0.84,14.0
+1770,Jomo Goings,Long Island,0.04,-0.69,0.73,60.0
+1771,Justin Allen,Green Bay,0.04,1.33,-1.28,-6.0
+1772,Will Felton,North Carolina A&T,0.04,0.96,-0.92,-46.0
+1773,Jerquarius Stanback,Alabama State,0.04,-1.03,1.07,-15.0
+1774,AJ Dancler,Coastal Carolina,0.04,0.24,-0.2,-71.0
+1775,Dez White,Oregon State,0.04,0.97,-0.93,-114.0
+1776,Andrew Alia,Drake,0.03,0.53,-0.5,-87.0
+1777,Joshua Hughes,Evansville,0.03,0.05,-0.02,-249.0
+1778,Rolyns Aligbe,Southern Illinois,0.03,-0.92,0.95,-26.0
+1779,Eren Banks,Appalachian State,0.03,-0.08,0.11,50.0
+1780,Zavier Fitch,Wagner,0.03,0.78,-0.75,-3.0
+1781,Toby Harris,Iona,0.03,0.92,-0.9,46.0
+1782,Devin Brown,Davidson,0.02,-0.93,0.95,-28.0
+1783,Alliou Fall,Iona,0.02,-2.41,2.43,75.0
+1784,Jordan Mizell,Tarleton State,0.02,-1.2,1.22,-28.0
+1785,Jacob Huggins,Princeton,0.02,0.22,-0.2,-51.0
+1786,Kaden Gumbs,Texas State,0.02,-0.51,0.53,-26.0
+1787,Lavell Brodnex,Louisiana-Monroe,0.01,2.24,-2.22,-222.0
+1788,Davante Hackett,Stonehill,0.01,0.46,-0.46,-64.0
+1789,Jacoby Hill,Jacksonville State,0.0,0.59,-0.58,-27.0
+1790,Zae Blake,Texas-Rio Grande Valley,-0.0,0.24,-0.24,19.0
+1791,Romad Dean,Tulsa,-0.0,1.6,-1.61,21.0
+1792,Abdulai Fanta Kabba,Western Carolina,-0.0,-1.69,1.68,-27.0
+1793,Corey Dunning,Prairie View,-0.0,-1.01,1.01,-9.0
+1794,Jalin Holland,Colorado,-0.01,-0.5,0.5,-34.0
+1795,DeMarco Johnson,Elon,-0.01,0.58,-0.59,-61.0
+1796,Cam Thrower,Penn,-0.01,0.19,-0.2,16.0
+1797,Alex Cotton,Howard,-0.01,0.15,-0.17,169.0
+1798,Cam Gregory,Campbell,-0.02,0.55,-0.57,-35.0
+1799,Armoni Zeigler,Ball State,-0.02,-0.37,0.36,-132.0
+1800,Owen Larson,Drake,-0.02,0.92,-0.94,-102.0
+1801,Reese Miller,William & Mary,-0.02,1.6,-1.62,0.0
+1802,Demitri Gardner,East Carolina,-0.03,1.11,-1.14,-35.0
+1803,Mason Porter-Brown,Long Island,-0.03,0.08,-0.11,37.0
+1804,Trey Simpson,Kennesaw State,-0.03,-0.06,0.03,24.0
+1805,Jacobe Coleman,Sam Houston State,-0.03,0.68,-0.71,-18.0
+1806,Dontae Horne,Prairie View,-0.03,0.24,-0.27,-55.0
+1807,Darius Livingston,Robert Morris,-0.04,-0.07,0.03,52.0
+1808,Miles Klapper,Idaho,-0.04,-0.14,0.1,40.0
+1809,Tyler Byrd,Alabama State,-0.04,-0.5,0.46,-32.0
+1810,Quinton Perkins II,Mercer,-0.05,1.09,-1.13,16.0
+1811,Caleb Embeya,Towson,-0.05,-0.81,0.76,27.0
+1812,John Christofilis,Seattle,-0.05,0.55,-0.61,77.0
+1813,Micah Thomas,Northwestern State,-0.05,1.09,-1.15,-114.0
+1814,Jun Seok Yeo,Seattle,-0.05,-0.98,0.92,26.0
+1815,Jacob Theodosiou,Loyola Maryland,-0.06,-0.73,0.67,-76.0
+1816,Tyler Powell,Eastern Washington,-0.06,0.59,-0.65,-14.0
+1817,Olavi Suutela,Oregon State,-0.06,-0.26,0.2,-3.0
+1818,Bryce Ford,Arizona State,-0.06,0.69,-0.75,-14.0
+1819,Kennedy Okpara,Lipscomb,-0.06,-1.9,1.83,33.0
+1820,Connor Dow,Oral Roberts,-0.07,0.6,-0.67,-172.0
+1821,Kerrington Kiel,Troy,-0.07,-1.01,0.95,27.0
+1822,Veniamin Abosi,San Francisco,-0.07,-0.04,-0.03,-19.0
+1823,Phat Phat Brooks,Central Michigan,-0.07,0.25,-0.32,-121.0
+1824,Thomas Bassong,Florida State,-0.08,-0.59,0.51,-60.0
+1825,Colby Duggan,College of Charleston,-0.08,1.0,-1.08,61.0
+1826,Biggie Patterson,Hofstra,-0.08,-0.63,0.54,70.0
+1827,Spencer Ahrens,Boise State,-0.08,0.15,-0.23,-8.0
+1828,Kyndall Davis,Texas State,-0.08,-1.36,1.28,23.0
+1829,Taeshaud Jackson,Fairleigh Dickinson,-0.09,-0.22,0.13,-145.0
+1830,Okku Federiko,Drake,-0.09,0.12,-0.21,-118.0
+1831,Augustus Gerhart,Penn,-0.09,0.31,-0.4,-40.0
+1832,Sebastian Mack,Missouri,-0.09,-0.51,0.42,35.0
+1833,Christian Winborne,Nicholls State,-0.09,0.77,-0.86,-21.0
+1834,Major Freeman,Charlotte,-0.09,0.6,-0.69,-20.0
+1835,Luke Gray,Oral Roberts,-0.09,0.41,-0.5,-43.0
+1836,Chris Mpaka,Tarleton State,-0.09,-1.51,1.42,-15.0
+1837,Andrew Akuchie,Rice,-0.09,-0.49,0.4,-72.0
+1838,Jaxon Ellingsworth,Arkansas State,-0.1,0.75,-0.84,52.0
+1839,Donavin Young,Stanford,-0.1,-0.19,0.09,-20.0
+1840,KJ Younger,UNC Greensboro,-0.1,0.94,-1.04,-100.0
+1841,Jaion Pitt,Pacific,-0.1,0.06,-0.16,-81.0
+1842,Rob Whaley Jr.,Kent State,-0.1,-0.16,0.05,-4.0
+1843,Jaxon Prunty,College of Charleston,-0.1,0.68,-0.78,41.0
+1844,Arden Conyers,Charlotte,-0.1,0.88,-0.99,-23.0
+1845,Ty Harper,Oral Roberts,-0.11,0.93,-1.03,-143.0
+1846,Greyson Uelmen,North Dakota,-0.11,1.21,-1.32,-116.0
+1847,Caelum Swanton-Rodger,Old Dominion,-0.11,-0.71,0.6,-54.0
+1848,Josh Ahayere,Colgate,-0.11,-0.37,0.26,20.0
+1849,Michael Marcus Jr.,Appalachian State,-0.11,-0.42,0.31,62.0
+1850,Cole Hargrove,Providence,-0.11,-0.31,0.2,-48.0
+1851,Zander Carter,Liberty,-0.11,-0.46,0.35,35.0
+1852,Jaxson Bell,Army,-0.11,0.41,-0.52,-92.0
+1853,Sebastian Tidor,Portland State,-0.11,-0.49,0.38,45.0
+1854,Nic Codie,Texas,-0.12,0.87,-0.99,-9.0
+1855,Kaspar Sepp,Cornell,-0.12,0.45,-0.57,-78.0
+1856,Ja'Sean Glover,Omaha,-0.12,0.37,-0.49,-67.0
+1857,Jonah Pierce,Presbyterian,-0.12,-0.77,0.64,-68.0
+1858,Luka Toews,Boston College,-0.13,-0.47,0.33,-92.0
+1859,Ahamed Mohammed,Stephen F. Austin,-0.14,0.14,-0.28,30.0
+1860,Luke McEldon,Mount St. Mary's,-0.14,-0.6,0.46,-29.0
+1861,Jerry Easter II,USC,-0.14,-0.08,-0.06,-46.0
+1862,Curtis Williams Jr.,Tulane,-0.14,0.17,-0.31,-83.0
+1863,Joshua Beadle,Coastal Carolina,-0.14,-0.57,0.43,-28.0
+1864,Jameel Morris,Alcorn State,-0.15,-0.32,0.17,-204.0
+1865,Gabe Oldham,Denver,-0.15,0.63,-0.77,-72.0
+1866,Peyton White,Nevada,-0.15,0.57,-0.73,37.0
+1867,Marqui Worthy,UC Riverside,-0.15,-0.04,-0.11,-200.0
+1868,Dionte Johnson,North Carolina Central,-0.16,0.74,-0.9,-207.0
+1869,Kaseem Watson,UTEP,-0.16,0.2,-0.35,-90.0
+1870,Tom House,Furman,-0.16,0.27,-0.43,67.0
+1871,KJ Cochran,Santa Clara,-0.16,1.22,-1.38,-4.0
+1872,Landren Blocker,Southeast Missouri State,-0.16,-1.83,1.67,33.0
+1873,Zaakir Williamson,Saint Peter's,-0.17,-0.51,0.34,11.0
+1874,Kevon Vanderhorst,Drexel,-0.17,-0.19,0.02,-11.0
+1875,Bryce Heard,Dayton,-0.17,0.45,-0.62,37.0
+1876,Braden Appelhans,Drake,-0.17,0.57,-0.74,16.0
+1877,Britton Berrett,Utah Tech,-0.17,1.01,-1.18,43.0
+1878,Garrett Nuckolls,Portland,-0.17,-1.08,0.91,-83.0
+1879,Julien Soumaoro,Western Carolina,-0.18,0.61,-0.79,-99.0
+1880,Tay Smith,North Dakota State,-0.18,0.5,-0.68,73.0
+1881,Daniel Michelini-Jackson,Texas A&M-Corpus Christi,-0.18,-0.43,0.25,18.0
+1882,Zaxton King,Missouri State,-0.18,0.39,-0.57,-28.0
+1883,Michael Jacobs,Southern,-0.18,0.7,-0.88,-38.0
+1884,Bradley Douglas,James Madison,-0.18,1.12,-1.3,-33.0
+1885,Tavaj Cope,New Orleans,-0.18,0.36,-0.55,-27.0
+1886,Jahki Gupton,Saint Peter's,-0.19,-1.49,1.3,15.0
+1887,Chas Stinson,Stonehill,-0.19,-1.46,1.26,-70.0
+1888,Pat Curtin,Bucknell,-0.2,0.24,-0.43,-58.0
+1889,Brooklyn Hicks,Montana,-0.2,-0.09,-0.1,-32.0
+1890,Tre Green,Middle Tennessee,-0.2,1.29,-1.49,-40.0
+1891,Isaiah Lewis,Long Beach State,-0.2,-0.6,0.4,-35.0
+1892,Tyler Schmidt,Towson,-0.2,0.25,-0.45,-15.0
+1893,Nolan Dorsey,California,-0.2,-0.42,0.22,12.0
+1894,Cayden Ward,Cal Poly,-0.2,0.49,-0.7,-100.0
+1895,Zach Keller,Utah State,-0.21,-0.27,0.06,71.0
+1896,Landon Clark,Princeton,-0.21,0.08,-0.28,-116.0
+1897,Cam Carroll,Rice,-0.21,-0.31,0.1,-28.0
+1898,Efeosa Oliogu-Elabor,Butler,-0.22,-0.85,0.63,-53.0
+1899,TJ Johnson,VMI,-0.22,1.04,-1.26,-384.0
+1900,Caden Wilkins,Green Bay,-0.22,-0.03,-0.2,79.0
+1901,Brit Harris,Florida International,-0.23,0.27,-0.5,-48.0
+1902,Hampton Sanders,Columbia,-0.24,0.43,-0.66,16.0
+1903,CJ Hardy,Cal State Bakersfield,-0.24,0.64,-0.88,-123.0
+1904,Kymany Houinsou,Loyola Chicago,-0.24,0.07,-0.31,-163.0
+1905,Cole Franklin,North Texas,-0.24,-1.08,0.84,-63.0
+1906,Jordan Rogers,NJIT,-0.24,-0.57,0.32,-114.0
+1907,Bowen Hardman,Akron,-0.24,1.21,-1.46,200.0
+1908,Cbo Newton,Abilene Christian,-0.25,0.43,-0.67,-79.0
+1909,Jaye Nash,Jacksonville State,-0.25,-0.12,-0.14,-15.0
+1910,"Juan Cranford, Jr.",Eastern Kentucky,-0.25,1.44,-1.69,-96.0
+1911,Harun Zrno,Rutgers,-0.26,0.17,-0.43,-124.0
+1912,Grant Polk,South Carolina,-0.26,0.35,-0.61,-13.0
+1913,Christian Richardson,Omaha,-0.26,-1.05,0.79,34.0
+1914,Tate Laczkowski,Army,-0.26,-0.85,0.59,-123.0
+1915,Deangelo Elisee,Fort Wayne,-0.26,-0.95,0.69,-5.0
+1916,Jace Whiting,Weber State,-0.26,-0.11,-0.16,-3.0
+1917,Harold Woods,Incarnate Word,-0.26,0.03,-0.29,-101.0
+1918,Stephen Giwa,Rice,-0.27,-0.67,0.41,-41.0
+1919,Jake Lemelman,Mercyhurst,-0.27,0.93,-1.2,20.0
+1920,Justus McNair,Valparaiso,-0.27,0.44,-0.71,-30.0
+1921,DJ Stickman,Fresno State,-0.27,-0.79,0.52,-4.0
+1922,Bryson Cokley,Elon,-0.27,0.96,-1.23,-90.0
+1923,Achile Spadone,Bucknell,-0.28,-0.74,0.47,-234.0
+1924,Doyel Cockrill III,Chicago State,-0.28,1.57,-1.85,7.0
+1925,Donald Hand Jr.,Boston College,-0.28,-0.67,0.39,-102.0
+1926,Todd Jones Jr.,Louisiana-Lafayette,-0.29,-0.94,0.66,-65.0
+1927,Cheikh Sow,Idaho State,-0.29,-0.87,0.58,-75.0
+1928,Jalen Smith,Rice,-0.29,0.64,-0.93,-151.0
+1929,Xander Alarie,Northeastern,-0.3,-0.75,0.46,-8.0
+1930,TJ Caldwell,Arkansas State,-0.3,-0.04,-0.26,-7.0
+1931,Jordan Lowery,UT Arlington,-0.31,-0.77,0.46,-2.0
+1932,Jeremiah Oden,San Diego State,-0.31,-1.05,0.73,41.0
+1933,Ben Eisendrath,Harvard,-0.31,-1.03,0.72,-16.0
+1934,De'Vion Lavergne,Louisiana-Lafayette,-0.32,-0.49,0.17,-97.0
+1935,Tyler Doyle,Bellarmine,-0.32,2.22,-2.54,-51.0
+1936,Seifeldin Hendawy,Winthrop,-0.32,-0.72,0.39,21.0
+1937,Wilguens Jr. Exacte,Drake,-0.32,-0.33,0.01,34.0
+1938,Tsvet Sotirov,Georgia Southern,-0.33,-0.37,0.04,60.0
+1939,Jaden Vance,UC San Diego,-0.33,-1.41,1.08,12.0
+1940,Connor Amundsen,Dartmouth,-0.33,1.31,-1.65,-101.0
+1941,Jusaun Holt,Utah Tech,-0.34,-0.12,-0.21,-91.0
+1942,James O'Donnell,Portland,-0.34,-0.71,0.37,-128.0
+1943,Junjie Wang,San Francisco,-0.34,0.34,-0.67,-48.0
+1944,Filip Radaković,Tennessee-Martin,-0.34,-0.19,-0.15,117.0
+1945,Jalik Dunkley,Nicholls State,-0.34,0.16,-0.5,-95.0
+1946,Trae English,Nicholls State,-0.35,0.2,-0.54,-136.0
+1947,Chandler Bing,Vanderbilt,-0.35,0.74,-1.09,-47.0
+1948,Mihailo Boskovic,BYU,-0.35,-0.26,-0.09,17.0
+1949,Jackson Holt,Eastern Kentucky,-0.35,1.69,-2.04,-103.0
+1950,Ethan Meuser,Stonehill,-0.35,-1.49,1.14,-30.0
+1951,Ben Tweedy,Colgate,-0.35,0.82,-1.18,22.0
+1952,Isaiah West,Belmont,-0.36,-1.35,0.99,-62.0
+1953,Cameron Crawford,Duquesne,-0.36,0.0,-0.37,49.0
+1954,Tyson Brown,Radford,-0.36,-0.8,0.44,31.0
+1955,Jay Jones,Penn,-0.36,-1.42,1.06,12.0
+1956,Ryan Pettit,Lafayette,-0.36,-0.67,0.31,-82.0
+1957,Chris Hodges,Montana State,-0.37,-1.23,0.87,41.0
+1958,Curt Lewis,Southern Mississippi,-0.37,-0.28,-0.08,15.0
+1959,Al Green,UNLV,-0.37,1.7,-2.07,-25.0
+1960,Tay Mosher,East Texas A&M,-0.37,-0.27,-0.1,10.0
+1961,Edwin Daniel,La Salle,-0.37,-2.36,1.99,-63.0
+1962,Caedin Hamilton,Marquette,-0.38,-1.78,1.4,-11.0
+1963,Andres Burney,Georgia Southern,-0.38,0.3,-0.68,21.0
+1964,Martin Kalu,College of Charleston,-0.38,-0.71,0.32,7.0
+1965,Malachi Brown,Georgia State,-0.38,0.2,-0.58,-178.0
+1966,Chudi Dioramma,Arkansas State,-0.39,-0.68,0.29,12.0
+1967,Jaehshon Thomas,Drake,-0.39,0.88,-1.27,-32.0
+1968,Jordan Crawford,South Dakota,-0.39,0.72,-1.11,-61.0
+1969,David Douglas Jr.,Fresno State,-0.39,-0.04,-0.36,-32.0
+1970,Collin Metcalf,Maryland,-0.39,-1.36,0.97,-113.0
+1971,John Hugley IV,Duquesne,-0.39,0.0,-0.4,-23.0
+1972,Tyler King,SIU Edwardsville,-0.39,-0.06,-0.33,42.0
+1973,Akai Fleming,Georgia Tech,-0.39,-0.29,-0.1,-58.0
+1974,Enzo Boudouma,New Orleans,-0.4,-0.31,-0.09,13.0
+1975,Terrance Williams II,USC,-0.4,0.47,-0.87,-59.0
+1976,Logan Carey,Maine,-0.4,-0.94,0.54,-60.0
+1977,Brennan Rigsby,Radford,-0.4,0.09,-0.49,-36.0
+1978,Terrance Jones,Manhattan,-0.4,0.66,-1.06,-137.0
+1979,Asher Woods,Tulane,-0.41,0.16,-0.56,-127.0
+1980,De'Undrae Perteete,UC Riverside,-0.41,0.37,-0.78,-162.0
+1981,Cobi Campbell,Troy,-0.42,0.81,-1.23,59.0
+1982,TJ Long,Vermont,-0.42,0.11,-0.53,88.0
+1983,Vuk Boskovic,San Diego,-0.43,0.62,-1.05,-72.0
+1984,Malcolm Wrisby-Jefferson,Brown,-0.43,-1.64,1.22,-100.0
+1985,Malachi Davis,Long Island,-0.43,-0.26,-0.17,97.0
+1986,Joey Niesman,Fairleigh Dickinson,-0.44,0.64,-1.08,-145.0
+1987,Egan Shields,Northern Colorado,-0.44,0.05,-0.49,23.0
+1988,David Rochester,Brown,-0.44,-1.37,0.93,-39.0
+1989,King Grace,Mississippi State,-0.45,0.28,-0.72,-88.0
+1990,Niko Abusara,Dartmouth,-0.45,-0.87,0.43,-56.0
+1991,Jojo Anderson,Eastern Washington,-0.46,1.03,-1.49,-49.0
+1992,Jayden Johnson,South Carolina State,-0.46,0.31,-0.77,-178.0
+1993,Christian King,Montana State,-0.46,-0.02,-0.43,12.0
+1994,Elijah Tucker,Longwood,-0.46,-0.11,-0.35,-5.0
+1995,Toneari Lane,San Diego,-0.46,2.24,-2.7,-156.0
+1996,Chris Komin,Northern Arizona,-0.47,0.63,-1.1,-179.0
+1997,Ayomi Odetoyinbo,Colgate,-0.47,-1.28,0.82,-45.0
+1998,Jaden Alexander,Cal State Bakersfield,-0.47,0.57,-1.03,-39.0
+1999,Matt Mayock,American,-0.47,0.27,-0.73,-30.0
+2000,Okechukwu Okeke,Albany,-0.47,-0.09,-0.38,2001.0
+592,-0.31,-1.20,105.2,-1.5,107.2,-0.47
+1224,0.12,0.24,114.7,0.36,105.1,-0.47
+566,1.05,0.25,111.7,1.29,103.7,-0.47
+942,-2.04,2.08,108.8,0.05,98.1,-0.47
+582,-0.73,0.01,101.3,-0.72,108.6,-0.47
+1256,1.47,-0.37,116.2,1.1,107.7,-0.47
+525,-1.37,0.88,109.2,-0.49,104.5,-0.48
+605,-1.97,0.16,104.7,-1.81,107.7,-0.48
+1011,0.18,-0.63,114.7,-0.45,105.4,-0.49
+1266,-0.18,0.99,117.8,0.81,97.7,-0.49
+1004,-0.54,-0.43,109.3,-0.97,108.0,-0.49
+1568,0.84,-1.22,109.1,-0.38,102.4,-0.5
+1131,1.65,-0.24,114.0,1.41,104.1,-0.5
+1162,0.84,-1.31,114.8,-0.48,103.7,-0.5
+1296,0.07,-0.73,109.3,-0.66,102.2,-0.5
+987,0.59,-0.99,118.5,-0.41,104.6,-0.5
+868,0.84,-0.57,108.1,0.26,106.0,-0.5
+930,-0.75,-1.36,99.2,-2.11,107.0,-0.5
+568,0.20,-0.63,102.5,-0.44,116.0,-0.51
+1578,0.53,0.36,114.2,0.89,100.2,-0.51
+627,0.12,-0.10,107.3,0.02,105.7,-0.51
+1780,0.10,0.43,111.8,0.53,105.6,-0.51
+1101,-0.35,1.33,106.7,0.98,100.1,-0.52
+1484,1.70,-1.30,107.9,0.41,105.2,-0.52
+1062,-0.15,0.75,112.7,0.61,101.9,-0.52
+1147,-0.16,-1.26,105.4,-1.41,107.4,-0.52
+614,-2.44,-0.15,107.2,-2.6,106.9,-0.53
+760,-0.95,0.03,104.6,-0.92,102.7,-0.53
+750,0.19,-0.53,105.8,-0.34,105.3,-0.53
+640,-0.76,-0.83,90.0,-1.59,97.6,-0.53
+878,1.45,-0.76,116.3,0.69,103.1,-0.53
+1156,-0.28,-1.37,104.8,-1.65,103.7,-0.53
+1352,-0.69,-0.53,106.7,-1.22,105.0,-0.53
+1292,1.56,-0.84,115.5,0.72,104.2,-0.53
+777,-1.57,0.17,104.9,-1.41,108.4,-0.53
+634,-0.89,0.31,105.6,-0.58,97.2,-0.53
+614,-1.33,-0.23,101.3,-1.55,107.2,-0.53
+986,0.45,-0.78,109.2,-0.33,105.0,-0.54
+676,0.60,-0.19,112.0,0.41,94.2,-0.54
+632,0.83,-0.14,110.3,0.69,109.0,-0.54
+1339,-0.40,1.60,106.5,1.2,100.0,-0.55
+1476,1.64,-0.31,114.3,1.33,92.4,-0.55
+1208,-0.66,0.15,109.5,-0.52,92.4,-0.55
+1205,-0.28,0.65,113.7,0.37,97.6,-0.55
+610,-1.67,-0.16,113.7,-1.83,102.8,-0.56
+1217,-0.17,0.28,110.2,0.11,99.8,-0.56
+724,4.93,-0.63,123.5,4.3,104.8,-0.56
+696,0.46,0.12,110.7,0.58,95.2,-0.56
+1446,0.55,-0.21,112.7,0.34,102.5,-0.56
+820,-1.54,-0.61,103.4,-2.15,97.4,-0.56
+1862,1.20,-1.34,116.0,-0.14,114.8,-0.57
+1258,-0.14,-0.69,103.5,-0.83,103.0,-0.57
+1512,0.25,-0.12,114.8,0.13,101.3,-0.57
+728,2.55,-1.59,114.2,0.95,112.0,-0.57
+1568,0.36,-0.14,115.0,0.22,98.0,-0.58
+1344,-0.29,-0.94,109.5,-1.23,101.0,-0.58
+664,0.07,0.91,114.9,0.98,105.8,-0.58
+877,-2.14,0.38,110.6,-1.77,102.3,-0.59
+1163,1.75,-1.63,117.0,0.11,106.5,-0.59
+814,-1.33,-0.52,100.6,-1.85,106.6,-0.59
+692,-0.81,-0.88,105.0,-1.69,103.7,-0.59
+1191,0.89,-1.52,108.4,-0.64,92.8,-0.59
+1232,0.24,-0.56,105.6,-0.32,93.4,-0.59
+788,-2.40,1.02,100.7,-1.38,97.3,-0.59
+1206,-0.36,-0.33,111.3,-0.68,102.2,-0.6
+536,-0.72,-0.09,96.5,-0.81,104.4,-0.6
+830,-1.99,0.18,112.9,-1.8,104.4,-0.6
+550,-1.05,-0.46,111.7,-1.52,108.3,-0.6
+1574,-0.47,-0.41,109.9,-0.89,95.4,-0.6
+1396,0.67,-0.70,113.1,-0.04,110.3,-0.61
+926,-0.18,-0.09,104.9,-0.26,97.1,-0.61
+1224,-2.14,1.03,107.0,-1.11,92.0,-0.61
+614,-2.17,1.23,95.8,-0.94,102.6,-0.61
+856,-0.08,-0.87,111.4,-0.95,109.8,-0.61
+990,1.06,0.01,110.1,1.06,96.7,-0.62
+1270,-0.17,-0.95,104.5,-1.12,89.5,-0.62
+1292,-2.55,-0.61,100.9,-3.17,99.7,-0.62
+1165,0.53,-0.78,111.8,-0.25,101.4,-0.62
+1335,1.35,-0.79,115.2,0.57,107.9,-0.62
+972,-1.41,0.26,109.0,-1.15,109.8,-0.62
+1519,-0.27,-0.98,105.8,-1.25,100.8,-0.62
+1442,-0.39,-1.03,103.3,-1.42,102.5,-0.63
+895,-0.17,0.38,107.6,0.21,102.1,-0.63
+560,-1.56,0.17,99.6,-1.39,103.0,-0.63
+898,1.47,-1.95,111.5,-0.48,109.3,-0.63
+862,-1.72,1.07,101.9,-0.66,100.6,-0.63
+706,-1.61,0.86,104.6,-0.75,100.8,-0.63
+678,-0.38,-0.50,112.3,-0.87,108.3,-0.64
+1240,-1.30,0.60,105.7,-0.7,102.8,-0.64
+1013,0.69,-0.09,123.3,0.59,106.6,-0.64
+1052,0.46,-0.12,111.4,0.33,105.8,-0.64
+1708,0.82,-1.51,108.3,-0.69,104.4,-0.65
+810,-0.28,-0.30,105.0,-0.59,98.7,-0.65
+661,-0.60,-0.21,114.7,-0.82,113.3,-0.65
+1388,0.70,-1.11,112.3,-0.41,107.3,-0.65
+1030,-1.45,0.29,100.9,-1.16,98.8,-0.66
+874,0.95,-1.23,115.4,-0.28,102.7,-0.66
+1314,-0.85,0.89,105.1,0.03,93.8,-0.66
+1610,0.79,-0.82,110.1,-0.04,95.8,-0.66
+515,0.89,-0.77,118.9,0.12,112.5,-0.66
+580,-1.33,0.13,107.5,-1.2,95.6,-0.67
+1372,-0.12,-0.58,107.9,-0.7,108.5,-0.67
+1120,1.02,-1.28,111.1,-0.25,102.4,-0.68
+1618,0.50,-0.39,109.2,0.11,100.9,-0.68
+1056,0.41,-1.31,107.3,-0.9,103.6,-0.68
+934,-2.90,1.59,99.4,-1.31,95.2,-0.68
+1390,-0.64,-0.73,104.7,-1.37,100.4,-0.69
+898,-1.06,-0.17,108.7,-1.23,101.0,-0.69
+554,0.39,-0.19,117.4,0.2,98.4,-0.69
+956,-1.96,-0.10,100.8,-2.06,99.8,-0.69
+650,0.03,-0.16,103.0,-0.13,107.8,-0.69
+980,-0.24,-0.54,109.1,-0.78,109.3,-0.69
+1401,0.04,0.79,114.7,0.83,101.7,-0.7
+1150,1.69,-1.54,118.8,0.16,100.5,-0.7
+662,-0.09,0.12,114.2,0.03,106.0,-0.7
+694,-1.29,-1.14,112.4,-2.43,102.3,-0.71
+1637,2.23,-2.13,111.0,0.1,92.8,-0.71
+657,0.02,-0.59,114.7,-0.57,107.7,-0.71
+800,-0.96,-0.12,102.7,-1.08,98.2,-0.72
+1096,0.21,-0.79,106.4,-0.58,102.8,-0.72
+988,-0.81,-0.26,105.0,-1.07,103.4,-0.72
+1492,-0.93,0.71,107.4,-0.21,96.4,-0.73
+1436,0.02,-0.39,110.5,-0.37,104.3,-0.73
+1315,-0.20,-0.10,109.5,-0.3,108.1,-0.73
+1186,1.20,0.07,116.4,1.27,108.4,-0.73
+1658,0.68,-1.73,112.7,-1.05,101.8,-0.73
+1210,-0.25,-0.95,108.7,-1.2,99.7,-0.74
+934,1.23,-1.38,112.0,-0.15,107.7,-0.74
+680,0.95,-0.59,123.2,0.36,106.0,-0.74
+675,0.22,1.70,115.9,1.92,102.3,-0.74
+1424,-0.84,0.30,110.2,-0.53,93.8,-0.74
+560,0.85,-1.23,113.5,-0.37,113.2,-0.74
+630,-0.79,-0.11,109.5,-0.9,111.4,-0.74
+831,-0.84,-0.38,107.6,-1.22,101.5,-0.75
+1652,0.13,-0.33,112.6,-0.19,100.3,-0.75
+1674,1.53,-0.90,113.5,0.63,97.2,-0.75
+822,-0.12,0.62,105.0,0.5,102.9,-0.76
+928,1.23,-0.07,113.4,1.16,99.6,-0.76
+847,-0.81,0.54,114.3,-0.27,112.3,-0.76
+1450,0.75,-1.35,110.6,-0.61,103.5,-0.76
+1438,0.82,-0.93,116.0,-0.11,108.6,-0.77
+1199,1.98,-0.49,115.9,1.49,101.0,-0.77
+1215,-0.07,0.08,112.2,0.0,101.8,-0.77
+1118,-0.41,-0.39,113.3,-0.8,105.9,-0.78
+1783,-0.95,0.49,111.5,-0.47,100.8,-0.78
+1548,-0.53,0.58,115.0,0.05,90.8,-0.78
+727,-1.29,0.11,113.8,-1.18,108.5,-0.79
+1680,0.75,-0.73,113.1,0.02,109.3,-0.79
+746,-2.75,0.36,95.7,-2.39,100.5,-0.79
+1559,1.68,-1.26,109.8,0.42,109.0,-0.79
+834,0.35,-0.58,119.6,-0.23,113.5,-0.79
+647,-0.59,-0.20,111.9,-0.79,100.8,-0.79
+1365,0.93,-0.99,111.0,-0.05,100.8,-0.8
+993,-1.57,0.27,107.9,-1.3,103.2,-0.8
+594,-0.35,0.17,115.2,-0.18,106.7,-0.8
+1057,-1.45,1.56,111.7,0.1,100.8,-0.8
+648,0.15,-0.38,110.1,-0.23,105.6,-0.81
+635,-0.32,0.55,113.8,0.23,102.5,-0.81
+1228,-1.21,-0.31,110.2,-1.52,102.2,-0.81
+1356,-0.09,0.26,110.8,0.16,99.0,-0.81
+958,-1.90,-1.17,105.7,-3.08,105.5,-0.81
+1582,2.48,-1.93,116.8,0.54,106.0,-0.82
+587,1.33,-0.42,113.3,0.91,100.8,-0.82
+1222,0.95,0.59,117.7,1.54,103.8,-0.82
+696,0.24,-0.91,111.0,-0.66,107.6,-0.82
+1596,-0.33,-0.67,110.3,-1.0,97.0,-0.82
+1186,-0.33,-0.20,112.0,-0.52,94.5,-0.82
+879,-1.34,0.45,100.9,-0.89,101.1,-0.83
+1360,0.32,0.27,111.7,0.59,103.7,-0.83
+1720,0.32,-0.49,111.4,-0.17,102.4,-0.83
+1089,-0.31,-0.56,102.0,-0.86,96.3,-0.83
+1370,0.94,-0.27,117.4,0.66,107.4,-0.83
+1463,-0.28,0.94,111.3,0.66,97.5,-0.84
+1346,-0.57,-0.00,108.1,-0.57,99.4,-0.84
+992,0.11,-0.73,109.4,-0.62,102.1,-0.84
+768,-1.61,0.39,100.8,-1.23,99.7,-0.85
+2036,-2.13,0.56,108.9,-1.57,97.7,-0.85
+708,-0.64,-0.41,105.0,-1.05,101.8,-0.85
+570,-2.03,-0.38,99.9,-2.4,105.4,-0.85
+801,0.71,-0.91,113.7,-0.21,110.4,-0.85
+1393,-0.46,0.29,111.3,-0.17,107.3,-0.85
+685,-0.03,-1.04,108.4,-1.07,94.0,-0.86
+943,-0.74,0.57,117.1,-0.17,110.6,-0.86
+783,-0.76,-0.09,105.5,-0.85,109.9,-0.86
+1214,0.14,-0.12,110.2,0.03,99.2,-0.86
+822,0.45,-1.73,109.4,-1.28,111.0,-0.86
+1510,0.51,0.21,114.6,0.72,94.1,-0.86
+886,-1.90,0.18,105.6,-1.72,104.8,-0.87
+508,-2.20,0.07,109.3,-2.14,98.4,-0.87
+1457,-0.49,-0.12,106.2,-0.61,106.2,-0.87
+1292,-1.79,-0.08,112.2,-1.87,100.7,-0.87
+654,0.09,-0.81,105.5,-0.71,96.9,-0.87
+705,-0.21,-1.12,115.9,-1.32,96.9,-0.89
+1756,1.11,-0.57,124.7,0.54,108.0,-0.89
+1364,-0.51,-0.10,105.0,-0.62,100.9,-0.89
+1132,-1.80,-1.04,101.0,-2.84,100.4,-0.89
+924,0.11,0.25,112.7,0.36,110.3,-0.89
+1500,-0.08,-1.27,114.7,-1.35,106.1,-0.89
+1196,-0.15,-0.33,115.5,-0.49,103.7,-0.89
+1817,-0.09,-0.70,111.9,-0.79,100.0,-0.9
+839,-2.00,-0.97,104.8,-2.97,97.5,-0.9
+1454,0.98,-0.41,111.3,0.56,96.9,-0.92
+804,-1.10,0.44,111.0,-0.65,102.7,-0.92
+764,-1.16,-0.78,109.5,-1.94,93.8,-0.92
+828,-0.03,-0.26,113.1,-0.3,102.0,-0.93
+749,-0.92,-0.29,109.9,-1.21,100.8,-0.93
+556,-0.93,1.02,118.4,0.09,113.1,-0.93
+1312,0.25,-0.69,104.0,-0.44,103.6,-0.93
+1448,0.28,-0.74,110.5,-0.47,108.0,-0.95
+840,0.75,-0.53,114.3,0.22,103.9,-0.95
+1188,-1.00,-0.34,101.5,-1.34,107.5,-0.95
+572,-1.53,-0.34,106.2,-1.86,101.2,-0.96
+512,-1.67,-0.07,107.5,-1.74,102.7,-0.96
+1040,0.15,-0.92,112.8,-0.77,108.3,-0.96
+735,-0.94,-0.16,115.0,-1.1,103.2,-0.96
+512,0.03,0.46,119.0,0.48,104.8,-0.96
+556,-3.00,0.69,105.0,-2.31,95.5,-0.97
+1256,-1.16,0.89,106.7,-0.27,94.0,-0.97
+856,0.71,-0.18,107.2,0.53,98.9,-0.97
+1428,-2.83,0.98,110.7,-1.84,103.2,-0.97
+1100,0.55,0.31,115.7,0.86,103.3,-0.97
+1200,-1.31,-0.94,104.8,-2.25,101.0,-0.98
+530,-0.92,-0.22,96.4,-1.13,101.5,-0.98
+1451,0.73,-1.18,111.3,-0.45,101.1,-0.99
+1145,0.70,-1.24,108.3,-0.54,91.1,-0.99
+676,-0.54,-0.26,112.9,-0.8,96.7,-1.0
+923,-0.40,0.78,114.1,0.38,96.5,-1.0
+1654,0.73,0.14,119.0,0.87,96.4,-1.0
+1688,-0.20,-1.14,114.1,-1.34,99.8,-1.01
+660,-1.96,-0.93,102.9,-2.89,92.2,-1.01
+1053,-0.13,-1.43,112.1,-1.55,106.7,-1.01
+1127,-0.04,-0.78,110.8,-0.82,101.3,-1.01
+630,0.23,-0.17,111.4,0.06,108.2,-1.01
+1276,0.45,-0.48,119.0,-0.03,105.0,-1.01
+540,-1.95,-0.06,111.8,-2.01,103.0,-1.02
+887,-0.54,0.94,113.4,0.4,114.3,-1.02
+1350,-0.04,-1.12,110.6,-1.16,95.8,-1.02
+1314,0.43,0.17,107.5,0.61,100.6,-1.03
+950,-0.71,-0.11,110.6,-0.82,100.8,-1.03
+1178,0.06,-0.03,109.8,0.03,101.6,-1.03
+562,-0.28,-0.63,113.4,-0.91,107.2,-1.04
+1112,1.65,-1.16,109.6,0.5,98.0,-1.04
+1412,-0.42,-0.60,112.8,-1.01,97.6,-1.04
+1566,0.88,-0.75,111.6,0.13,97.7,-1.04
+564,-1.43,-0.51,108.6,-1.94,102.2,-1.04
+1034,-1.91,-0.97,103.8,-2.88,98.3,-1.04
+1606,-0.28,-0.29,107.3,-0.57,91.3,-1.04
+550,-1.76,-0.49,110.6,-2.25,100.1,-1.05
+872,-0.56,0.81,101.3,0.25,92.8,-1.05
+1308,0.65,-0.41,117.7,0.24,98.5,-1.05
+1014,-1.56,-1.41,106.8,-2.97,111.7,-1.05
+1577,1.36,-1.33,114.9,0.03,96.7,-1.05
+1064,-0.53,-0.49,108.7,-1.02,96.5,-1.05
+1002,-0.85,-0.39,105.4,-1.24,104.2,-1.06
+995,1.29,-0.81,113.1,0.49,98.3,-1.06
+892,-3.18,-0.82,103.3,-4.0,96.6,-1.06
+1063,-0.94,-0.12,103.4,-1.06,89.7,-1.06
+1620,0.57,-1.52,106.8,-0.94,100.9,-1.06
+1418,-0.18,-0.32,110.9,-0.5,100.4,-1.07
+870,0.18,-1.26,111.2,-1.08,111.0,-1.07
+904,-0.40,-0.64,105.9,-1.04,103.4,-1.07
+1316,-1.00,0.49,106.1,-0.51,105.4,-1.08
+1752,0.27,-0.89,115.4,-0.62,100.5,-1.08
+1093,-0.27,-0.60,116.5,-0.87,103.6,-1.08
+1418,1.04,-1.63,118.1,-0.6,97.8,-1.08
+684,-0.45,-0.53,115.3,-0.98,109.8,-1.09
+507,-1.01,-0.15,118.3,-1.16,113.1,-1.09
+1265,-2.52,0.48,99.4,-2.04,94.0,-1.1
+1658,0.83,-0.59,121.6,0.24,112.5,-1.1
+563,-0.41,-0.36,112.2,-0.77,106.4,-1.1
+1286,0.90,-0.21,125.7,0.7,107.4,-1.1
+1629,0.31,1.11,115.9,1.42,89.4,-1.1
+954,-0.80,-0.09,107.9,-0.89,105.8,-1.11
+1219,-1.44,1.46,115.5,0.03,96.9,-1.11
+1624,0.94,-1.82,104.5,-0.88,104.6,-1.11
+993,-0.13,-0.35,107.1,-0.48,96.9,-1.11
+896,-3.47,-0.71,111.2,-4.18,106.5,-1.12
+1718,1.18,-0.29,117.8,0.9,96.5,-1.12
+540,-2.19,-0.85,100.2,-3.04,99.2,-1.12
+606,-1.77,1.36,110.6,-0.41,96.9,-1.13
+886,-1.39,-0.36,101.2,-1.74,100.5,-1.13
+1418,0.83,0.09,120.3,0.93,102.5,-1.13
+1064,0.52,-1.41,112.2,-0.89,104.2,-1.13
+1718,0.36,-0.69,119.2,-0.33,95.7,-1.13
+1116,0.56,-0.64,120.0,-0.09,98.7,-1.13
+791,-0.53,-1.00,104.3,-1.53,106.1,-1.14
+594,-2.31,0.60,109.3,-1.71,106.2,-1.14
+1790,0.82,-1.08,113.5,-0.27,97.5,-1.15
+1226,-0.69,-1.10,105.8,-1.79,102.3,-1.15
+1241,-0.43,0.03,117.5,-0.41,107.7,-1.16
+1366,0.35,-1.16,113.5,-0.8,104.1,-1.16
+1442,0.03,-0.92,116.1,-0.89,100.7,-1.16
+706,-0.56,0.15,113.7,-0.4,111.2,-1.16
+658,1.82,-1.19,118.8,0.63,97.6,-1.17
+1359,-1.24,-1.57,110.6,-2.81,103.0,-1.17
+635,-0.81,-1.28,110.8,-2.09,103.8,-1.17
+1101,-0.02,-0.59,113.5,-0.61,103.6,-1.17
+822,-1.71,0.01,110.0,-1.7,104.6,-1.18
+1313,-0.64,0.27,114.8,-0.37,100.0,-1.18
+940,-1.11,-0.36,108.6,-1.47,101.6,-1.18
+886,-0.33,-1.03,110.0,-1.36,98.5,-1.19
+881,-0.58,-0.95,103.6,-1.53,101.0,-1.19
+874,-1.79,-0.27,115.1,-2.06,108.3,-1.19
+1185,0.12,-0.26,108.4,-0.15,96.8,-1.2
+817,-1.43,0.85,112.5,-0.58,93.4,-1.2
+545,-0.63,-0.98,107.0,-1.61,96.6,-1.2
+1286,-1.14,-0.25,104.4,-1.4,99.2,-1.2
+707,-2.50,-0.90,106.8,-3.4,104.5,-1.2
+1574,0.57,-0.31,113.2,0.26,93.5,-1.21
+954,0.77,-0.75,113.7,0.02,94.5,-1.21
+831,-0.84,-0.14,117.4,-0.98,98.9,-1.21
+624,-0.48,-0.42,111.6,-0.9,109.9,-1.21
+1274,-0.18,-0.66,111.1,-0.84,104.1,-1.22
+938,-0.52,0.38,113.1,-0.14,99.2,-1.22
+1116,-2.05,-0.36,99.6,-2.4,99.5,-1.22
+1032,0.83,-0.94,115.8,-0.11,100.1,-1.23
+537,0.03,-0.80,112.0,-0.78,106.7,-1.23
+1460,0.51,-0.98,116.9,-0.47,107.7,-1.23
+1380,-0.82,-0.40,110.3,-1.23,95.5,-1.23
+1708,-0.70,-0.81,109.9,-1.51,92.9,-1.23
+860,-0.97,-0.50,113.7,-1.47,103.6,-1.23
+1137,-2.00,0.72,99.2,-1.28,102.0,-1.24
+508,0.63,-1.23,118.3,-0.6,104.0,-1.24
+854,-1.24,-0.50,109.1,-1.74,92.2,-1.24
+1588,0.15,-1.44,115.9,-1.28,110.5,-1.24
+1408,1.15,-1.45,119.6,-0.3,98.4,-1.24
+1002,-0.81,-0.03,111.9,-0.84,99.2,-1.24
+1234,-0.50,-1.34,101.0,-1.84,98.5,-1.24
+828,-2.96,-0.09,109.1,-3.05,103.5,-1.24
+1490,-0.62,-0.36,107.2,-0.99,91.9,-1.25
+1058,-0.88,1.35,113.6,0.47,97.0,-1.25
+618,-0.89,-0.46,110.2,-1.35,105.1,-1.25
+1571,-0.71,-1.17,105.3,-1.88,104.7,-1.25
+737,0.68,-0.24,109.6,0.45,98.2,-1.26
+548,-1.13,-0.39,109.5,-1.52,105.2,-1.26
+846,0.35,-0.85,112.1,-0.5,102.6,-1.26
+732,-0.96,-0.35,113.3,-1.31,101.9,-1.27
+732,-1.57,-0.40,106.9,-1.97,106.5,-1.27
+1555,-0.69,-0.76,106.6,-1.45,90.2,-1.28
+600,-1.50,-0.13,113.5,-1.63,101.7,-1.28
+875,0.51,-0.46,104.1,0.05,105.5,-1.28
+916,-0.86,-0.68,106.0,-1.53,106.0,-1.28
+2173,-0.09,-1.39,109.6,-1.48,97.3,-1.29
+925,-0.81,0.51,113.2,-0.3,94.3,-1.29
+1090,-1.84,1.50,110.1,-0.34,105.6,-1.29
+502,-1.96,-0.88,110.0,-2.83,102.3,-1.29
+846,-0.82,0.09,107.4,-0.74,96.1,-1.3
+842,0.09,-0.69,114.1,-0.6,100.1,-1.3
+1501,-0.74,-1.40,106.8,-2.14,101.4,-1.3
+1356,0.91,-1.86,114.0,-0.94,98.5,-1.3
+604,-2.03,0.06,105.9,-1.97,104.6,-1.3
+581,-0.59,0.20,102.4,-0.39,91.0,-1.3
+945,1.01,-2.04,112.9,-1.03,110.2,-1.3
+1519,0.19,-0.58,110.3,-0.39,97.1,-1.31
+1572,0.95,-1.14,110.5,-0.19,94.6,-1.31
+954,-1.61,-0.66,110.2,-2.27,106.6,-1.31
+999,-1.15,-0.97,105.5,-2.12,103.5,-1.31
+1546,-0.31,-1.02,115.8,-1.33,110.9,-1.31
+1450,0.21,-0.32,111.0,-0.1,98.2,-1.31
+990,-0.32,-0.18,103.3,-0.5,101.7,-1.32
+880,-1.74,-0.63,109.0,-2.37,101.8,-1.32
+1207,1.46,-1.91,113.3,-0.45,96.9,-1.32
+1054,-0.95,-0.90,112.3,-1.85,107.0,-1.33
+586,-3.31,0.09,95.6,-3.22,98.4,-1.33
+748,-2.57,-0.50,115.4,-3.07,105.9,-1.33
+720,-1.64,1.51,104.7,-0.13,97.8,-1.33
+1853,-0.44,-0.04,117.5,-0.48,96.4,-1.34
+896,0.34,-1.07,104.5,-0.73,99.8,-1.34
+951,-0.62,-0.72,103.8,-1.34,99.8,-1.34
+1653,0.53,0.54,115.5,1.07,97.7,-1.35
+1062,0.37,-0.94,109.1,-0.57,95.6,-1.35
+500,-0.67,0.38,112.9,-0.29,105.8,-1.36
+1073,0.83,-1.62,105.4,-0.78,102.6,-1.36
+816,0.03,-1.81,103.2,-1.78,98.9,-1.36
+660,-1.54,-0.17,105.1,-1.71,102.5,-1.36
+918,-0.89,0.67,122.0,-0.22,91.8,-1.37
+906,0.72,0.18,120.1,0.9,104.1,-1.37
+648,-0.97,-0.30,110.2,-1.28,100.3,-1.38
+1181,-1.18,-0.06,113.6,-1.24,101.7,-1.38
+591,-2.62,-0.29,107.4,-2.91,99.2,-1.38
+908,-1.30,0.02,107.8,-1.28,103.2,-1.38
+775,1.16,-0.09,104.0,1.07,100.2,-1.38
+981,-1.47,-0.04,107.8,-1.51,103.3,-1.39
+1124,-0.82,0.20,113.9,-0.62,106.6,-1.39
+979,-1.75,-1.10,106.8,-2.86,89.5,-1.39
+1798,-0.42,-0.08,110.8,-0.5,96.3,-1.39
+798,-0.95,-1.54,110.1,-2.5,103.6,-1.39
+1200,-0.72,0.09,110.3,-0.63,101.3,-1.4
+832,-1.62,-0.08,105.2,-1.69,107.7,-1.4
+886,-0.92,0.18,109.4,-0.74,98.9,-1.41
+581,-1.88,0.51,103.2,-1.37,100.9,-1.41
+750,0.31,0.18,104.4,0.49,98.4,-1.41
+1592,1.42,-0.93,116.4,0.48,93.1,-1.42
+1183,0.62,-1.55,113.4,-0.93,98.8,-1.42
+522,-1.59,0.09,103.0,-1.5,96.2,-1.42
+1296,-0.79,-0.24,109.6,-1.03,93.5,-1.42
+938,-0.92,-1.02,108.2,-1.94,98.7,-1.42
+1681,-0.48,0.09,113.7,-0.38,100.6,-1.43
+1638,-0.65,-1.76,107.6,-2.4,106.3,-1.43
+1090,1.05,-0.72,118.5,0.33,103.6,-1.43
+1147,-0.74,1.18,109.6,0.44,103.7,-1.43
+656,-1.54,-0.48,105.6,-2.01,99.9,-1.43
+1367,0.82,-1.12,119.5,-0.29,106.4,-1.43
+622,-3.14,-0.09,113.7,-3.23,111.9,-1.44
+1022,-0.33,-0.17,114.6,-0.5,97.7,-1.44
+1660,-0.52,-1.29,105.2,-1.81,94.4,-1.44
+1494,1.17,-0.91,119.6,0.26,101.0,-1.45
+1200,0.46,-0.45,111.0,0.01,100.1,-1.45
+912,0.74,-0.85,111.4,-0.1,101.9,-1.45
+727,-1.78,-1.37,114.4,-3.15,109.9,-1.45
+721,-2.47,2.20,113.1,-0.27,104.4,-1.46
+1774,-0.79,1.22,113.1,0.43,98.6,-1.46
+519,-0.41,-0.27,113.0,-0.68,102.4,-1.46
+1578,0.26,-0.67,116.1,-0.41,97.4,-1.46
+678,-1.73,-0.04,108.2,-1.77,104.8,-1.46
+896,-1.33,-0.62,108.2,-1.94,97.3,-1.47
+595,-1.89,-0.69,103.9,-2.58,100.7,-1.47
+1006,0.07,0.03,114.5,0.09,92.2,-1.47
+1066,-0.31,-1.74,111.1,-2.05,101.6,-1.47
+774,-1.30,0.28,102.8,-1.02,97.1,-1.47
+1387,-1.17,-0.01,111.8,-1.18,98.3,-1.47
+1480,0.33,-0.62,109.9,-0.29,94.5,-1.48
+1494,-1.25,0.61,116.8,-0.63,98.2,-1.48
+1124,0.45,-2.03,112.2,-1.58,100.4,-1.48
+1224,-3.22,0.77,109.2,-2.45,93.2,-1.48
+590,-2.35,-0.63,109.3,-2.98,89.8,-1.49
+1090,-0.53,0.46,113.9,-0.07,97.5,-1.49
+801,-0.33,-1.11,119.6,-1.45,107.2,-1.5
+791,-1.12,-1.51,108.9,-2.63,100.2,-1.5
+988,-1.23,0.47,107.3,-0.76,102.7,-1.51
+1186,-1.23,-1.11,103.5,-2.34,103.8,-1.51
+1098,-0.82,0.36,115.2,-0.46,96.6,-1.51
+936,-1.35,-0.49,110.7,-1.84,104.0,-1.51
+1200,-0.31,-0.71,114.0,-1.02,97.2,-1.51
+929,0.43,-1.19,119.3,-0.75,105.2,-1.51
+1123,-2.15,0.01,102.6,-2.14,103.6,-1.51
+1358,-0.81,0.70,111.4,-0.1,96.3,-1.51
+673,-0.89,-1.35,111.6,-2.23,100.4,-1.52
+671,-0.71,-0.56,106.1,-1.27,94.4,-1.52
+1127,1.04,-1.09,119.4,-0.05,106.2,-1.52
+1196,0.14,0.03,117.9,0.17,102.9,-1.52
+550,-1.13,-0.60,95.6,-1.73,109.1,-1.52
+1149,0.29,-0.62,113.3,-0.33,103.3,-1.52
+1234,-0.47,-0.56,113.2,-1.03,99.2,-1.52
+567,-0.48,-0.47,110.6,-0.94,100.9,-1.53
+894,0.02,-0.86,115.5,-0.84,107.7,-1.53
+879,-1.80,0.13,108.1,-1.67,98.1,-1.53
+800,0.18,-0.16,118.6,0.03,98.5,-1.53
+1359,-0.57,-0.70,114.2,-1.27,103.2,-1.54
+1407,0.25,-0.30,112.6,-0.05,99.9,-1.54
+840,-1.22,-0.08,112.3,-1.3,100.5,-1.54
+1500,-1.03,-0.46,108.0,-1.5,94.7,-1.55
+1498,1.05,-0.13,118.6,0.92,92.4,-1.55
+537,-1.21,-1.42,116.3,-2.63,111.0,-1.56
+880,-0.03,-0.97,114.4,-1.0,100.9,-1.56
+608,-0.03,-1.14,108.3,-1.16,106.4,-1.57
+918,-0.66,-0.44,112.0,-1.1,100.3,-1.57
+536,-0.33,-0.28,117.8,-0.6,103.7,-1.57
+1349,1.16,-1.74,113.3,-0.59,98.0,-1.57
+686,-1.92,-1.33,104.7,-3.25,104.3,-1.58
+504,-1.61,-1.04,108.3,-2.65,97.6,-1.58
+1232,0.24,-0.60,109.3,-0.36,100.4,-1.58
+1236,-1.29,0.12,110.3,-1.17,103.7,-1.58
+1274,0.41,-0.68,112.4,-0.27,98.0,-1.58
+1674,0.28,-1.10,116.0,-0.82,101.4,-1.58
+683,-1.29,-1.47,101.6,-2.76,95.5,-1.59
+533,-0.81,-0.73,114.6,-1.54,105.7,-1.59
+810,-0.15,-1.03,108.1,-1.18,107.9,-1.59
+1597,-0.26,-0.45,112.2,-0.71,92.8,-1.6
+1000,-0.34,-0.57,120.0,-0.91,106.9,-1.6
+748,-0.58,-0.83,109.9,-1.41,104.7,-1.61
+1032,-2.15,-0.47,109.2,-2.62,99.9,-1.62
+849,-1.59,-0.01,99.6,-1.61,97.2,-1.63
+1212,0.03,-1.04,110.8,-1.01,98.7,-1.64
+1034,-3.15,0.58,101.5,-2.57,99.2,-1.64
+1024,-0.40,-0.84,116.4,-1.25,92.0,-1.64
+500,-0.15,-0.60,118.6,-0.75,108.7,-1.64
+1068,-0.64,-1.39,111.3,-2.03,107.3,-1.64
+888,0.36,-1.28,111.1,-0.92,106.0,-1.65
+1014,-1.02,-0.13,111.7,-1.15,100.4,-1.65
+1057,-1.07,-0.37,111.4,-1.44,103.9,-1.65
+766,-0.33,-0.70,107.8,-1.02,93.0,-1.66
+788,-0.47,-2.09,109.3,-2.56,102.1,-1.66
+1530,-1.27,0.71,114.3,-0.56,90.9,-1.66
+1202,-0.93,-0.29,110.2,-1.22,98.4,-1.67
+1410,-2.77,0.71,105.1,-2.06,91.5,-1.68
+640,-1.29,-0.59,106.3,-1.89,94.2,-1.68
+697,-3.82,-0.52,104.8,-4.34,101.7,-1.69
+1226,-0.19,-0.84,115.3,-1.03,97.9,-1.69
+1812,1.34,-0.94,118.0,0.4,100.1,-1.69
+1373,0.47,-0.86,113.6,-0.38,99.5,-1.7
+573,0.65,-0.66,100.8,-0.01,101.1,-1.7
+1067,-1.85,1.44,112.5,-0.41,101.5,-1.7
+589,-0.53,-0.19,103.9,-0.72,97.1,-1.7
+1236,0.07,-1.64,106.5,-1.57,94.5,-1.71
+1670,1.05,-0.89,119.6,0.16,98.1,-1.71
+1099,-1.04,-1.80,108.1,-2.84,104.6,-1.71
+874,-1.03,-1.18,108.1,-2.21,100.6,-1.72
+986,-1.61,-0.60,105.1,-2.21,103.5,-1.72
+1638,-1.01,-0.28,111.6,-1.28,99.5,-1.72
+1408,-0.11,-0.90,116.6,-1.01,93.6,-1.72
+1312,-0.11,-1.71,110.5,-1.82,99.3,-1.72
+1444,-0.63,-0.02,116.0,-0.66,98.7,-1.72
+1784,0.94,-0.72,113.5,0.22,94.0,-1.72
+1189,-0.58,-0.18,113.1,-0.76,100.2,-1.72
+1935,0.54,-0.32,121.4,0.22,98.2,-1.72
+601,-1.37,0.47,113.4,-0.9,108.0,-1.73
+544,-4.12,-0.08,105.2,-4.2,93.4,-1.73
+778,-0.61,-0.62,111.9,-1.23,104.9,-1.74
+1752,-0.81,-0.15,119.1,-0.96,107.5,-1.74
+690,0.96,-0.93,110.0,0.03,97.4,-1.74
+1356,0.02,-0.22,115.4,-0.2,101.9,-1.74
+645,1.41,-0.92,116.5,0.49,96.5,-1.75
+562,-2.52,-0.53,106.4,-3.04,103.4,-1.76
+550,-0.60,-0.30,111.0,-0.91,103.8,-1.77
+1318,-0.49,-1.49,111.1,-1.98,98.6,-1.78
+1073,-1.26,-2.09,112.9,-3.35,103.1,-1.78
+1797,0.32,-1.92,118.2,-1.6,100.6,-1.79
+654,-1.56,-0.63,106.2,-2.19,93.8,-1.79
+1217,0.71,-2.08,111.9,-1.38,97.4,-1.79
+582,-0.74,-0.18,106.1,-0.93,99.3,-1.79
+504,-3.43,0.58,104.5,-2.85,97.6,-1.79
+790,-1.26,-1.46,105.1,-2.72,103.1,-1.79
+524,-0.85,-0.37,113.5,-1.22,102.7,-1.8
+1660,-0.69,-0.24,110.1,-0.93,92.6,-1.8
+1118,-1.40,-0.10,108.4,-1.5,95.9,-1.8
+1491,0.19,-1.52,111.7,-1.33,99.1,-1.8
+956,-0.75,-1.51,107.1,-2.26,103.1,-1.8
+954,0.20,-1.81,108.8,-1.61,102.6,-1.81
+1170,-2.05,-0.59,104.7,-2.64,100.4,-1.81
+710,-2.82,-0.76,101.1,-3.58,94.8,-1.81
+504,-2.30,0.45,100.2,-1.85,96.1,-1.82
+1619,-0.62,-1.07,117.9,-1.69,101.9,-1.82
+932,-1.01,-0.64,107.2,-1.65,101.3,-1.83
+836,-2.84,-0.57,106.0,-3.4,95.3,-1.84
+1364,0.58,0.12,119.8,0.7,94.4,-1.84
+596,-1.04,-1.11,103.5,-2.15,92.5,-1.84
+936,-0.80,-1.23,111.1,-2.03,95.9,-1.84
+685,-0.68,-0.83,110.5,-1.51,95.9,-1.84
+612,-3.06,1.28,96.4,-1.79,88.4,-1.84
+587,-2.57,-0.12,106.8,-2.7,105.5,-1.84
+530,-2.03,0.10,115.3,-1.93,109.3,-1.85
+878,-1.05,-0.94,107.3,-1.98,97.3,-1.85
+592,-2.09,-0.32,105.8,-2.41,98.1,-1.85
+778,-0.63,-0.65,109.7,-1.28,102.5,-1.85
+643,-0.02,-0.89,114.2,-0.9,99.3,-1.86
+956,0.43,-1.52,114.4,-1.08,93.0,-1.86
+819,-1.58,-0.31,111.5,-1.89,98.9,-1.87
+816,0.44,-0.82,114.1,-0.38,96.3,-1.88
+1211,0.12,-0.54,115.5,-0.42,93.7,-1.88
+563,-0.59,-1.72,113.3,-2.31,105.7,-1.89
+1203,-0.91,-1.24,106.6,-2.15,91.9,-1.89
+972,0.86,-0.55,117.4,0.31,100.4,-1.9
+1607,-0.35,-0.87,114.0,-1.22,100.6,-1.9
+668,-0.26,-0.46,113.2,-0.72,103.0,-1.9
+1051,-2.56,-0.54,105.7,-3.1,99.2,-1.9
+746,-1.67,0.94,108.0,-0.73,98.5,-1.91
+1200,-1.34,-0.66,114.2,-2.0,96.5,-1.91
+798,-2.26,0.47,106.4,-1.79,107.1,-1.91
+888,-0.60,-1.69,116.4,-2.29,100.9,-1.91
+1006,0.17,-0.55,117.2,-0.38,104.7,-1.92
+573,-1.37,-0.63,112.3,-2.0,102.4,-1.92
+847,0.24,0.01,114.8,0.24,89.9,-1.92
+627,0.36,-1.16,113.6,-0.8,110.9,-1.93
+764,-0.92,-0.57,110.7,-1.49,104.5,-1.93
+642,-0.70,-0.63,112.6,-1.33,99.0,-1.93
+1145,-0.87,-0.91,110.2,-1.78,101.3,-1.93
+818,-2.75,-0.70,108.8,-3.45,108.1,-1.94
+678,-1.18,-0.17,119.0,-1.35,103.8,-1.94
+1113,-0.06,-1.79,113.4,-1.85,102.8,-1.94
+1610,-0.27,-0.42,114.1,-0.69,98.8,-1.94
+1436,-1.97,0.38,114.5,-1.6,102.8,-1.94
+1056,-1.10,-1.26,108.4,-2.36,102.5,-1.94
+914,-0.72,-1.33,111.4,-2.05,101.0,-1.94
+788,-2.38,-1.01,102.3,-3.39,103.8,-1.94
+1573,-1.65,-0.47,108.0,-2.12,93.8,-1.94
+678,-0.50,-0.82,108.5,-1.32,99.2,-1.94
+1194,0.48,-0.79,126.9,-0.31,109.0,-1.95
+1336,-0.90,-1.00,111.7,-1.9,96.4,-1.95
+1256,-0.33,0.03,106.3,-0.31,99.2,-1.95
+692,-1.21,-0.34,115.9,-1.54,108.9,-1.95
+554,-1.25,-0.27,118.2,-1.53,99.4,-1.95
+550,-1.39,-0.21,103.4,-1.59,101.4,-1.96
+1524,-1.16,-1.14,114.2,-2.3,100.7,-1.96
+840,0.28,-0.73,110.8,-0.45,99.1,-1.96
+542,-1.71,-0.52,109.8,-2.23,107.0,-1.96
+935,-2.55,-0.26,106.0,-2.81,102.8,-1.96
+536,-1.55,-0.24,113.8,-1.79,101.0,-1.96
+735,-0.18,-0.65,115.0,-0.83,100.8,-1.97
+1917,-0.52,0.17,121.8,-0.35,98.4,-1.97
+913,-1.03,-0.16,108.8,-1.19,93.7,-1.97
+1216,-1.45,-0.88,106.9,-2.34,94.0,-1.97
+1046,-1.81,0.40,116.0,-1.4,99.8,-1.98
+1477,0.41,-1.67,115.9,-1.26,93.8,-1.98
+577,-0.08,-1.39,109.2,-1.48,97.5,-1.99
+1968,0.96,-0.86,121.9,0.1,87.4,-1.99
+952,-1.69,0.69,108.4,-1.0,92.0,-2.0
+676,-2.49,0.70,118.8,-1.79,97.3,-2.0
+586,-2.32,0.47,103.1,-1.85,98.3,-2.01
+1279,-0.30,-0.47,112.1,-0.77,90.4,-2.01
+974,-0.24,-0.20,125.1,-0.45,110.7,-2.01
+608,-1.56,-0.98,115.7,-2.54,98.1,-2.01
+508,-1.10,-0.63,119.3,-1.73,108.5,-2.01
+782,-2.45,-0.15,112.1,-2.6,99.4,-2.02
+1252,0.90,-1.11,114.4,-0.21,92.0,-2.02
+796,-1.02,-1.00,104.9,-2.02,96.5,-2.03
+767,-1.04,-0.15,112.1,-1.18,103.4,-2.03
+908,-0.82,0.93,113.8,0.11,96.6,-2.05
+902,-0.44,-0.02,108.5,-0.46,103.5,-2.06
+508,-0.81,-0.69,111.1,-1.5,93.2,-2.06
+794,-1.50,1.05,111.9,-0.45,97.1,-2.07
+1375,-0.07,-1.23,113.3,-1.3,94.0,-2.07
+542,-2.34,-0.88,112.0,-3.22,98.8,-2.07
+550,-1.83,-0.79,116.1,-2.62,103.2,-2.08
+556,-0.37,-0.59,109.6,-0.96,98.0,-2.08
+812,-2.21,-0.43,105.9,-2.64,108.0,-2.09
+752,-0.87,-0.38,112.9,-1.25,102.9,-2.09
+1452,-0.53,-1.14,117.1,-1.67,105.3,-2.09
+782,-2.83,1.87,111.6,-0.96,91.1,-2.09
+1452,0.57,-0.46,118.6,0.12,102.6,-2.09
+1138,-1.71,0.02,109.5,-1.69,89.8,-2.09
+1054,-0.93,-0.26,105.6,-1.19,97.0,-2.1
+1174,-1.95,-0.72,112.0,-2.67,102.3,-2.1
+965,-1.75,-0.88,113.9,-2.63,98.7,-2.1
+1396,0.00,0.21,116.2,0.21,91.8,-2.1
+606,-0.62,-0.96,114.1,-1.59,104.2,-2.1
+770,-2.23,-0.01,110.4,-2.24,97.6,-2.1
+960,-0.40,-1.26,110.5,-1.66,97.5,-2.11
+1308,-1.15,-1.30,106.6,-2.45,104.9,-2.11
+1310,-1.58,-0.82,115.4,-2.4,99.6,-2.12
+830,-0.39,-0.04,116.9,-0.43,97.2,-2.12
+1005,-0.98,-1.06,120.6,-2.04,101.8,-2.13
+1087,-0.19,-0.50,116.2,-0.69,99.8,-2.13
+1078,-1.86,-0.05,108.7,-1.9,96.6,-2.14
+951,-0.45,-1.03,118.9,-1.48,99.1,-2.14
+947,-0.58,-0.98,110.3,-1.56,101.0,-2.15
+631,0.07,-1.04,112.1,-0.96,96.8,-2.15
+1252,-0.23,-0.36,112.9,-0.59,107.6,-2.16
+1263,-0.48,-1.53,114.6,-2.01,98.0,-2.16
+1119,-1.31,0.29,115.1,-1.02,99.9,-2.16
+727,-2.74,-0.29,109.1,-3.03,97.8,-2.16
+698,-2.01,-0.38,117.2,-2.39,90.5,-2.16
+1146,-1.91,-0.91,110.8,-2.82,102.5,-2.17
+602,-0.95,-0.17,122.6,-1.12,95.2,-2.18
+1242,-0.98,0.16,120.7,-0.82,93.6,-2.18
+724,-0.34,-0.36,120.7,-0.7,105.9,-2.18
+964,-1.83,-0.44,108.0,-2.27,98.4,-2.18
+1226,0.30,-1.09,112.0,-0.79,102.7,-2.19
+936,-1.07,-0.70,106.5,-1.77,92.8,-2.19
+1272,-0.99,-0.70,115.9,-1.69,103.8,-2.2
+1393,-0.90,-1.03,116.0,-1.93,104.7,-2.2
+890,-0.43,-1.09,115.5,-1.51,95.8,-2.2
+772,-2.95,0.70,110.7,-2.24,90.1,-2.21
+1539,-1.57,0.36,113.3,-1.2,100.5,-2.21
+1032,-1.03,0.36,111.8,-0.67,105.4,-2.21
+818,-1.49,-2.14,111.6,-3.63,105.0,-2.22
+1051,-0.08,0.16,118.1,0.08,91.7,-2.22
+1161,-1.91,-1.04,104.9,-2.95,95.3,-2.22
+1666,-1.21,-0.35,111.6,-1.56,96.9,-2.22
+912,-2.71,-1.11,110.5,-3.81,106.2,-2.23
+600,0.01,-0.97,111.0,-0.96,101.7,-2.23
+1023,-0.82,-1.36,114.8,-2.18,109.7,-2.23
+1075,-1.88,0.28,118.7,-1.6,96.2,-2.23
+598,-0.33,-1.06,115.7,-1.39,103.4,-2.23
+1197,-1.36,-0.63,108.5,-1.99,100.5,-2.24
+762,-2.43,-0.90,108.1,-3.33,100.4,-2.24
+538,-2.35,-0.98,99.9,-3.33,96.7,-2.25
+1390,-1.00,-1.21,114.7,-2.21,104.3,-2.25
+506,-1.40,-0.29,112.3,-1.7,96.5,-2.26
+760,-1.07,-1.12,114.6,-2.19,90.7,-2.26
+880,-1.40,0.02,117.2,-1.37,91.3,-2.26
+1556,-0.89,-0.90,111.4,-1.79,100.3,-2.26
+760,-2.16,1.47,114.0,-0.69,93.1,-2.27
+1478,-1.04,-0.87,121.8,-1.91,107.0,-2.27
+882,-0.65,-0.54,114.0,-1.2,92.0,-2.27
+1388,1.05,-1.60,117.8,-0.55,99.2,-2.28
+770,-2.28,-1.22,112.5,-3.5,99.8,-2.28
+1058,-1.04,-1.42,109.7,-2.46,101.5,-2.29
+812,-0.54,-0.67,107.6,-1.21,97.3,-2.29
+1566,-0.73,-0.92,111.9,-1.65,96.5,-2.29
+781,-2.94,-1.22,104.8,-4.16,101.2,-2.29
+812,1.01,-1.24,121.0,-0.22,104.5,-2.3
+1311,0.44,-1.84,115.8,-1.4,102.1,-2.3
+637,-0.52,0.23,116.2,-0.29,101.1,-2.31
+1155,-1.28,-0.84,115.5,-2.13,102.6,-2.31
+976,-1.57,-0.78,105.6,-2.35,100.5,-2.31
+1494,-1.11,-0.66,116.6,-1.77,95.1,-2.32
+921,-2.16,-1.26,106.1,-3.42,97.4,-2.33
+520,-2.85,-0.11,109.8,-2.96,99.3,-2.34
+1195,-0.34,-1.35,113.0,-1.69,94.9,-2.35
+502,0.12,-0.87,121.5,-0.75,99.4,-2.37
+1542,-0.58,-2.08,111.5,-2.66,97.2,-2.37
+702,-1.17,-1.35,112.4,-2.52,95.4,-2.37
+552,-2.47,-0.56,118.7,-3.04,90.1,-2.37
+502,-1.80,-0.01,107.0,-1.8,98.0,-2.38
+1347,-1.40,-0.55,109.9,-1.94,93.4,-2.38
+604,-0.90,-0.43,104.9,-1.33,105.7,-2.38
+697,-2.66,-0.72,108.2,-3.38,98.9,-2.38
+762,-2.17,-1.06,101.6,-3.23,100.4,-2.39
+830,-2.09,-0.14,111.3,-2.23,95.9,-2.39
+1299,-0.99,-0.39,108.9,-1.38,106.1,-2.41
+818,-1.73,-0.54,114.3,-2.27,96.7,-2.42
+1148,-2.41,-0.92,110.0,-3.33,97.1,-2.42
+933,-0.57,0.27,119.4,-0.3,96.9,-2.43
+586,-2.48,1.38,113.2,-1.1,86.0,-2.43
+702,-1.19,0.00,111.7,-1.18,96.5,-2.43
+702,-2.30,-0.71,113.3,-3.01,99.6,-2.43
+1812,0.19,-2.28,106.1,-2.09,90.3,-2.43
+1205,-1.12,-1.28,116.0,-2.4,100.6,-2.44
+1238,-0.40,-0.87,113.2,-1.27,85.0,-2.45
+636,-0.83,-1.59,113.4,-2.42,102.2,-2.45
+558,-1.66,0.33,115.2,-1.33,96.7,-2.46
+857,-1.31,-0.37,111.8,-1.67,102.7,-2.47
+1101,-1.82,-0.27,108.7,-2.09,97.7,-2.47
+890,-1.22,-0.92,109.5,-2.14,92.9,-2.48
+1590,-0.86,-0.53,113.7,-1.39,97.6,-2.48
+1306,-1.58,-0.26,113.2,-1.84,95.3,-2.48
+1036,-0.23,-0.48,118.4,-0.71,97.0,-2.48
+1034,-1.78,-0.88,106.7,-2.66,93.3,-2.49
+1325,-0.37,-1.34,117.3,-1.71,96.9,-2.49
+800,-1.36,-0.72,119.0,-2.08,111.2,-2.49
+810,-3.26,1.16,105.7,-2.11,85.7,-2.5
+778,-0.73,-1.27,120.2,-2.0,108.3,-2.51
+1182,-1.24,-0.92,109.6,-2.16,90.2,-2.51
+1364,-0.97,-0.51,111.0,-1.47,89.7,-2.52
+934,0.19,-1.92,115.7,-1.73,97.6,-2.52
+605,-1.61,-0.33,116.1,-1.94,107.1,-2.53
+1076,-0.69,-1.16,113.2,-1.85,100.9,-2.54
+702,-2.81,0.05,117.4,-2.77,97.6,-2.54
+1334,-0.23,-0.72,119.6,-0.94,99.0,-2.55
+760,-1.17,-1.17,114.3,-2.34,97.6,-2.56
+846,-0.63,-1.08,114.5,-1.71,103.5,-2.56
+741,-0.79,0.10,118.4,-0.69,101.7,-2.56
+721,-2.89,0.42,103.9,-2.48,91.2,-2.57
+1345,-1.58,-0.23,109.7,-1.81,91.3,-2.58
+1674,-1.57,-1.20,106.3,-2.77,96.3,-2.58
+554,-1.00,-0.37,120.9,-1.37,108.6,-2.59
+585,-1.83,-0.70,114.3,-2.53,98.1,-2.59
+612,-1.68,-1.19,110.5,-2.87,101.4,-2.59
+642,-1.69,-1.35,118.6,-3.04,102.8,-2.59
+1382,-1.51,-2.00,103.2,-3.51,96.6,-2.6
+524,-1.08,-0.35,116.5,-1.43,100.1,-2.61
+850,-1.42,-0.47,105.1,-1.89,91.5,-2.61
+625,-2.77,-0.65,113.2,-3.42,102.4,-2.62
+1231,-1.49,0.39,114.4,-1.1,94.5,-2.62
+960,-1.34,-1.75,110.4,-3.09,104.2,-2.63
+1044,-1.21,0.02,113.6,-1.2,95.5,-2.63
+571,-2.70,0.01,111.7,-2.68,102.9,-2.64
+1312,-0.73,-1.24,112.3,-1.96,92.5,-2.64
+934,-2.23,0.03,106.5,-2.2,94.1,-2.64
+1300,-0.54,-0.65,114.3,-1.19,103.3,-2.65
+1086,-2.07,-0.29,104.9,-2.36,90.5,-2.66
+1252,-0.86,-0.58,117.5,-1.44,95.2,-2.66
+1000,-0.88,-0.88,107.5,-1.76,94.1,-2.67
+1216,0.64,-1.79,121.0,-1.15,90.3,-2.67
+1118,-0.90,0.38,116.6,-0.52,92.9,-2.68
+892,1.15,-1.54,116.8,-0.39,96.6,-2.69
+646,-1.36,-0.51,114.3,-1.87,101.4,-2.69
+512,-0.87,-1.04,117.5,-1.91,99.5,-2.69
+724,-2.51,-0.53,108.8,-3.04,92.2,-2.69
+718,-1.08,-0.88,112.7,-1.95,88.2,-2.69
+522,-3.22,-0.03,109.2,-3.25,94.3,-2.7
+738,-1.33,-0.86,107.9,-2.19,94.1,-2.7
+1020,-1.15,-0.19,117.7,-1.34,100.1,-2.71
+536,-2.06,-0.83,118.1,-2.89,102.3,-2.72
+737,-1.17,-1.32,112.4,-2.49,106.7,-2.72
+593,-3.17,-0.38,104.9,-3.55,95.9,-2.72
+547,-1.55,-0.17,124.2,-1.72,100.9,-2.74
+1160,-0.05,-1.74,120.2,-1.79,101.5,-2.74
+1505,-0.29,-0.84,115.9,-1.13,93.4,-2.74
+757,-2.76,-0.87,105.1,-3.63,93.0,-2.74
+745,-3.26,0.28,118.7,-2.98,104.9,-2.75
+1422,-0.27,-1.82,110.7,-2.1,91.4,-2.75
+738,-2.20,-1.15,102.4,-3.35,97.6,-2.76
+1561,-0.20,0.29,123.8,0.1,96.1,-2.77
+548,-3.09,-0.48,112.0,-3.58,92.2,-2.78
+954,-2.95,-0.38,115.7,-3.33,96.7,-2.79
+1116,-0.94,-2.27,116.5,-3.21,99.4,-2.8
+750,-1.68,-1.23,116.9,-2.91,102.4,-2.8
+1470,-1.15,-0.13,115.6,-1.28,90.5,-2.8
+1372,-0.77,-1.55,112.1,-2.33,100.2,-2.8
+588,-1.93,-0.43,116.1,-2.36,101.3,-2.8
+1265,-3.15,-0.67,111.3,-3.82,98.4,-2.81
+725,-2.15,-0.95,114.1,-3.09,100.5,-2.82
+1696,-0.24,-1.01,113.3,-1.25,95.7,-2.82
+1574,-1.86,-1.34,108.0,-3.2,92.9,-2.83
+1121,-2.26,0.45,112.4,-1.82,83.7,-2.83
+566,-0.61,-0.28,120.0,-0.88,106.9,-2.84
+846,-2.05,-1.97,104.7,-4.03,104.9,-2.84
+565,-1.75,-0.67,119.0,-2.42,95.8,-2.84
+634,-2.26,-1.07,116.0,-3.32,102.0,-2.85
+943,-0.67,-1.15,108.3,-1.82,89.4,-2.85
+675,-2.51,-0.10,110.2,-2.61,87.9,-2.86
+640,-2.55,-0.78,108.8,-3.33,86.8,-2.86
+678,-0.13,-0.48,115.4,-0.61,93.4,-2.87
+526,-2.14,-0.57,102.6,-2.71,88.5,-2.87
+990,-0.58,-1.91,119.9,-2.5,99.8,-2.87
+620,-1.89,-0.08,118.9,-1.98,103.0,-2.88
+1078,-0.31,-1.89,115.9,-2.2,94.0,-2.88
+518,-2.19,-0.80,117.1,-3.0,104.1,-2.91
+564,-3.14,-0.43,110.4,-3.57,103.1,-2.91
+595,-2.24,-0.75,106.7,-2.99,86.0,-2.91
+1288,-1.81,-0.39,114.0,-2.2,93.9,-2.91
+604,-2.39,-0.47,108.0,-2.86,92.7,-2.93
+926,-2.79,-1.04,103.6,-3.83,91.3,-2.94
+1210,0.06,-1.86,118.9,-1.8,102.5,-2.94
+1220,-0.92,-1.53,114.2,-2.45,93.8,-2.94
+1326,-1.11,0.44,122.3,-0.66,90.1,-2.94
+694,-2.43,0.25,114.7,-2.18,102.0,-2.95
+558,-3.54,-0.54,115.6,-4.08,95.2,-2.95
+574,0.02,-1.07,111.6,-1.05,95.1,-2.97
+768,-0.53,0.06,117.2,-0.47,97.7,-2.97
+843,-1.69,-0.23,118.1,-1.92,93.2,-2.98
+982,-2.13,-0.49,106.6,-2.63,99.5,-2.99
+596,-2.67,-0.89,110.1,-3.56,94.8,-2.99
+638,-2.73,-0.15,113.6,-2.88,109.0,-3.0
+1356,-1.21,-0.90,111.4,-2.11,97.9,-3.0
+1296,-1.74,-0.35,119.8,-2.1,92.1,-3.01
+990,0.26,-1.55,114.1,-1.3,91.5,-3.01
+1541,-2.05,-1.10,107.9,-3.15,95.9,-3.01
+578,-2.85,-0.23,108.4,-3.08,93.6,-3.02
+1402,-1.93,-1.38,115.1,-3.32,97.0,-3.03
+532,-1.36,-1.11,118.7,-2.47,106.1,-3.04
+902,-0.79,-0.95,120.4,-1.74,95.8,-3.04
+616,-3.50,-0.11,109.7,-3.61,97.6,-3.07
+926,-2.74,-0.99,106.0,-3.73,95.0,-3.07
+1463,-2.18,-0.67,119.0,-2.85,95.1,-3.08
+1098,-0.87,-1.37,107.8,-2.24,93.6,-3.1
+886,-0.23,-1.02,121.8,-1.24,101.1,-3.1
+741,-2.24,-0.47,115.6,-2.71,100.7,-3.1
+580,-3.45,-0.14,111.3,-3.59,92.7,-3.1
+678,-1.65,0.21,114.7,-1.44,95.4,-3.1
+550,-3.57,0.19,100.0,-3.37,88.0,-3.1
+526,-1.14,-0.87,111.2,-2.0,93.1,-3.1
+1230,-2.05,-0.75,106.8,-2.8,88.8,-3.11
+890,-0.09,-0.26,115.4,-0.35,96.4,-3.11
+781,-2.76,0.09,107.6,-2.67,92.3,-3.11
+1102,-1.92,-0.78,107.9,-2.7,97.0,-3.12
+576,-2.62,-0.12,117.0,-2.73,96.8,-3.12
+528,-3.20,-0.94,114.0,-4.14,102.3,-3.13
+789,-3.19,0.04,114.5,-3.14,93.3,-3.14
+514,-2.90,0.16,113.1,-2.74,96.7,-3.15
+1472,-0.94,1.15,115.9,0.21,84.7,-3.15
+1305,-1.61,-0.56,117.9,-2.17,94.1,-3.16
+838,-1.24,-2.11,113.9,-3.34,97.7,-3.16
+1182,-1.93,-0.75,118.4,-2.69,93.5,-3.16
+1013,-2.73,0.36,110.7,-2.37,99.8,-3.18
+615,-3.53,0.12,101.0,-3.41,88.8,-3.18
+908,-1.31,-0.87,120.6,-2.18,102.4,-3.2
+1130,-1.02,-1.42,106.8,-2.44,90.1,-3.2
+1155,-1.75,-1.28,112.5,-3.03,92.1,-3.2
+602,-2.19,-1.17,118.5,-3.36,99.2,-3.21
+892,-2.93,-0.62,118.1,-3.56,91.3,-3.22
+1036,-1.34,-0.26,119.9,-1.6,92.1,-3.23
+507,-3.03,-0.93,118.1,-3.96,99.7,-3.23
+540,-2.33,-1.38,114.4,-3.71,98.8,-3.24
+1218,-1.11,-0.01,117.4,-1.12,87.8,-3.24
+570,-1.57,-0.71,113.9,-2.29,97.2,-3.25
+594,-2.23,-0.25,121.3,-2.48,107.1,-3.25
+1093,-0.74,-1.33,116.6,-2.07,98.9,-3.25
+780,-1.29,-0.53,115.2,-1.82,94.5,-3.26
+552,-0.67,-1.70,122.7,-2.36,102.3,-3.26
+663,-2.99,-1.93,112.9,-4.93,90.2,-3.27
+772,-2.21,-0.81,115.4,-3.02,98.2,-3.28
+1112,-1.85,-0.64,111.9,-2.49,101.8,-3.28
+972,0.24,-1.85,118.6,-1.61,94.1,-3.29
+1272,-0.22,-0.69,120.5,-0.91,93.1,-3.29
+1001,-2.67,-1.09,104.0,-3.76,91.1,-3.3
+1488,-0.94,-1.34,119.1,-2.29,95.7,-3.31
+1195,-1.28,-0.46,118.9,-1.74,98.5,-3.31
+1328,-1.97,-1.24,109.4,-3.21,89.7,-3.32
+502,-2.38,-0.75,109.2,-3.13,98.8,-3.32
+873,-0.07,-0.78,124.0,-0.85,106.8,-3.32
+534,-2.35,-1.10,123.9,-3.45,101.3,-3.33
+953,-0.66,-1.25,114.0,-1.91,93.8,-3.34
+839,-3.37,-1.37,116.6,-4.74,96.3,-3.34
+586,-2.62,-0.22,118.7,-2.84,92.2,-3.35
+562,-2.61,-0.58,122.7,-3.19,95.9,-3.35
+736,-2.35,-0.55,122.0,-2.9,97.4,-3.36
+836,-2.55,0.18,112.6,-2.36,90.9,-3.36
+856,-2.42,-0.33,120.5,-2.75,92.7,-3.36
+702,-2.10,-0.56,113.3,-2.66,94.4,-3.37
+856,-1.42,-1.16,109.0,-2.58,92.7,-3.38
+502,-2.08,0.14,109.4,-1.94,88.1,-3.38
+1107,-2.11,-1.31,111.0,-3.41,97.0,-3.38
+1052,-1.80,-1.79,114.1,-3.59,104.0,-3.38
+812,-3.53,0.11,118.5,-3.42,95.6,-3.38
+666,-4.70,-1.15,104.8,-5.84,93.0,-3.39
+870,-2.04,-0.70,112.0,-2.73,96.0,-3.39
+551,-2.18,-1.14,109.2,-3.32,95.1,-3.39
+902,-2.27,-0.70,111.9,-2.97,94.6,-3.4
+1217,-2.18,-0.19,119.2,-2.38,90.7,-3.41
+980,-2.69,-1.31,111.4,-4.0,96.4,-3.42
+1578,-0.71,-0.67,118.2,-1.38,90.6,-3.43
+1116,-1.55,-0.60,117.9,-2.15,100.5,-3.43
+728,-2.04,-0.84,117.7,-2.88,99.4,-3.43
+1033,-2.13,-0.80,114.8,-2.92,98.2,-3.46
+704,-2.26,0.57,115.8,-1.69,104.5,-3.47
+530,-2.81,-0.83,123.6,-3.64,96.1,-3.47
+786,-3.04,-0.14,119.8,-3.18,89.2,-3.48
+550,-1.87,-0.50,117.0,-2.37,91.3,-3.49
+868,0.68,-2.63,119.3,-1.94,92.9,-3.51
+1194,-0.52,-2.48,116.0,-3.0,92.1,-3.52
+1599,-0.84,-1.84,118.6,-2.68,94.9,-3.53
+1577,-0.31,-1.50,121.4,-1.81,90.7,-3.55
+1000,-3.08,-0.78,107.5,-3.86,91.5,-3.55
+1374,-1.06,-2.08,118.5,-3.14,96.8,-3.56
+680,-2.11,-1.67,112.6,-3.78,85.3,-3.56
+626,-1.11,-0.68,113.7,-1.79,88.8,-3.56
+1106,-2.84,-0.42,108.4,-3.25,83.4,-3.57
+972,-2.33,-1.12,110.4,-3.45,90.8,-3.57
+1264,-0.15,-1.31,122.9,-1.46,91.0,-3.6
+808,-2.06,-1.98,108.5,-4.04,95.7,-3.64
+777,-1.23,-1.03,114.9,-2.26,95.0,-3.64
+1274,-1.02,-1.34,123.4,-2.36,98.9,-3.64
+954,-3.34,-0.54,115.1,-3.88,90.3,-3.65
+814,-3.82,-0.53,104.2,-4.35,87.3,-3.66
+520,-3.34,-1.09,106.4,-4.43,89.5,-3.67
+632,-2.14,-0.59,118.3,-2.73,100.1,-3.68
+752,-2.77,-1.21,107.2,-3.99,96.9,-3.68
+750,-1.94,-1.36,115.9,-3.3,91.0,-3.68
+584,-1.25,-1.18,112.4,-2.43,88.4,-3.68
+1144,-0.71,-1.13,124.3,-1.84,104.2,-3.69
+593,-3.30,-0.39,117.1,-3.68,93.1,-3.69
+694,-1.75,-0.29,114.7,-2.05,96.3,-3.7
+1330,-0.62,-1.24,118.6,-1.86,89.9,-3.71
+1052,-0.16,-1.47,123.9,-1.63,95.5,-3.71
+1511,-1.71,0.09,118.5,-1.62,90.2,-3.72
+774,-3.19,-0.44,112.3,-3.63,97.5,-3.72
+676,-1.45,-1.67,124.9,-3.11,95.1,-3.72
+694,-2.09,-1.04,115.7,-3.14,101.4,-3.72
+1206,-2.64,-1.12,120.2,-3.76,93.8,-3.73
+1256,-2.50,0.36,117.4,-2.14,88.9,-3.74
+626,-3.66,0.70,110.2,-2.96,89.7,-3.75
+1048,-2.20,-0.55,114.9,-2.76,89.1,-3.75
+792,-4.37,-0.23,113.2,-4.6,101.3,-3.75
+569,-2.34,-0.98,110.5,-3.32,88.6,-3.76
+565,-4.01,-0.48,113.6,-4.49,90.1,-3.77
+565,-3.42,-0.37,110.3,-3.79,94.2,-3.79
+694,-2.56,-0.70,120.9,-3.26,97.9,-3.81
+642,-1.28,-1.08,118.7,-2.35,95.8,-3.81
+614,-1.13,-1.73,113.8,-2.85,101.6,-3.82
+714,-1.83,-1.05,116.6,-2.88,94.6,-3.82
+637,-2.96,-0.02,109.9,-2.98,89.4,-3.83
+758,-2.27,-1.29,120.2,-3.56,99.6,-3.83
+1022,-1.39,-1.15,117.0,-2.53,87.6,-3.85
+640,-2.07,-1.87,108.8,-3.94,95.1,-3.85
+624,-2.78,0.55,113.1,-2.22,89.4,-3.86
+553,-1.96,-0.90,117.8,-2.86,94.7,-3.86
+1057,-1.03,-1.38,117.0,-2.41,98.7,-3.87
+534,-2.07,0.11,123.5,-1.96,96.7,-3.88
+1021,-2.58,-0.20,119.7,-2.77,91.9,-3.89
+676,-0.76,-1.10,121.5,-1.87,91.6,-3.89
+562,-2.00,-1.17,114.3,-3.17,95.4,-3.89
+1592,-1.80,-1.05,115.9,-2.84,91.9,-3.9
+584,-2.75,-1.14,112.5,-3.89,95.1,-3.92
+524,-2.05,-0.97,115.5,-3.02,94.2,-3.92
+1528,-2.48,-1.43,119.4,-3.91,94.2,-3.93
+819,-2.39,-1.21,118.1,-3.61,98.7,-3.93
+669,-2.86,0.12,109.2,-2.74,91.5,-3.94
+665,-3.06,-0.75,110.9,-3.82,95.5,-3.94
+530,-3.33,-0.23,109.2,-3.56,86.3,-3.96
+1126,-0.18,-1.45,119.1,-1.64,94.0,-3.97
+605,-2.36,-1.41,112.7,-3.78,92.4,-3.98
+516,-1.87,-0.97,123.1,-2.84,95.0,-3.98
+611,-2.83,-0.93,118.7,-3.76,87.3,-4.0
+1028,-1.22,-1.09,123.4,-2.31,89.6,-4.03
+850,-1.88,-0.47,122.4,-2.35,86.0,-4.03
+697,-3.24,-0.43,120.1,-3.67,100.5,-4.05
+770,-1.41,-1.85,115.8,-3.26,83.8,-4.05
+548,-3.38,0.05,110.6,-3.33,81.7,-4.07
+533,-2.79,-0.89,112.6,-3.68,94.6,-4.1
+634,-3.36,-1.17,116.7,-4.53,97.3,-4.12
+524,-2.04,0.03,123.2,-2.01,93.7,-4.13
+526,-1.90,-0.86,115.4,-2.76,84.9,-4.16
+824,-2.63,-1.29,109.7,-3.93,91.0,-4.17
+1071,-1.73,-0.79,120.3,-2.52,93.9,-4.18
+691,-5.22,-0.23,114.2,-5.45,92.2,-4.19
+694,-3.48,1.07,115.9,-2.4,88.2,-4.19
+597,-3.12,-1.04,114.5,-4.16,95.4,-4.22
+1434,-2.89,-2.07,113.8,-4.96,95.8,-4.22
+610,-2.34,-0.50,124.5,-2.83,105.9,-4.23
+554,-2.35,-0.22,118.1,-2.56,83.4,-4.24
+780,-1.24,-1.97,120.0,-3.21,97.5,-4.25
+780,-2.72,-0.51,124.2,-3.23,99.2,-4.25
+916,-2.71,-1.84,112.5,-4.54,91.2,-4.26
+512,-2.28,-1.44,122.5,-3.72,102.3,-4.28
+830,-2.85,-0.30,115.6,-3.15,84.6,-4.28
+836,-1.39,-1.41,116.2,-2.8,88.7,-4.35
+888,0.38,-1.74,118.4,-1.36,95.2,-4.4
+673,-4.78,-0.12,110.6,-4.9,91.0,-4.42
+620,-3.81,-0.11,123.2,-3.92,98.3,-4.42
+602,-2.49,-0.44,114.3,-2.94,92.5,-4.42
+1375,-1.92,-0.34,120.4,-2.26,84.4,-4.45
+623,-3.06,-1.58,120.9,-4.64,96.7,-4.46
+706,-3.74,-0.79,114.5,-4.53,91.7,-4.48
+966,-3.05,-0.12,118.4,-3.16,88.8,538.0
+3002,Nazareth Fisher,Eastern Illinois,-4.49,-3.47,-1.01,-137.0
+3003,Jamias Ferere,Gardner-Webb,-4.57,-2.45,-2.12,-261.0
+3004,Isaiah Griffin,Western Illinois,-4.57,-2.15,-2.42,-366.0
+3005,Sam Springer,Loyola Maryland,-4.63,-2.09,-2.54,-146.0
+3006,Eunique Rink,Hampton,-4.67,-3.0,-1.67,-141.0
+3007,Cameron Clark,South Carolina State,-4.78,-3.66,-1.12,-197.0
+3008,Dwayne Pierce,North Carolina A&T,-4.78,-2.88,-1.9,-168.0
+3009,Jakob Blakley,Le Moyne,-4.79,-2.39,-2.4,-97.0
+3010,Marcos Gonzales,The Citadel,-4.9,-2.56,-2.34,-89.0
+3011,Devon Arlington,Yale,-4.91,-2.53,-2.38,-55.0
+3012,Justin Monden,Maryland-Eastern Shore,-5.03,-2.75,-2.27,-165.0
+3013,Keeshawn Mason,Prairie View,-5.03,-2.61,-2.42,-169.0
+3014,Micah Caster,Louisiana-Monroe,-5.03,-2.44,-2.59,-160.0
+3015,Corey Sands,Chicago State,-5.08,-3.37,-1.71,-210.0
+3016,Davis White,Cal State Fullerton,-5.22,-2.73,-2.49,-109.0
+3017,Cal Liston,VMI,-5.22,-2.25,-2.97,-326.0
+3018,Chris Kumu,Canisius,-5.3,-3.86,-1.44,-155.0
+3019,X’Zaevion Barnett,Mississippi Valley State,-5.31,-3.21,-2.1,-372.0
+3020,Kolby Gilles,Air Force,-5.32,-3.62,-1.7,-164.0
+3021,Tyler Koenig,Coppin State,-5.34,-3.44,-1.9,-282.0
+3022,Ma'Kye Taylor,Albany,-5.41,-3.4,-2.02,-105.0
+3023,Chris Eagan,American,-5.42,-4.35,-1.08,-75.0
+3024,Ademar Santos,Delaware State,-5.5,-4.87,-0.63,-180.0
+3025,Abdou Yadd,Sacred Heart,-5.54,-3.59,-1.95,-113.0
+3026,Trey Cady,North Florida,-5.62,-3.26,-2.36,-211.0
+3027,Jacob Meachem,Bucknell,-5.66,-2.33,-3.33,-153.0
+3028,Ryan Richardson,Binghamton,-5.67,-4.06,-1.62,-110.0
+3029,Mussa Mzein,Mississippi Valley State,-5.68,-3.71,-1.97,-258.0
+3030,Torrin Andrews,Coppin State,-5.77,-2.97,-2.8,-272.0
+3031,Colin Hawkins,Gardner-Webb,-5.88,-3.42,-2.46,-424.0
+3032,Rayniel Wright,South Carolina State,-5.98,-4.19,-1.78,-277.0
+3033,Amare Allen,Maine,-5.99,-5.63,-0.37,-106.0
+3034,Baasil Saunders,Coppin State,-6.11,-4.52,-1.58,-222.0
+3035,Travis Roberts,Alcorn State,-6.13,-2.5,-3.64,-281.0
+3036,Zion Bethea,Delaware State,-6.18,-5.23,-0.95,-214.0
+3037,Caleb Thomas,Lehigh,-6.23,-4.48,-1.75,-120.0
+3038,Goanar Biliew,Western Illinois,-6.31,-4.29,-2.02,-207.0
+3039,Patrick Punch,Mississippi Valley State,-6.38,-4.11,-2.27,-494.0
+3040,Tyrone Iroghama,Mississippi Valley State,-7.06,-4.45,-2.6,-196.0
+3041,Chance Sutton,Mississippi Valley State,-7.37,-4.61,-2.76,-238.0
+3042,Delkedric Holmes,Mississippi Valley State,-7.51,-5.38,-2.13,-280.0
